@@ -28,6 +28,6 @@ The first commit with `eng-ita/` in it is FreeDict's own, not changed in any way
 
 ## Licence
 
-The dictionary is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), as FreeDict's is: © Wiktionary contributors, Karl Bartel (WikDict) and FreeDict. Nothing in it is copied from a dictionary that isn't free. The other files of the release are copies, each under its own licence.
+The dictionary is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), as FreeDict's is: © Wiktionary contributors, Karl Bartel (WikDict) and FreeDict. Nothing in it is copied from a dictionary that isn't free. The entries of PageWords are checked against free sources: Wiktionary (CC BY-SA 4.0), Open English WordNet (CC BY 4.0), MultiWordNet (CC BY 3.0) and ItalWordNet (ODC-By). The other files of the release are copies, each under its own licence.
 
 `SOURCES.md` says where each file comes from, its licence and what is changed.
