@@ -149545,7 +149545,6 @@
         </sense>
       </sense>
     </entry>
-    <entry><form><orth>accident</orth><pron>/-dɛnt/</pron><pron>/ˈæk.sə.dɪnt/</pron><pron>/ˈæk.sə.dənt/</pron><pron>/ˈæk.sɪ.dənt/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>incidente</quote></cit><sense><def>bad event in which someone is hurt or something is broken</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>caso</quote><quote>casualità</quote></cit><sense><def>something that happens by chance</def></sense></sense></entry>
     <entry>
       <form>
         <orth>accident rate</orth>
@@ -207076,7 +207075,6 @@
         </sense>
       </sense>
     </entry>
-    <entry><form><orth>bar</orth><pron>/bäː/</pron><pron>/bɑɹ/</pron><pron>/bɑː/</pron><pron>[bɑɹ]</pron><pron>[bɑ˞]</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>bar</quote><quote>locale</quote></cit><sense><def>place where drinks are sold</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>bancone</quote><quote>banco</quote></cit><sense><def>counter where drinks are served</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>sbarra</quote><quote>spranga</quote></cit><sense><def>long piece of metal or wood</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>tavoletta</quote><quote>barretta</quote></cit><sense><def>block of chocolate or other food</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>ostacolo</quote><quote>barriera</quote></cit><sense><def>something that stops you</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>avvocatura</quote><quote>foro</quote></cit><sense><def>the profession of lawyers</def></sense></sense></entry>
     <entry><form><orth>bar</orth><pron>/bäː/</pron><pron>/bɑɹ/</pron><pron>/bɑː/</pron><pron>[bɑɹ]</pron><pron>[bɑ˞]</pron></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>sbarrare</quote><quote>sprangare</quote></cit><sense><def>to close a door or road</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>vietare</quote><quote>impedire</quote><quote>escludere</quote></cit><sense><def>not to allow someone to do something or go in</def></sense></sense></entry>
     <entry>
       <form>
@@ -241922,33 +241920,6 @@
     </entry>
     <entry>
       <form>
-        <orth>butler</orth>
-        <pron>/ˈbʌt.lɚ/</pron>
-        <pron>/ˈbʌt.lə(ɹ)/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>costituente</quote>
-          <quote>maggiordomo</quote>
-        </cit>
-        <sense>
-          <def>manservant having charge of wines and liquors</def>
-        </sense>
-      </sense>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>maggiordomo</quote>
-        </cit>
-        <sense>
-          <def>chief male servant</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>butt</orth>
         <pron>/bʊt/</pron>
         <pron>/bʌt/</pron>
@@ -249653,22 +249624,6 @@
         </cit>
         <sense>
           <def>cumulative emissions compatible with a target</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>carbon copy</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>copia conoscenza</quote>
-        </cit>
-        <sense>
-          <def>duplicate</def>
         </sense>
       </sense>
     </entry>
@@ -332544,7 +332499,6 @@
         </sense>
       </sense>
     </entry>
-    <entry><form><orth>discipline</orth><pron>/ˈdɪsəplən/</pron><pron>/ˈdɪsəplɪn/</pron><pron>/ˈdɪsɪplɪn/</pron><pron>[ˈd̥ɪsɪ̽plɪ̈n]</pron><pron>/ɖɪˈsɪplɪn/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>disciplina</quote></cit><sense><def>training to obey rules</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>disciplina</quote><quote>autocontrollo</quote></cit><sense><def>ability to control yourself</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>disciplina</quote><quote>materia</quote></cit><sense><def>subject studied at university</def></sense></sense></entry>
     <entry>
       <form>
         <orth>disclose</orth>
@@ -335756,7 +335710,6 @@
         </sense>
       </sense>
     </entry>
-    <entry><form><orth>distribution</orth><pron>/ˌdəstɹəˈbjʉːʃən/</pron><pron>/ˌdɪstɹɪˈbjuːʃən/</pron><pron>/ˌdɪstɹəˈbjuʃən/</pron><pron>/ˌdɪstɹɪˈbjuʃən/</pron><pron>/ˌdɪstɹɪˈbjʉːʃən/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>distribuzione</quote></cit><sense><def>giving things to people or shops</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>distribuzione</quote><quote>diffusione</quote></cit><sense><def>how something is spread over an area or group</def></sense></sense></entry>
     <entry>
       <form>
         <orth>distributionalism</orth>
@@ -377627,7 +377580,6 @@
         </sense>
       </sense>
     </entry>
-    <entry><form><orth>fall</orth><pron>/faːl/</pron><pron>/foːl/</pron><pron>/fɑl/</pron><pron>/fɒl/</pron><pron>/fɔl/</pron><pron>/fɔːl/</pron></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>cadere</quote><quote>cascare</quote></cit><sense><def>to drop down to the ground</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>scendere</quote><quote>calare</quote><quote>diminuire</quote></cit><sense><def>to go down to a lower level</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>calare</quote><quote>scendere</quote></cit><sense><def>of night, darkness or silence: to begin</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>cadere</quote><quote>diventare</quote></cit><sense><def>to pass into a state: fall ill, fall silent</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>cadere</quote><quote>crollare</quote></cit><sense><def>to lose power or be defeated</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>cadere</quote><quote>morire</quote></cit><sense><def>to die in battle</def></sense></sense></entry>
     <entry><form><orth>fall</orth><pron>/faːl/</pron><pron>/foːl/</pron><pron>/fɑl/</pron><pron>/fɒl/</pron><pron>/fɔl/</pron><pron>/fɔːl/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>caduta</quote></cit><sense><def>dropping down to the ground</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>calo</quote><quote>diminuzione</quote><quote>ribasso</quote></cit><sense><def>becoming lower or less</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>caduta</quote><quote>crollo</quote><quote>rovina</quote></cit><sense><def>losing power or being defeated</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>autunno</quote></cit><sense><def>the season after summer</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>cascata</quote></cit><sense><def>water dropping from a height</def></sense></sense></entry>
     <entry>
       <form>
@@ -513913,41 +513865,6 @@
     </entry>
     <entry>
       <form>
-        <orth>lieutenant</orth>
-        <pron>;</pron>
-        <pron>/ˈlef.ʈɪ.nenʈ/</pron>
-        <pron>/l(j)uˈtɛn.ənt/</pron>
-        <pron>/ˈljuː.ʈɪ.nenʈ/</pron>
-        <pron>/ˈljuː.ʈe.nenʈ/</pron>
-        <pron>/lɛfˈtɛnənt/</pron>
-        <pron>/ləfˈtɛn.ənt/</pron>
-        <pron>/lɛfˈtɛn.ənt/</pron>
-        <pron>/ˈlef.ʈe.nenʈ/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>luogotenente</quote>
-          <quote>tenente</quote>
-        </cit>
-      </sense>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>tenente</quote>
-          <quote>luogotenente</quote>
-        </cit>
-        <sense>
-          <def>lowest commissioned officer rank</def>
-        </sense>
-        <sense>
-          <def>person who executes the plans and directives of another</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>lieutenant admiral</orth>
       </form>
       <gramGrp>
@@ -522712,22 +522629,6 @@
         </cit>
         <sense>
           <def>to become impatient</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>lose sight of</orth>
-      </form>
-      <gramGrp>
-        <pos>v</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>accecarsi</quote>
-        </cit>
-        <sense>
-          <def>be no longer able to see</def>
         </sense>
       </sense>
     </entry>
@@ -539176,7 +539077,6 @@
         </sense>
       </sense>
     </entry>
-    <entry><form><orth>measure</orth><pron>/ˈme.jəɾ/</pron><pron>/ˈmeɪ.ʒə/</pron><pron>/ˈmeɪ.ʒɚ/</pron><pron>/ˈmeʒ.ə/</pron><pron>/ˈmɛʃ.ɚ/</pron><pron>/ˈmɛʃ.ʊɹ/</pron><pron>/ˈmɛʒ.ə/</pron><pron>/ˈmɛʒ.ɚ/</pron><pron>/ˈmɪ.ʒɚ/</pron><pron>/ˈmɛʒ.ə(ɾ)/</pron><pron>/ˈmə(j).jəɾ/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>misura</quote><quote>provvedimento</quote></cit><sense><def>action to deal with a problem</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>misura</quote></cit><sense><def>size or amount, or a unit for it</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>misura</quote><quote>grado</quote></cit><sense><def>amount of a quality, as in "a measure of success"</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>battuta</quote><quote>misura</quote></cit><sense><def>short part of a piece of music</def></sense></sense></entry>
     <entry><form><orth>measure</orth><pron>/ˈme.jəɾ/</pron><pron>/ˈmeɪ.ʒə/</pron><pron>/ˈmeɪ.ʒɚ/</pron><pron>/ˈmeʒ.ə/</pron><pron>/ˈmɛʃ.ɚ/</pron><pron>/ˈmɛʃ.ʊɹ/</pron><pron>/ˈmɛʒ.ə/</pron><pron>/ˈmɛʒ.ɚ/</pron><pron>/ˈmɪ.ʒɚ/</pron><pron>/ˈmɛʒ.ə(ɾ)/</pron><pron>/ˈmə(j).jəɾ/</pron></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>misurare</quote></cit><sense><def>to find or have a certain size</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>valutare</quote><quote>misurare</quote></cit><sense><def>to judge how good or important something is</def></sense></sense></entry>
     <entry>
       <form>
@@ -586927,7 +586827,6 @@
         </sense>
       </sense>
     </entry>
-    <entry><form><orth>of</orth><pron>/ɒv/</pron><pron>/ɔf/</pron><pron>/ɔv/</pron><pron>/ə/</pron><pron>/əf/</pron><pron>/əv/</pron><pron>/ʌv/</pron><pron>[ɐv~ʌv~əv]</pron></form><gramGrp><pos>preposition</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>di</quote></cit><sense><def>belonging to, made from, or about</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>di</quote><quote>tra</quote></cit><sense><def>part of a group: one of them</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>di</quote><quote>per</quote></cit><sense><def>because of: die of hunger</def></sense></sense></entry>
     <entry>
       <form>
         <orth>of age</orth>
@@ -647826,35 +647725,6 @@
         </cit>
         <sense>
           <def>the anterior part of the frontal lobes of the brain</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>pregnancy</orth>
-        <pron>/ˈpɹɛɡnənsi/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>gravidanza</quote>
-        </cit>
-        <sense>
-          <def>period of time</def>
-        </sense>
-      </sense>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>gravidanza</quote>
-          <quote>gestazione</quote>
-        </cit>
-        <sense>
-          <def>9-month period of carrying offspring in the uterus</def>
-        </sense>
-        <sense>
-          <def>progression from conception to birth</def>
         </sense>
       </sense>
     </entry>
@@ -724713,7 +724583,6 @@
       </sense>
     </entry>
     <entry><form><orth>sickness</orth><pron>/ˈsɪknɪs/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>malattia</quote></cit><sense><def>being ill</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>nausea</quote><quote>vomito</quote></cit><sense><def>feeling that you are going to vomit</def></sense></sense></entry>
-    <entry><form><orth>side</orth><pron>/ˈsaɪ̯d/</pron><pron>/ˈsaːd/</pron><pron>/ˈsɑɪ̯d/</pron><pron>/ˈsɒ̈ɪ̯d/</pron><pron>/ˈsɛɪd/</pron><pron>/ˈsʌi̯d/</pron><pron>;</pron><pron>[ˈsaɪ̯d]</pron><pron>[ˈsaːd]</pron><pron>[ˈsɑ̟ɪ̯d]</pron><pron>[ˈsɒ̈ɪ̯d]</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>lato</quote><quote>parte</quote></cit><sense><def>left or right part, or one surface</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>fianco</quote></cit><sense><def>part of the body, or place next to someone</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>parte</quote><quote>schieramento</quote><quote>squadra</quote></cit><sense><def>one of two groups against each other</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>aspetto</quote><quote>lato</quote></cit><sense><def>part of a situation or character</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>bordo</quote><quote>margine</quote></cit><sense><def>edge: side of the road</def></sense></sense></entry>
     <entry><form><orth>side</orth><pron>/ˈsaɪ̯d/</pron><pron>/ˈsaːd/</pron><pron>/ˈsɑɪ̯d/</pron><pron>/ˈsɒ̈ɪ̯d/</pron><pron>/ˈsɛɪd/</pron><pron>/ˈsʌi̯d/</pron><pron>;</pron><pron>[ˈsaɪ̯d]</pron><pron>[ˈsaːd]</pron><pron>[ˈsɑ̟ɪ̯d]</pron><pron>[ˈsɒ̈ɪ̯d]</pron></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>schierarsi</quote><quote>parteggiare</quote></cit></sense></entry>
 <entry><form><orth>side</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>laterale</quote></cit><sense><def>at or on one edge</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>secondario</quote></cit><sense><def>less important</def></sense></sense></entry>
     <entry>
@@ -759491,7 +759360,6 @@
       </sense>
     </entry>
     <entry><form><orth>striking</orth><pron>/ˈstɹaɪkɪŋ/</pron></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>notevole</quote><quote>sorprendente</quote><quote>impressionante</quote></cit><sense><def>so unusual that you notice it at once</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>di grande bellezza</quote><quote>che colpisce</quote></cit><sense><def>very attractive in an unusual way</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>in sciopero</quote></cit><sense><def>refusing to work, as a protest</def></sense></sense></entry>
-    <entry><form><orth>string</orth><pron>/stɹɪŋ/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>spago</quote><quote>corda</quote><quote>cordicella</quote></cit><sense><def>thin rope</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>serie</quote><quote>sfilza</quote><quote>sequela</quote></cit><sense><def>several things one after another</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>filo</quote></cit><sense><def>line with beads or pearls on it</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>corda</quote></cit><sense><def>part of a guitar or violin</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>archi</quote></cit><sense><def>in the plural: violins and similar in an orchestra</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>condizioni</quote></cit><sense><def>in the plural: limits attached to an offer</def></sense></sense></entry>
 <entry><form><orth>string</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>infilare</quote></cit><sense><def>to put beads on a thread</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>appendere</quote><quote>tendere</quote></cit><sense><def>to hang in a line</def></sense></sense></entry>
     <entry>
       <form>
@@ -759951,7 +759819,6 @@
         </sense>
       </sense>
     </entry>
-    <entry><form><orth>strong</orth><pron>/stɹaŋ/</pron><pron>/stɹɑŋ/</pron><pron>/stɹɒŋ/</pron><pron>/stɹɔŋ/</pron><pron>[ʃt͡ʃɹɔŋ]</pron><pron>[ʃt̠͡ɹ̠ɔŋ]</pron><pron>[st̠͡ɹ̠ɔŋ]</pron><pron>[ʃt̠͡ɹ̠ɒŋ]</pron><pron>[ʃt̠͡ɹ̠ɑŋ]</pron><pron>[st̠͡ɹ̠ɑŋ]</pron><pron>[st̠͡ɹ̠ɒŋ]</pron></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>forte</quote><quote>robusto</quote></cit><sense><def>with a lot of power in the body</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>forte</quote><quote>intenso</quote></cit><sense><def>easy to notice, of a smell, taste or feeling</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>forte</quote><quote>deciso</quote><quote>determinato</quote></cit><sense><def>with a firm character</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>resistente</quote><quote>solido</quote><quote>robusto</quote></cit><sense><def>hard to break</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>forte</quote><quote>potente</quote></cit><sense><def>with power or influence</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>convincente</quote><quote>solido</quote></cit><sense><def>easy to believe, of a reason</def></sense></sense></entry>
     <entry>
       <form>
         <orth>stronghold</orth>
@@ -824482,35 +824349,6 @@
         <pron>/vəˈnɪl.ə/</pron>
       </form>
       <gramGrp>
-        <pos>adj</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>vaniglia</quote>
-        </cit>
-        <sense>
-          <def>standard</def>
-        </sense>
-      </sense>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>vanigliato</quote>
-          <quote>di vaniglia</quote>
-          <quote>alla vaniglia</quote>
-          <quote>vaniglia</quote>
-        </cit>
-        <sense>
-          <def>of vanilla</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>vanilla</orth>
-        <pron>/vəˈnɛl.ə/</pron>
-        <pron>/vəˈnɪl.ə/</pron>
-      </form>
-      <gramGrp>
         <pos>n</pos>
       </gramGrp>
       <sense>
@@ -824867,44 +824705,6 @@
         </sense>
         <sense>
           <def>state</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>variable</orth>
-        <pron>[ˈveː.ɹi.ə.bl̩]</pron>
-        <pron>[ˈvæɹ.i.ə.bl̩]</pron>
-        <pron>[ˈvɛə.ɹi.ə.bl̩]</pron>
-        <pron>[ˈvɛɹ.i.ə.bl̩]</pron>
-      </form>
-      <gramGrp>
-        <pos>adj</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>variabile</quote>
-          <quote>flessiblie</quote>
-          <quote>modificabile</quote>
-          <quote>regolabile</quote>
-        </cit>
-        <sense>
-          <def>able to vary</def>
-        </sense>
-      </sense>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>variabile</quote>
-          <quote>volubile</quote>
-        </cit>
-        <sense>
-          <def>likely to vary</def>
-        </sense>
-        <sense>
-          <def>marked by diversity or difference</def>
-        </sense>
-        <sense>
-          <def>mathematics: having no fixed quantitative value</def>
         </sense>
       </sense>
     </entry>
@@ -858296,7 +858096,6 @@
 <entry><form><orth>proclaim</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>proclamare</quote><quote>dichiarare</quote></cit><sense><def>to announce publicly</def></sense></sense></entry>
 <entry><form><orth>prosperous</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>prospero</quote><quote>benestante</quote></cit><sense><def>rich and successful</def></sense></sense></entry>
 <entry><form><orth>qualified</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>qualificato</quote><quote>abilitato</quote></cit><sense><def>having the right training</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>con riserva</quote></cit><sense><def>not complete</def></sense></sense></entry>
-<entry><form><orth>qualify</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>qualificarsi</quote><quote>abilitarsi</quote></cit><sense><def>to reach the required standard</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>avere diritto</quote></cit><sense><def>to have the right to something</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>precisare</quote></cit><sense><def>to limit a statement</def></sense></sense></entry>
 <entry><form><orth>rapidly</orth></form><gramGrp><pos>adv</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>rapidamente</quote><quote>velocemente</quote></cit><sense><def>quickly</def></sense></sense></entry>
 <entry><form><orth>recite</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>recitare</quote><quote>declamare</quote></cit><sense><def>to say aloud from memory</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>elencare</quote></cit><sense><def>to say as a list</def></sense></sense></entry>
 <entry><form><orth>recycled</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>riciclato</quote></cit><sense><def>used again</def></sense></sense></entry>
@@ -887197,6 +886996,37 @@
         </sense>
       </sense>
     </entry>
+<entry><form><orth>accident</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>incidente</quote></cit><sense><def>bad event in which someone is hurt or something is broken</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>caso</quote><quote>casualità</quote></cit><sense><def>something that happens by chance</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>bisognino</quote><quote>pipì addosso</quote></cit><sense><def>when a child or pet goes to the toilet in the wrong place</def></sense></sense></entry>
+<entry><form><orth>bar</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>bar</quote><quote>locale</quote></cit><sense><def>place where drinks are sold</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>bancone</quote><quote>banco</quote></cit><sense><def>counter where drinks are served</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>sbarra</quote><quote>spranga</quote></cit><sense><def>long piece of metal or wood</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>tavoletta</quote><quote>barretta</quote></cit><sense><def>block of chocolate or other food</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>ostacolo</quote><quote>barriera</quote></cit><sense><def>something that stops you</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>avvocatura</quote><quote>foro</quote></cit><sense><def>the profession of lawyers</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>tacca</quote></cit><sense><def>one of the marks showing how strong a phone signal is</def></sense></sense></entry>
+<entry><form><orth>belonging</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>appartenenza</quote></cit><sense><def>feeling that you are part of a group or place</def></sense></sense></entry>
+<entry><form><orth>butler</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>maggiordomo</quote></cit><sense><def>chief male servant of a house</def></sense></sense></entry>
+<entry><form><orth>carbon copy</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>copia esatta</quote><quote>copia identica</quote></cit><sense><def>person or thing exactly like another</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>copia carbone</quote></cit><sense><def>copy of a page made with carbon paper</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>copia conoscenza</quote></cit><sense><def>copy of an email sent to another person</def></sense></sense></entry>
+<entry><form><orth>colored</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>colorato</quote></cit><sense><def>having a colour or colours, not white or clear</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>di colore</quote></cit><sense><def>of a person: not white (dated and offensive)</def></sense></sense></entry>
+<entry><form><orth>coloured</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>colorato</quote></cit><sense><def>having a colour or colours, not white or clear</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>di colore</quote></cit><sense><def>of a person: not white (dated and offensive)</def></sense></sense></entry>
+<entry><form><orth>epic</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>epico</quote></cit><sense><def>of a long poem or story about heroes</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>epico</quote><quote>grandioso</quote><quote>memorabile</quote></cit><sense><def>very big, long or impressive</def></sense></sense></entry>
+<entry><form><orth>distribution</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>distribuzione</quote></cit><sense><def>giving things to people or shops</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>distribuzione</quote><quote>diffusione</quote></cit><sense><def>how something is spread over an area or group</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>distribuzione</quote></cit><sense><def>in computing: a version of a system such as Linux, ready to install</def></sense></sense></entry>
+<entry><form><orth>discipline</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>disciplina</quote></cit><sense><def>training to obey rules</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>disciplina</quote><quote>autocontrollo</quote></cit><sense><def>ability to control yourself</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>disciplina</quote><quote>materia</quote></cit><sense><def>subject studied at university</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>disciplina</quote><quote>specialità</quote></cit><sense><def>a sport, or a type of activity you train in</def></sense></sense></entry>
+<entry><form><orth>fall</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>cadere</quote><quote>cascare</quote></cit><sense><def>to drop down to the ground</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>scendere</quote><quote>calare</quote><quote>diminuire</quote></cit><sense><def>to go down to a lower level</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>calare</quote><quote>scendere</quote></cit><sense><def>of night, darkness or silence: to begin</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>cadere</quote><quote>diventare</quote></cit><sense><def>to pass into a state: fall ill, fall silent</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>cadere</quote><quote>crollare</quote></cit><sense><def>to lose power or be defeated</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>cadere</quote><quote>morire</quote></cit><sense><def>to die in battle</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>cadere</quote><quote>capitare</quote></cit><sense><def>of a date: to happen on a particular day</def></sense></sense></entry>
+<entry><form><orth>Father Christmas</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>Babbo Natale</quote></cit><sense><def>British name for Santa Claus</def></sense></sense></entry>
+<entry><form><orth>licence</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>licenza</quote><quote>permesso</quote><quote>autorizzazione</quote></cit><sense><def>official paper that lets you do something (British spelling)</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>patente</quote></cit><sense><def>for driving</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>licenza</quote><quote>libertà</quote></cit><sense><def>freedom to break rules, as in poetry</def></sense></sense></entry>
+<entry><form><orth>liking</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>simpatia</quote><quote>predilezione</quote></cit><sense><def>feeling that you like someone or something</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>gusto</quote><quote>gradimento</quote></cit><sense><def>what you like or want: to your liking</def></sense></sense></entry>
+<entry><form><orth>lose weight</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>dimagrire</quote><quote>perdere peso</quote></cit><sense><def>to become thinner or less heavy</def></sense></sense></entry>
+<entry><form><orth>lieutenant</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>tenente</quote></cit><sense><def>officer in the army, navy or police</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>luogotenente</quote><quote>vice</quote><quote>braccio destro</quote></cit><sense><def>person who acts for a leader or helps them</def></sense></sense></entry>
+<entry><form><orth>okay</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>a posto</quote><quote>bene</quote></cit><sense><def>well, or without problems</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>accettabile</quote><quote>passabile</quote></cit><sense><def>good enough</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>permesso</quote></cit><sense><def>allowed</def></sense></sense></entry>
+<entry><form><orth>okay</orth></form><gramGrp><pos>interjection</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>va bene</quote><quote>d'accordo</quote><quote>ok</quote></cit><sense><def>used to agree or say yes</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>allora</quote><quote>bene</quote></cit><sense><def>used to start talking or change the subject</def></sense></sense></entry>
+<entry><form><orth>offering</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>offerta</quote><quote>dono</quote></cit><sense><def>something given to a god or a church</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>offerta</quote><quote>proposta</quote></cit><sense><def>something made for people to buy or enjoy</def></sense></sense></entry>
+<entry><form><orth>of</orth></form><gramGrp><pos>preposition</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>di</quote></cit><sense><def>belonging to, made from, or about</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>di</quote><quote>tra</quote></cit><sense><def>part of a group: one of them</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>di</quote><quote>per</quote></cit><sense><def>because of: die of hunger</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>da parte di</quote></cit><sense><def>saying who behaves in a certain way: that was kind of you</def></sense></sense></entry>
+<entry><form><orth>measure</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>misura</quote><quote>provvedimento</quote></cit><sense><def>action to deal with a problem</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>misura</quote></cit><sense><def>size or amount, or a unit for it</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>misura</quote><quote>grado</quote></cit><sense><def>amount of a quality, as in "a measure of success"</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>metro di giudizio</quote><quote>criterio</quote><quote>indicatore</quote></cit><sense><def>way of judging how good or important something is</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>battuta</quote><quote>misura</quote></cit><sense><def>short part of a piece of music</def></sense></sense></entry>
+<entry><form><orth>qualify</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>qualificarsi</quote><quote>abilitarsi</quote></cit><sense><def>to reach the required standard</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>avere diritto</quote></cit><sense><def>to have the right to something</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>rendere idoneo</quote><quote>abilitare</quote><quote>qualificare</quote></cit><sense><def>to give someone the skills or right to do something</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>precisare</quote></cit><sense><def>to limit a statement</def></sense></sense></entry>
+<entry><form><orth>pregnancy</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>gravidanza</quote><quote>gestazione</quote></cit><sense><def>the state of being pregnant, or the time it lasts</def></sense></sense></entry>
+<entry><form><orth>strong</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>forte</quote><quote>robusto</quote></cit><sense><def>with a lot of power in the body</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>forte</quote><quote>intenso</quote></cit><sense><def>easy to notice, of a smell, taste or feeling</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>forte</quote><quote>deciso</quote><quote>determinato</quote></cit><sense><def>with a firm character</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>resistente</quote><quote>solido</quote><quote>robusto</quote></cit><sense><def>hard to break</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>forte</quote><quote>potente</quote></cit><sense><def>with power or influence</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>forte</quote><quote>impetuoso</quote></cit><sense><def>of wind or water: moving with great force</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>convincente</quote><quote>solido</quote></cit><sense><def>easy to believe, of a reason</def></sense></sense></entry>
+<entry><form><orth>string</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>spago</quote><quote>corda</quote><quote>cordicella</quote></cit><sense><def>thin rope</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>serie</quote><quote>sfilza</quote><quote>sequela</quote></cit><sense><def>several things one after another</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>filo</quote></cit><sense><def>line with beads or pearls on it</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>corda</quote></cit><sense><def>part of a guitar or violin</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>archi</quote></cit><sense><def>in the plural: violins and similar in an orchestra</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>condizioni</quote></cit><sense><def>in the plural: limits attached to an offer</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>stringa</quote></cit><sense><def>in computing: a row of letters or numbers</def></sense></sense></entry>
+<entry><form><orth>side</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>lato</quote><quote>parte</quote></cit><sense><def>left or right part, or one surface</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>fianco</quote></cit><sense><def>part of the body, or place next to someone</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>parte</quote><quote>schieramento</quote><quote>squadra</quote></cit><sense><def>one of two groups against each other</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>aspetto</quote><quote>lato</quote></cit><sense><def>part of a situation or character</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>bordo</quote><quote>margine</quote></cit><sense><def>edge: side of the road</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>parte</quote><quote>ramo</quote></cit><sense><def>part of a family: on my mother's side</def></sense></sense></entry>
+<entry><form><orth>lose sight of</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>perdere di vista</quote></cit><sense><def>to no longer see someone or something</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>perdere di vista</quote><quote>dimenticare</quote></cit><sense><def>to forget something important</def></sense></sense></entry>
+<entry><form><orth>variable</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>variabile</quote><quote>mutevole</quote></cit><sense><def>changing often, or likely to change</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>variabile</quote><quote>regolabile</quote><quote>modificabile</quote></cit><sense><def>that can be changed</def></sense></sense></entry>
+<entry><form><orth>vanilla</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>alla vaniglia</quote><quote>di vaniglia</quote></cit><sense><def>made with or tasting of vanilla</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>standard</quote><quote>ordinario</quote><quote>senza fronzoli</quote></cit><sense><def>plain, with nothing special or extra</def></sense></sense></entry>
+<entry><form><orth>lay back</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>sdraiarsi all'indietro</quote><quote>adagiarsi</quote></cit><sense><def>the past of "lie back", as in "she lay back on the pillows"</def></sense></sense></entry>
+<entry><form><orth>taken for granted</orth></form><gramGrp><pos>phraseologicalUnit</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>dato per scontato</quote></cit><sense><def>believed to be true or always there, without thinking about it</def></sense></sense></entry>
 </body>
   </text>
 </TEI>
