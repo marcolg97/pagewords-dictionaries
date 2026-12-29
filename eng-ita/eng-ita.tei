@@ -13,16 +13,17 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition>2026.12.07+pagewords.15d56f6d</edition>
+        <edition>2026.12.07+pagewords.2f80ab00</edition>
       </editionStmt>
-      <extent>55859 headwords</extent>
+      <extent>68056 headwords</extent>
       <publicationStmt>
         <publisher>Karl Bartel</publisher>
         <availability status="free">
           <p>Copyright (C) 2002-2026 Wiktionary contributors</p>
           <p>Copyright (C) 2014-2026 Karl Bartel (WikDict)</p>
           <p>Licensed under the <ref target="https://creativecommons.org/licenses/by-sa/4.0/legalcode">Creative Commons Attribution-ShareAlike 4.0 International</ref> license</p>
-        <p>Changed for PageWords: 1620 entries added, at the end. They are under the same license.</p></availability>
+          <p>Changed for PageWords: entries added, rewritten and removed; levels, frequencies, irregular forms and examples added. All of it is under the same license, except what the sources below give under another. Every change is listed at https://github.com/marcolg97/pagewords-dictionaries/commits/main/eng-ita/eng-ita.tei.</p>
+        </availability>
         <date>2026-12-07</date>
       </publicationStmt>
       <notesStmt>
@@ -176730,22 +176731,7 @@
         </sense>
       </sense>
     </entry>
-    <entry>
-      <form>
-        <orth>belly flop</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>spanciata</quote>
-        </cit>
-        <sense>
-          <def>style of diving</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>belly flop</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>spanciata</quote><quote>panciata</quote></cit><sense><def>bad dive in which you land flat on your stomach</def></sense></sense></entry>
     <entry>
       <form>
         <orth>bellyache</orth>
@@ -227465,7 +227451,7 @@
         </sense>
       </sense>
     </entry>
-    <entry><form><orth>copyright</orth><pron>/ˈkɑpiˌɹaɪt/</pron><pron>/ˈkɒpiˌɹaɪt/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">B1</usg><usg type="frequency">430</usg><sense><cit type="trans" xml:lang="it"><quote>diritto d'autore</quote><quote>copyright</quote></cit><cit type="example"><lbl>copyright</lbl><quote>This story has a copyright.</quote><cit type="trans" xml:lang="it"><quote>Questa storia è protetta da copyright.</quote></cit><bibl corresp="#tatoeba">2819790 3554108</bibl></cit><cit type="example"><lbl>copyright</lbl><quote>Copyright infringement is against the law.</quote><cit type="trans" xml:lang="it"><quote>La violazione del copyright è contro la legge.</quote></cit><bibl corresp="#tatoeba">5951273 7841176</bibl></cit></sense></entry>
+    <entry><form><orth>copyright</orth><pron>/ˈkɑpiˌɹaɪt/</pron><pron>/ˈkɒpiˌɹaɪt/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">B1</usg><usg type="frequency">430</usg><sense><cit type="trans" xml:lang="it"><quote>diritto d'autore</quote><quote>copyright</quote></cit><cit type="example"><lbl>copyright</lbl><quote>Copyright infringement is against the law.</quote><cit type="trans" xml:lang="it"><quote>La violazione del copyright è contro la legge.</quote></cit><bibl corresp="#tatoeba">5951273 7841176</bibl></cit></sense></entry>
     <entry><form><orth>copyright</orth><pron>/ˈkɑpiˌɹaɪt/</pron><pron>/ˈkɒpiˌɹaɪt/</pron></form><gramGrp><pos>v</pos></gramGrp><usg type="frequency">430</usg><sense><cit type="trans" xml:lang="it"><quote>proteggere col copyright</quote></cit></sense></entry>
     <entry><form><orth>copywriter</orth><pron>/ˈkɒpiˌɹaɪtə/</pron><pron>/ˈkɑːpiˌɹaɪtɚ/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">261</usg><sense><cit type="trans" xml:lang="it"><quote>copywriter</quote><quote>redattore pubblicitario</quote></cit><sense><def>person who writes advertisements</def></sense></sense></entry>
     <entry>
@@ -351983,7 +351969,7 @@
     </entry>
     <entry><form><orth>invest</orth><pron>/ɪnˈvest/</pron><pron>/ɪnˈvɛst/</pron></form><gramGrp><pos>v</pos></gramGrp><usg type="level">B1</usg><usg type="frequency">470</usg><sense><cit type="trans" xml:lang="it"><quote>investire</quote></cit><sense><def>to put money into something to make a profit</def></sense><cit type="example"><lbl>investire</lbl><quote>The government should invest more money in agriculture.</quote><cit type="trans" xml:lang="it"><quote>Il governo dovrebbe investire più soldi nell'agricoltura.</quote></cit><bibl corresp="#tatoeba">1210696 1211193</bibl></cit><cit type="example"><lbl>investire</lbl><quote>I like to invest money in interesting projects.</quote><cit type="trans" xml:lang="it"><quote>Mi piace investire soldi in progetti interessanti.</quote></cit><bibl corresp="#tatoeba">1762556 3564776</bibl></cit></sense><sense><cit type="trans" xml:lang="it"><quote>dedicare</quote><quote>investire</quote></cit><sense><def>to give time or energy</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>conferire a</quote><quote>investire</quote></cit><sense><def>to give someone a power or quality</def></sense></sense></entry>
     <entry><form><orth>investigate</orth><pron>[ɪnˈvɛs.tə.ɡeɪ̯ʔ]</pron><pron>/ɪnˈvɛs.tə.ɡeɪt/</pron><pron>[ɪnˈvɛs.tɪ.ɡeɪ̯t]</pron></form><gramGrp><pos>v</pos></gramGrp><usg type="level">B2</usg><usg type="frequency">468</usg><sense><cit type="trans" xml:lang="it"><quote>indagare su</quote><quote>indagare</quote></cit><sense><def>to try to find the truth about a crime</def></sense><cit type="example"><lbl>indagare su</lbl><quote>We've been ordered to investigate.</quote><cit type="trans" xml:lang="it"><quote>Ci è stato dato l'ordine di investigare.</quote></cit><bibl corresp="#tatoeba">3310144 4350539</bibl></cit></sense><sense><cit type="trans" xml:lang="it"><quote>studiare</quote><quote>esaminare</quote></cit><sense><def>to look carefully at a problem or subject</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>andare a vedere</quote></cit><sense><def>to go and look at what is happening</def></sense></sense></entry>
-    <entry><form><orth>investigation</orth><pron>/ɪnˌvɛs.təˈɡeɪ.ʃən/</pron><pron>/ɪnˌvɛs.tɪˈɡeɪ.ʃən/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">B1</usg><usg type="frequency">486</usg><sense><cit type="trans" xml:lang="it"><quote>indagine</quote><quote>inchiesta</quote></cit><cit type="example"><lbl>indagine</lbl><quote>The police continued their investigation.</quote><cit type="trans" xml:lang="it"><quote>La polizia ha continuato la propria investigazione.</quote></cit><bibl corresp="#tatoeba">238311 4481072</bibl></cit><cit type="example"><lbl>indagine</lbl><quote>Police investigations are continuing.</quote><cit type="trans" xml:lang="it"><quote>Le investigazioni della polizia stanno continuando.</quote></cit><bibl corresp="#tatoeba">5725537 13872704</bibl></cit></sense></entry>
+    <entry><form><orth>investigation</orth><pron>/ɪnˌvɛs.təˈɡeɪ.ʃən/</pron><pron>/ɪnˌvɛs.tɪˈɡeɪ.ʃən/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">B1</usg><usg type="frequency">486</usg><sense><cit type="trans" xml:lang="it"><quote>indagine</quote><quote>inchiesta</quote></cit></sense></entry>
     <entry><form><orth>investigative</orth><pron>/ɪnˈvɛstɪɡətɪv/</pron><pron>/ɪnˈvɛstɪɡeɪtɪv/</pron></form><gramGrp><pos>adj</pos></gramGrp><usg type="frequency">368</usg><sense><cit type="trans" xml:lang="it"><quote>investigativo</quote><quote>d'inchiesta</quote></cit></sense></entry>
     <entry>
       <form>
@@ -424600,7 +424586,7 @@
       </sense>
     </entry>
     <entry><form><orth>ordeal</orth><pron>/ɔɹˈdil/</pron><pron>/ɔːˈdiːl/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">350</usg><sense><cit type="trans" xml:lang="it"><quote>calvario</quote><quote>dura prova</quote><quote>tormento</quote></cit><sense><def>a very painful experience</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>ordalia</quote></cit><sense><def>old trial by pain or danger to prove guilt</def></sense></sense></entry>
-    <entry><form><orth>order</orth><pron>/ˈoɹ.dɚ/</pron><pron>/ˈoː.də/</pron><pron>/ˈɔː.də/</pron><pron>/ˈɔːdə(r)/</pron><pron>[ˈoɹ.ɾɚ]</pron><pron>[ˈoː.ɾə]</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">A1</usg><usg type="frequency">563</usg><sense><cit type="trans" xml:lang="it"><quote>ordine</quote><quote>comando</quote></cit><sense><def>instruction that must be obeyed</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>ordine</quote><quote>sequenza</quote></cit><sense><def>way in which things are arranged</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>ordinazione</quote><quote>ordine</quote></cit><sense><def>request for goods or food</def></sense><cit type="example"><lbl>ordine</lbl><quote>I think you have sent me a wrong order.</quote><cit type="trans" xml:lang="it"><quote>Penso che tu mi abbia mandato un ordine sbagliato.</quote></cit><bibl corresp="#tatoeba">20847 2465281</bibl></cit></sense><sense><cit type="trans" xml:lang="it"><quote>ordine</quote></cit><sense><def>peace and respect for the law</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>ordine</quote><quote>confraternita</quote></cit><sense><def>group of monks or knights</def></sense></sense></entry>
+    <entry><form><orth>order</orth><pron>/ˈoɹ.dɚ/</pron><pron>/ˈoː.də/</pron><pron>/ˈɔː.də/</pron><pron>/ˈɔːdə(r)/</pron><pron>[ˈoɹ.ɾɚ]</pron><pron>[ˈoː.ɾə]</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">A1</usg><usg type="frequency">563</usg><sense><cit type="trans" xml:lang="it"><quote>ordine</quote><quote>comando</quote></cit><sense><def>instruction that must be obeyed</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>ordine</quote><quote>sequenza</quote></cit><sense><def>way in which things are arranged</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>ordinazione</quote><quote>ordine</quote></cit><sense><def>request for goods or food</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>ordine</quote></cit><sense><def>peace and respect for the law</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>ordine</quote><quote>confraternita</quote></cit><sense><def>group of monks or knights</def></sense></sense></entry>
     <entry><form><orth>order</orth><pron>/ˈoɹ.dɚ/</pron><pron>/ˈoː.də/</pron><pron>/ˈɔː.də/</pron><pron>/ˈɔːdə(r)/</pron><pron>[ˈoɹ.ɾɚ]</pron><pron>[ˈoː.ɾə]</pron></form><gramGrp><pos>v</pos></gramGrp><usg type="level">A2</usg><usg type="frequency">563</usg><sense><cit type="trans" xml:lang="it"><quote>ordinare</quote><quote>comandare</quote></cit><sense><def>to tell someone to do something</def></sense><cit type="example"><lbl>ordinare</lbl><quote>I ordered you to get out.</quote><cit type="trans" xml:lang="it"><quote>Ti ho ordinato di uscire.</quote></cit><bibl corresp="#tatoeba">17465 6872300</bibl></cit><cit type="example"><lbl>ordinare</lbl><quote>The doctor ordered me to stay in bed.</quote><cit type="trans" xml:lang="it"><quote>Il dottore mi ha ordinato di restare a letto.</quote></cit><bibl corresp="#tatoeba">27977 1710663</bibl></cit></sense><sense><cit type="trans" xml:lang="it"><quote>ordinare</quote></cit><sense><def>to ask for goods or food</def></sense><cit type="example"><lbl>ordinare</lbl><quote>Why don't we order pizza?</quote><cit type="trans" xml:lang="it"><quote>Perché non ordiniamo della pizza?</quote></cit><bibl corresp="#tatoeba">34785 3067861</bibl></cit></sense><sense><cit type="trans" xml:lang="it"><quote>ordinare</quote><quote>mettere in ordine</quote></cit><sense><def>to arrange</def></sense></sense></entry>
     <entry>
       <form>
@@ -450133,7 +450119,7 @@
     </entry>
     <entry><form><orth>pinewood</orth><pron>/ˈpaɪnwʊd/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">268</usg><sense><cit type="trans" xml:lang="it"><quote>pineta</quote><quote>bosco di pini</quote></cit><sense><def>forest of pines</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>legno di pino</quote><quote>pino</quote></cit><sense><def>wood from a pine tree</def></sense></sense></entry>
     <entry><form><orth>pink</orth><pron>/ˈpiŋk/</pron><pron>/ˈpɪŋk/</pron><pron>[ˈpʰiŋk]</pron><pron>[ˈpʰɪŋk]</pron></form><gramGrp><pos>adj</pos></gramGrp><usg type="level">A1</usg><usg type="frequency">454</usg><sense><cit type="trans" xml:lang="it"><quote>rosa</quote></cit><sense><def>pale red</def></sense><cit type="example"><lbl>rosa</lbl><quote>My sister's car is pink.</quote><cit type="trans" xml:lang="it"><quote>L'auto di mia sorella è rosa.</quote></cit><bibl corresp="#tatoeba">3121857 3121858</bibl></cit></sense><sense><cit type="trans" xml:lang="it"><quote>roseo</quote><quote>arrossato</quote></cit><sense><def>of skin or face: with a healthy or warm colour</def></sense></sense></entry>
-    <entry><form><orth>pink</orth><pron>/ˈpiŋk/</pron><pron>/ˈpɪŋk/</pron><pron>[ˈpʰiŋk]</pron><pron>[ˈpʰɪŋk]</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">A2</usg><usg type="frequency">454</usg><sense><cit type="trans" xml:lang="it"><quote>rosa</quote></cit><sense><def>the colour</def></sense><cit type="example"><lbl>rosa</lbl><quote>Who is the woman dressed in pink?</quote><cit type="trans" xml:lang="it"><quote>Chi è la donna vestita di rosa?</quote></cit><bibl corresp="#tatoeba">68628 1397489</bibl></cit><cit type="example"><lbl>rosa</lbl><quote>She painted her bedroom door a bright pink.</quote><cit type="trans" xml:lang="it"><quote>Dipinse la porta della sua camera di un rosa acceso.</quote></cit><bibl corresp="#pagewords"/></cit></sense><sense><cit type="trans" xml:lang="it"><quote>garofano</quote></cit><sense><def>a small garden flower</def></sense><cit type="example"><lbl>garofano</lbl><quote>He picked some pinks in the garden and put them in water.</quote><cit type="trans" xml:lang="it"><quote>Raccolse qualche garofano in giardino e lo mise nell'acqua.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
+    <entry><form><orth>pink</orth><pron>/ˈpiŋk/</pron><pron>/ˈpɪŋk/</pron><pron>[ˈpʰiŋk]</pron><pron>[ˈpʰɪŋk]</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">A2</usg><usg type="frequency">454</usg><sense><cit type="trans" xml:lang="it"><quote>rosa</quote></cit><sense><def>the colour</def></sense><cit type="example"><lbl>rosa</lbl><quote>Who is the woman dressed in pink?</quote><cit type="trans" xml:lang="it"><quote>Chi è la donna vestita di rosa?</quote></cit><bibl corresp="#tatoeba">68628 1397489</bibl></cit><cit type="example"><lbl>rosa</lbl><quote>She painted her bedroom door a bright pink.</quote><cit type="trans" xml:lang="it"><quote>Dipinse la porta della sua camera di un rosa acceso.</quote></cit><bibl corresp="#pagewords"/></cit></sense><sense><cit type="trans" xml:lang="it"><quote>garofano</quote></cit><sense><def>a small garden flower</def></sense></sense></entry>
     <entry>
       <form>
         <orth>pink jersey</orth>

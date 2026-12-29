@@ -31,7 +31,11 @@ After a change, this says whether the file is well written:
 scripts/make-archive.py --check
 ```
 
-With a folder in place of `--check` it also makes the archive for the app, and prints its name, size and checksum. It uploads nothing. Before a release, change what follows `+pagewords.` in `<edition>`.
+With a folder in place of `--check` it also makes the archive for the app, and prints its name, size and checksum. It uploads nothing. Before a release, change what follows `+pagewords.` in `<edition>`. It is the start of the SHA-256 of the file with FreeDict's edition alone:
+
+```sh
+sed 's/+pagewords\.[0-9a-z]*//' eng-ita/eng-ita.tei | shasum -a 256 | cut -c1-8
+```
 
 ### A new edition of FreeDict
 
