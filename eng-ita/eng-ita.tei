@@ -37880,22 +37880,7 @@
         </sense>
       </sense>
     </entry>
-    <entry>
-      <form>
-        <orth>Electorate of the Palatinate</orth>
-      </form>
-      <gramGrp>
-        <pos>pn</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>Elettorato Palatinato</quote>
-        </cit>
-        <sense>
-          <def>historical territory of the Holy Roman Empire</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>Electorate of the Palatinate</orth></form><gramGrp><pos>pn</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>Elettorato del Palatinato</quote><quote>Elettorato palatino</quote></cit><sense><def>historical territory of the Holy Roman Empire</def></sense></sense></entry>
     <entry>
       <form>
         <orth>Electra</orth>
@@ -75232,36 +75217,7 @@
         </sense>
       </sense>
     </entry>
-    <entry>
-      <form>
-        <orth>Marcion</orth>
-        <pron>/ˈmɑrsiən/</pron>
-        <pron>/ˈmɑrʃiən/</pron>
-        <pron>/ˈmɑrʃən/</pron>
-        <pron>/ˈmɑːsiən/</pron>
-        <pron>/ˈmɑːʃiən/</pron>
-        <pron>/ˈmɑːʃən/</pron>
-      </form>
-      <gramGrp>
-        <pos>pn</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>Marcione</quote>
-        </cit>
-        <sense>
-          <def>male given name</def>
-        </sense>
-      </sense>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>Marcione di Sinope</quote>
-        </cit>
-        <sense>
-          <def>Gnostic theologian</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>Marcion</orth><pron>/ˈmɑrsiən/</pron><pron>/ˈmɑrʃiən/</pron><pron>/ˈmɑrʃən/</pron><pron>/ˈmɑːsiən/</pron><pron>/ˈmɑːʃiən/</pron><pron>/ˈmɑːʃən/</pron></form><gramGrp><pos>pn</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>Marcione</quote></cit><sense><def>early Christian theologian from Sinope</def></sense></sense></entry>
     <entry>
       <form>
         <orth>Marcius</orth>
@@ -83122,24 +83078,7 @@
         </sense>
       </sense>
     </entry>
-    <entry>
-      <form>
-        <orth>Nemean Lion</orth>
-        <pron>/ˌnimi.ən ˈlai.ən/</pron>
-      </form>
-      <gramGrp>
-        <pos>pn</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>leone Nemeo</quote>
-          <quote>leone di Nemea</quote>
-        </cit>
-        <sense>
-          <def>mythical lion of Nemea</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>Nemean Lion</orth><pron>/ˌnimi.ən ˈlai.ən/</pron></form><gramGrp><pos>pn</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>leone di Nemea</quote><quote>leone nemeo</quote></cit><sense><def>mythical lion killed by Hercules</def></sense></sense></entry>
     <entry>
       <form>
         <orth>Nemesis</orth>
@@ -88998,23 +88937,7 @@
         </sense>
       </sense>
     </entry>
-    <entry>
-      <form>
-        <orth>Our Father</orth>
-      </form>
-      <gramGrp>
-        <pos>pn</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>Padre nostro</quote>
-          <quote>Padre Nostro</quote>
-        </cit>
-        <sense>
-          <def>Lord's Prayer</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>Our Father</orth></form><gramGrp><pos>pn</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>Padre nostro</quote></cit><sense><def>Lord's Prayer</def></sense></sense></entry>
     <entry>
       <form>
         <orth>Our Lady</orth>
@@ -165110,23 +165033,7 @@
         </sense>
       </sense>
     </entry>
-    <entry>
-      <form>
-        <orth>athanatism</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <usg type="frequency">0</usg>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>atanatismo</quote>
-        </cit>
-        <sense>
-          <def>philosophy</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>athanatism</orth></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">0</usg><sense><cit type="trans" xml:lang="it"><quote>atanatismo</quote></cit><sense><def>the belief that the soul lives for ever</def></sense></sense></entry>
     <entry>
       <form>
         <orth>athanor</orth>
@@ -169975,24 +169882,7 @@
         </sense>
       </sense>
     </entry>
-    <entry>
-      <form>
-        <orth>baby bottle</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>biberon</quote>
-          <quote>poppatoio</quote>
-          <quote>poppaiola</quote>
-        </cit>
-        <sense>
-          <def>bottle with a teat</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>baby bottle</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>biberon</quote><quote>poppatoio</quote></cit><sense><def>bottle with a teat</def></sense></sense></entry>
     <entry>
       <form>
         <orth>baby boy</orth>
@@ -178737,26 +178627,7 @@
       </sense>
     </entry>
     <entry><form><orth>bidirectional</orth><pron>/ˌbaɪ.dɪˈɹɛk.ʃə.nəl, -daɪ-/</pron></form><gramGrp><pos>adj</pos></gramGrp><usg type="frequency">255</usg><sense><cit type="trans" xml:lang="it"><quote>bidirezionale</quote></cit><sense><def>working in two directions</def></sense></sense></entry>
-    <entry>
-      <form>
-        <orth>bidon</orth>
-        <pron>/-dɒ̃/</pron>
-        <pron>/ˈbidɑn/</pron>
-        <pron>/ˈbiːdɒn/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <usg type="frequency">107</usg>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>bidone</quote>
-        </cit>
-        <sense>
-          <def>container for holding a liquid</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>bidon</orth><pron>/-dɒ̃/</pron><pron>/ˈbidɑn/</pron><pron>/ˈbiːdɒn/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">107</usg><sense><cit type="trans" xml:lang="it"><quote>borraccia</quote></cit><sense><def>water bottle, especially a cyclist's</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>tanica</quote></cit><sense><def>container for liquids</def></sense></sense></entry>
     <entry><form><orth>biennale</orth></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">287</usg><sense><cit type="trans" xml:lang="it"><quote>biennale</quote></cit><sense><def>large art show held every two years</def></sense></sense></entry>
     <entry><form><orth>biennial</orth><pron>/baɪˈɛn.i.əl/</pron></form><gramGrp><pos>adj</pos></gramGrp><usg type="frequency">327</usg><sense><cit type="trans" xml:lang="it"><quote>biennale</quote></cit><sense><def>happening every two years</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>biennale</quote></cit><sense><def>living for two years, of a plant</def></sense></sense></entry>
     <entry><form><orth>biennial</orth><pron>/baɪˈɛn.i.əl/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">327</usg><sense><cit type="trans" xml:lang="it"><quote>biennale</quote></cit><sense><def>event held every two years</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>pianta biennale</quote></cit><sense><def>plant that lives for two years</def></sense></sense></entry>
@@ -228310,22 +228181,7 @@
       </sense>
     </entry>
     <entry><form><orth>corona</orth><pron>/kɵˈronɑ/</pron><pron>/kəˈɹəʊ.nə/</pron><pron>/kəˈɹoʊ.nə/</pron></form><form type="inflected"><orth>coronae</orth></form><gramGrp><pos>n</pos></gramGrp><usg type="level">B2</usg><usg type="frequency">345</usg><sense><cit type="trans" xml:lang="it"><quote>corona</quote></cit><sense><def>ring of light around the sun or moon</def></sense><cit type="example"><lbl>corona</lbl><quote>During the eclipse, the sun's corona glowed around the dark moon.</quote><cit type="trans" xml:lang="it"><quote>Durante l'eclissi la corona del sole brillava intorno alla luna scura.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
-    <entry>
-      <form>
-        <orth>corona glandis</orth>
-        <pron>/kəˈɹəʊnə ˈɡlændɪs/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>corona balanica</quote>
-          <quote>corona glandare</quote>
-          <quote>corona del glande</quote>
-        </cit>
-      </sense>
-    </entry>
+    <entry><form><orth>corona glandis</orth><pron>/kəˈɹəʊnə ˈɡlændɪs/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>corona del glande</quote></cit><sense><def>rounded edge at the base of the head of the penis</def></sense></sense></entry>
     <entry>
       <form>
         <orth>corona glandis penis</orth>
@@ -318131,23 +317987,7 @@
         </sense>
       </sense>
     </entry>
-    <entry>
-      <form>
-        <orth>happy New Year</orth>
-      </form>
-      <gramGrp>
-        <pos>phraseologicalUnit</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>felice anno nuovo</quote>
-          <quote>buon anno</quote>
-        </cit>
-        <sense>
-          <def>Happy New Year</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>happy New Year</orth></form><gramGrp><pos>phraseologicalUnit</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>felice anno nuovo</quote><quote>buon anno</quote></cit><sense><def>greeting used at the start of a new year</def></sense></sense></entry>
     <entry>
       <form>
         <orth>happy as a clam</orth>
@@ -341091,27 +340931,7 @@
       </sense>
     </entry>
     <entry><form><orth>imagine</orth><pron>/ɘˈmɛd͡ʒ.ɘn/</pron><pron>/əˈmæd͡ʒ.ɪn/</pron><pron>/ɪˈmæd͡ʒ.ɪn/</pron></form><gramGrp><pos>v</pos></gramGrp><usg type="level">A1</usg><usg type="frequency">500</usg><sense><cit type="trans" xml:lang="it"><quote>immaginare</quote><quote>immaginarsi</quote></cit><sense><def>to make a picture in your mind</def></sense><cit type="example"><lbl>immaginare</lbl><quote>I can imagine how you felt.</quote><cit type="trans" xml:lang="it"><quote>Posso immaginare come ti sei sentito.</quote></cit><bibl corresp="#tatoeba">17971 373663</bibl></cit><cit type="example"><lbl>immaginare</lbl><quote>Imagine that you have a wife.</quote><cit type="trans" xml:lang="it"><quote>Immagina di avere una moglie.</quote></cit><bibl corresp="#tatoeba">25706 9739472</bibl></cit></sense><sense><cit type="trans" xml:lang="it"><quote>immaginare</quote><quote>supporre</quote><quote>pensare</quote></cit><sense><def>to think that something is probably true</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>credere</quote><quote>illudersi</quote></cit><sense><def>to believe something that is not true</def></sense></sense></entry>
-    <entry>
-      <form>
-        <orth>imago</orth>
-        <pron>/ɪˈmeɪɡoʊ/</pron>
-        <pron>/ɪˈmɑɡoʊ/</pron>
-        <pron>/ɪˈmeɪɡəʊ/</pron>
-        <pron>/ɪˈmɑːɡəʊ/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <usg type="frequency">233</usg>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>imago</quote>
-        </cit>
-        <sense>
-          <def>development stage of an insect</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>imago</orth><pron>/ɪˈmeɪɡoʊ/</pron><pron>/ɪˈmɑɡoʊ/</pron><pron>/ɪˈmeɪɡəʊ/</pron><pron>/ɪˈmɑːɡəʊ/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">233</usg><sense><cit type="trans" xml:lang="it"><quote>imago</quote><quote>insetto adulto</quote></cit><sense><def>the final adult stage of an insect</def></sense></sense></entry>
     <entry><form><orth>imam</orth><pron>/ɪˈmɑːm/</pron><pron>/ˈiːmɑːm/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">359</usg><sense><cit type="trans" xml:lang="it"><quote>imam</quote></cit><sense><def>Muslim religious leader</def></sense></sense></entry>
     <entry>
       <form>
@@ -369155,7 +368975,7 @@
     <entry><form><orth>lifeboat</orth><pron>/ˈlaɪfˌbəʊt/</pron><pron>/ˈlaɪfˌboʊt/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">335</usg><sense><cit type="trans" xml:lang="it"><quote>scialuppa di salvataggio</quote><quote>lancia di salvataggio</quote></cit><sense><def>small boat used to leave a sinking ship</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>nave di soccorso</quote><quote>motovedetta di soccorso</quote></cit><sense><def>boat sent from land to save people</def></sense></sense></entry>
     <entry><form><orth>lifeguard</orth><pron>/ˈlaɪfˌɡɑɹd/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">B1</usg><usg type="frequency">323</usg><sense><cit type="trans" xml:lang="it"><quote>bagnino</quote></cit><cit type="example"><lbl>bagnino</lbl><quote>The lifeguard jumped into the sea to save a swimmer.</quote><cit type="trans" xml:lang="it"><quote>Il bagnino si tuffò in mare per salvare un nuotatore.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
     <entry><form><orth>lifelong</orth><pron>/ˈlaɪf.lɔːŋ/</pron></form><gramGrp><pos>adj</pos></gramGrp><usg type="level">B1</usg><usg type="frequency">375</usg><sense><cit type="trans" xml:lang="it"><quote>di tutta la vita</quote><quote>da sempre</quote><quote>che dura una vita</quote></cit><cit type="example"><lbl>da sempre</lbl><quote>Living by the sea was her lifelong dream, ever since childhood.</quote><cit type="trans" xml:lang="it"><quote>Vivere in riva al mare era il suo sogno da sempre, fin da bambina.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
-    <entry><form><orth>lifestyle</orth><pron>/ˈlaɪfˌstaɪl/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">A2</usg><usg type="frequency">433</usg><sense><cit type="trans" xml:lang="it"><quote>stile di vita</quote><quote>tenore di vita</quote></cit><cit type="example"><lbl>stile di vita</lbl><quote>Their lifestyle is different from ours.</quote><cit type="trans" xml:lang="it"><quote>Il loro stile di vita è diverso dal nostro.</quote></cit><bibl corresp="#tatoeba">1409703 4563282</bibl></cit><cit type="example"><lbl>stile di vita</lbl><quote>She has a healthy lifestyle.</quote><cit type="trans" xml:lang="it"><quote>Ha uno stile di vita salutare.</quote></cit><bibl corresp="#tatoeba">2337243 3497127</bibl></cit></sense></entry>
+    <entry><form><orth>lifestyle</orth><pron>/ˈlaɪfˌstaɪl/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">A2</usg><usg type="frequency">433</usg><sense><cit type="trans" xml:lang="it"><quote>stile di vita</quote><quote>modo di vivere</quote></cit><cit type="example"><lbl>stile di vita</lbl><quote>Their lifestyle is different from ours.</quote><cit type="trans" xml:lang="it"><quote>Il loro stile di vita è diverso dal nostro.</quote></cit><bibl corresp="#tatoeba">1409703 4563282</bibl></cit><cit type="example"><lbl>stile di vita</lbl><quote>She has a healthy lifestyle.</quote><cit type="trans" xml:lang="it"><quote>Ha uno stile di vita salutare.</quote></cit><bibl corresp="#tatoeba">2337243 3497127</bibl></cit></sense></entry>
     <entry><form><orth>lifetime</orth><pron>/ˈlaɪf.taɪm/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">B2</usg><usg type="frequency">441</usg><sense><cit type="trans" xml:lang="it"><quote>vita</quote><quote>arco della vita</quote></cit><sense><def>time during which someone is alive</def></sense><cit type="example"><lbl>vita</lbl><quote>This is the chance of a lifetime.</quote><cit type="trans" xml:lang="it"><quote>Questa è l'occasione di una vita.</quote></cit><bibl corresp="#tatoeba">55614 2068223</bibl></cit><cit type="example"><lbl>vita</lbl><quote>Fear is temporary, but regret can last a lifetime.</quote><cit type="trans" xml:lang="it"><quote>La paura è temporanea, ma il rimpianto può durare tutta la vita.</quote></cit><bibl corresp="#tatoeba">13201556 13201557</bibl></cit><cit type="example"><lbl>vita</lbl><quote>A lifetime is short, but feels long.</quote><cit type="trans" xml:lang="it"><quote>Una vita è breve, ma sembra lunga.</quote></cit><bibl corresp="#tatoeba">388040 5330131</bibl></cit></sense><sense><cit type="trans" xml:lang="it"><quote>durata</quote></cit><sense><def>time during which something exists or works</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>eternità</quote></cit><sense><def>very long time, informal</def></sense></sense></entry>
     <entry><form><orth>lift</orth><pron>/lɪft/</pron></form><gramGrp><pos>v</pos></gramGrp><usg type="level">B1</usg><usg type="frequency">470</usg><sense><cit type="trans" xml:lang="it"><quote>sollevare</quote><quote>alzare</quote></cit><sense><def>to move something up</def></sense><cit type="example"><lbl>alzare</lbl><quote>I have no strength to lift this stone.</quote><cit type="trans" xml:lang="it"><quote>Non ho la forza di alzare questa pietra.</quote></cit><bibl corresp="#tatoeba">249790 3710130</bibl></cit><cit type="example"><lbl>sollevare</lbl><quote>I can't lift my right arm.</quote><cit type="trans" xml:lang="it"><quote>Non riesco a sollevare il braccio destro.</quote></cit><bibl corresp="#tatoeba">27046 4057283</bibl></cit><cit type="example"><lbl>sollevare</lbl><quote>The girl lifted the heavy box with one hand.</quote><cit type="trans" xml:lang="it"><quote>La ragazza ha sollevato la pesante scatola con una mano.</quote></cit><bibl corresp="#tatoeba">44393 839312</bibl></cit></sense><sense><cit type="trans" xml:lang="it"><quote>sollevarsi</quote><quote>alzarsi</quote></cit><sense><def>to move up</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>dissiparsi</quote><quote>diradarsi</quote></cit><sense><def>to disappear, of fog or a sad mood</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>togliere</quote><quote>revocare</quote></cit><sense><def>to end a ban or rule</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>risollevare</quote><quote>tirare su</quote></cit><sense><def>to make someone feel happier</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>rubare</quote><quote>copiare</quote></cit><sense><def>to steal things or ideas</def></sense></sense></entry>
     <entry><form><orth>lift</orth><pron>/lɪft/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">B1</usg><usg type="frequency">470</usg><sense><cit type="trans" xml:lang="it"><quote>ascensore</quote></cit><sense><def>machine that carries people up and down a building</def></sense><cit type="example"><lbl>ascensore</lbl><quote>I took the lift to the third floor.</quote><cit type="trans" xml:lang="it"><quote>Ho preso l'ascensore per il terzo piano.</quote></cit><bibl corresp="#tatoeba">257932 742024</bibl></cit></sense><sense><cit type="trans" xml:lang="it"><quote>passaggio</quote></cit><sense><def>free ride in someone's car</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>sollevamento</quote></cit><sense><def>moving something up</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>carica</quote><quote>sollievo</quote></cit><sense><def>feeling of being happier</def></sense></sense></entry>
@@ -414152,23 +413972,7 @@
         </cit>
       </sense>
     </entry>
-    <entry>
-      <form>
-        <orth>notifiable</orth>
-      </form>
-      <gramGrp>
-        <pos>adj</pos>
-      </gramGrp>
-      <usg type="frequency">192</usg>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>notificabile</quote>
-        </cit>
-        <sense>
-          <def>all senses</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>notifiable</orth></form><gramGrp><pos>adj</pos></gramGrp><usg type="frequency">192</usg><sense><cit type="trans" xml:lang="it"><quote>soggetto a denuncia obbligatoria</quote><quote>da segnalare per legge</quote></cit><sense><def>of a disease or event that must by law be reported to the authorities</def></sense></sense></entry>
     <entry><form><orth>notification</orth><pron>/ˌnəʊtɪfɪˈkeɪʃn̩/</pron><pron>/ˌnoʊtɪfɪˈkeɪʃn̩/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">411</usg><sense><cit type="trans" xml:lang="it"><quote>notifica</quote><quote>avviso</quote><quote>comunicazione</quote></cit><sense><def>message that tells you something</def></sense><cit type="example"><lbl>notifica</lbl><quote>You have one notification.</quote><cit type="trans" xml:lang="it"><quote>Hai una notifica.</quote></cit><bibl corresp="#tatoeba">10657865 11090185</bibl></cit><cit type="example"><lbl>notifica</lbl><quote>Notifications seem to matter more than people.</quote><cit type="trans" xml:lang="it"><quote>Le notifiche sembrano importare più delle persone.</quote></cit><bibl corresp="#tatoeba">13175530 13175531</bibl></cit></sense></entry>
     <entry><form><orth>notify</orth><pron>/ˈnoʊtɪfaɪ/</pron></form><gramGrp><pos>v</pos></gramGrp><usg type="frequency">414</usg><sense><cit type="trans" xml:lang="it"><quote>informare</quote><quote>avvisare</quote><quote>notificare</quote></cit><sense><def>to tell someone officially</def></sense></sense></entry>
     <entry><form><orth>notion</orth><pron>/ˈnoʊʃən/</pron><pron>/ˈnəʊʃən/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">B1</usg><usg type="frequency">426</usg><sense><cit type="trans" xml:lang="it"><quote>idea</quote><quote>nozione</quote><quote>concetto</quote></cit><sense><def>something you know or believe</def></sense><cit type="example"><lbl>nozione</lbl><quote>His notion of welfare is pretty abstract.</quote><cit type="trans" xml:lang="it"><quote>La sua nozione di benessere è piuttosto astratta.</quote></cit><bibl corresp="#tatoeba">287474 10071424</bibl></cit></sense><sense><cit type="trans" xml:lang="it"><quote>capriccio</quote><quote>voglia</quote></cit><sense><def>sudden wish to do something</def></sense></sense></entry>
@@ -421008,20 +420812,7 @@
         </sense>
       </sense>
     </entry>
-    <entry>
-      <form>
-        <orth>on location</orth>
-      </form>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>sul luogo</quote>
-          <quote>sul posto</quote>
-        </cit>
-        <sense>
-          <def>phrase</def>
-        </sense>
-      </sense>
-    </entry>
+<entry><form><orth>on location</orth></form><gramGrp><pos>phraseologicalUnit</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>in esterni</quote><quote>sul posto</quote></cit><sense><def>filmed in a real place and not in a studio</def></sense></sense></entry>
     <entry>
       <form>
         <orth>on offer</orth>
@@ -425577,24 +425368,7 @@
         </sense>
       </sense>
     </entry>
-    <entry>
-      <form>
-        <orth>orienteering</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <usg type="frequency">232</usg>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>orientamento</quote>
-          <quote>orienteering</quote>
-        </cit>
-        <sense>
-          <def>racing across unfamiliar place using a map and compass</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>orienteering</orth></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">232</usg><sense><cit type="trans" xml:lang="it"><quote>orienteering</quote><quote>corsa di orientamento</quote></cit><sense><def>sport of finding your way across country with a map and compass</def></sense></sense></entry>
     <entry><form><orth>orifice</orth><pron>/ˈɒɹɪfɪs/</pron><pron>/ˈɔɹəfɪs/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">293</usg><sense><cit type="trans" xml:lang="it"><quote>orifizio</quote></cit><sense><def>opening, especially in the body</def></sense></sense></entry>
     <entry>
       <form>
@@ -437779,24 +437553,7 @@
         </sense>
       </sense>
     </entry>
-    <entry>
-      <form>
-        <orth>pay back</orth>
-        <pron>/peɪ bæk/</pron>
-      </form>
-      <gramGrp>
-        <pos>v</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>restituire</quote>
-          <quote>ripagare</quote>
-        </cit>
-        <sense>
-          <def>to repay</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>pay back</orth><pron>/peɪ bæk/</pron></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>restituire</quote><quote>ripagare</quote><quote>rimborsare</quote></cit><sense><def>to return money you owe</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>farla pagare a</quote><quote>vendicarsi di</quote></cit><sense><def>to hurt someone because they hurt you</def></sense></sense></entry>
     <entry>
       <form>
         <orth>pay homage to</orth>
@@ -448827,25 +448584,7 @@
         </sense>
       </sense>
     </entry>
-    <entry>
-      <form>
-        <orth>picaresque</orth>
-        <pron>/pɪkəˈɹɛsk/</pron>
-      </form>
-      <gramGrp>
-        <pos>adj</pos>
-      </gramGrp>
-      <usg type="frequency">209</usg>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>picaresco</quote>
-          <quote>picaresca</quote>
-        </cit>
-        <sense>
-          <def>of or pertaining to rogues</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>picaresque</orth><pron>/pɪkəˈɹɛsk/</pron></form><gramGrp><pos>adj</pos></gramGrp><usg type="frequency">209</usg><sense><cit type="trans" xml:lang="it"><quote>picaresco</quote></cit><sense><def>of stories about the adventures of a clever rogue</def></sense></sense></entry>
     <entry>
       <form>
         <orth>picaresque</orth>
@@ -478133,7 +477872,7 @@
       </sense>
     </entry>
     <entry><form><orth>radish</orth><pron>/ˈɹad.ɪʃ/</pron><pron>/ˈɹæd.ɪʃ/</pron><pron>/ˈɹɛd.ɪʃ/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">303</usg><sense><cit type="trans" xml:lang="it"><quote>ravanello</quote></cit></sense></entry>
-    <entry><form><orth>radium</orth><pron>/ˈɹeɪ.dɪ.əm/</pron><pron>/ˈɹeɪ.di.əm/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">B2</usg><usg type="frequency">280</usg><sense><cit type="trans" xml:lang="it"><quote>radio</quote></cit><cit type="example"><lbl>radio</lbl><quote>Watch hands were once painted with radium to glow in the dark.</quote><cit type="trans" xml:lang="it"><quote>Un tempo le lancette degli orologi si dipingevano con il radio perché brillassero al buio.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
+    <entry><form><orth>radium</orth><pron>/ˈɹeɪ.dɪ.əm/</pron><pron>/ˈɹeɪ.di.əm/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">B2</usg><usg type="frequency">280</usg><sense><cit type="trans" xml:lang="it"><quote>radio</quote></cit><sense><def>radioactive metal, a chemical element</def></sense><cit type="example"><lbl>radio</lbl><quote>Watch hands were once painted with radium to glow in the dark.</quote><cit type="trans" xml:lang="it"><quote>Un tempo le lancette degli orologi si dipingevano con il radio perché brillassero al buio.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
     <entry><form><orth>radius</orth><pron>/ˈɹeɪ.di.əs/</pron></form><form type="inflected"><orth>radii</orth></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">388</usg><sense><cit type="trans" xml:lang="it"><quote>raggio</quote></cit><sense><def>distance from the centre of a circle to its edge</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>raggio</quote></cit><sense><def>area around a point, up to a given distance</def></sense><cit type="example"><lbl>raggio</lbl><quote>Her ceaseless caterwauling alarmed every dog within a 500-foot radius.</quote><cit type="trans" xml:lang="it"><quote>Il suo miagolio incessante allarmò ogni cane in un raggio di 500 piedi.</quote></cit><bibl corresp="#tatoeba">710366 3369955</bibl></cit></sense><sense><cit type="trans" xml:lang="it"><quote>radio</quote></cit><sense><def>bone in the lower arm</def></sense></sense></entry>
     <entry>
       <form>
@@ -481225,23 +480964,7 @@
     </entry>
     <entry><form><orth>recovery</orth><pron>/ɹəˈkʌvɹi/</pron><pron>/ɹɪˈkʌvɹi/</pron><pron>/ɹɪˈkʌvəɹi/</pron><pron>/ɹəˈkʌvəɹi/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">B1</usg><usg type="frequency">459</usg><sense><cit type="trans" xml:lang="it"><quote>guarigione</quote><quote>ripresa</quote></cit><sense><def>getting well again after an illness</def></sense><cit type="example"><lbl>guarigione</lbl><quote>This new medicine may aid your recovery.</quote><cit type="trans" xml:lang="it"><quote>Questa nuova medicina potrebbe aiutare il tuo recupero.</quote></cit><bibl corresp="#tatoeba">58346 971701</bibl></cit><cit type="example"><lbl>guarigione</lbl><quote>I wish you a speedy recovery.</quote><cit type="trans" xml:lang="it"><quote>Ti auguro una veloce guarigione.</quote></cit><bibl corresp="#tatoeba">5168857 7705357</bibl></cit></sense><sense><cit type="trans" xml:lang="it"><quote>ripresa</quote></cit><sense><def>return to a better state, of business or a country</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>recupero</quote></cit><sense><def>getting back something lost or stolen</def></sense></sense></entry>
     <entry><form><orth>recreation</orth><pron>/ˌɹɛkɹiˈeɪʃən/</pron><pron>/(ˌ)ɹɛkɹiˈeɪʃən/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">B2</usg><usg type="frequency">406</usg><sense><cit type="trans" xml:lang="it"><quote>svago</quote><quote>divertimento</quote><quote>ricreazione</quote></cit><cit type="example"><lbl>svago</lbl><quote>After a week of hard work, everyone needs some time for recreation.</quote><cit type="trans" xml:lang="it"><quote>Dopo una settimana di duro lavoro, tutti hanno bisogno di un po' di tempo per lo svago.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
-    <entry>
-      <form>
-        <orth>recreation room</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>sala giochi</quote>
-          <quote>tavernetta</quote>
-        </cit>
-        <sense>
-          <def>room used for a variety of purposes</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>recreation room</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>sala ricreativa</quote><quote>sala giochi</quote><quote>tavernetta</quote></cit><sense><def>room for games and relaxing</def></sense></sense></entry>
     <entry><form><orth>recreational</orth></form><gramGrp><pos>adj</pos></gramGrp><usg type="frequency">391</usg><sense><cit type="trans" xml:lang="it"><quote>ricreativo</quote><quote>di svago</quote></cit><sense><def>done for fun in free time</def></sense></sense></entry>
     <entry>
       <form>
@@ -488312,7 +488035,7 @@
       </sense>
     </entry>
     <entry><form><orth>rig</orth><pron>/ɹəɡ/</pron><pron>/ɹɪɡ/</pron><pron>/ɾɪɡ/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">397</usg><sense><cit type="trans" xml:lang="it"><quote>piattaforma petrolifera</quote><quote>impianto di trivellazione</quote></cit><sense><def>structure for getting oil</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>attrezzatura</quote><quote>apparecchiatura</quote></cit><sense><def>equipment for a special purpose</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>autoarticolato</quote><quote>camion</quote></cit><sense><def>large truck</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>attrezzatura</quote><quote>sartiame</quote></cit><sense><def>masts, sails and ropes of a ship</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>tenuta</quote><quote>abbigliamento</quote></cit><sense><def>set of clothes</def></sense></sense></entry>
-    <entry><form><orth>rig</orth><pron>/ɹəɡ/</pron><pron>/ɹɪɡ/</pron><pron>/ɾɪɡ/</pron></form><gramGrp><pos>v</pos></gramGrp><usg type="frequency">397</usg><sense><cit type="trans" xml:lang="it"><quote>attrezzare</quote><quote>armare</quote></cit><sense><def>to fit a ship with sails and ropes</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>truccare</quote><quote>manipolare</quote></cit><sense><def>to arrange a result dishonestly</def></sense><cit type="example"><lbl>truccare</lbl><quote>That game was rigged.</quote><cit type="trans" xml:lang="it"><quote>Quel gioco era truccato.</quote></cit><bibl corresp="#tatoeba">4558278 13518090</bibl></cit><cit type="example"><lbl>truccare</lbl><quote>The elections were rigged.</quote><cit type="trans" xml:lang="it"><quote>Le elezioni sono state truccate.</quote></cit><bibl corresp="#tatoeba">10987405 11014104</bibl></cit></sense><sense><cit type="trans" xml:lang="it"><quote>montare</quote><quote>improvvisare</quote></cit><sense><def>to build quickly with what you have</def></sense></sense></entry>
+    <entry><form><orth>rig</orth><pron>/ɹəɡ/</pron><pron>/ɹɪɡ/</pron><pron>/ɾɪɡ/</pron></form><gramGrp><pos>v</pos></gramGrp><usg type="frequency">397</usg><sense><cit type="trans" xml:lang="it"><quote>truccare</quote><quote>manipolare</quote></cit><sense><def>to arrange a result dishonestly</def></sense><cit type="example"><lbl>truccare</lbl><quote>That game was rigged.</quote><cit type="trans" xml:lang="it"><quote>Quel gioco era truccato.</quote></cit><bibl corresp="#tatoeba">4558278 13518090</bibl></cit><cit type="example"><lbl>truccare</lbl><quote>The elections were rigged.</quote><cit type="trans" xml:lang="it"><quote>Le elezioni sono state truccate.</quote></cit><bibl corresp="#tatoeba">10987405 11014104</bibl></cit></sense><sense><cit type="trans" xml:lang="it"><quote>attrezzare</quote><quote>armare</quote></cit><sense><def>to fit a ship with sails and ropes</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>montare</quote><quote>improvvisare</quote></cit><sense><def>to build quickly with what you have</def></sense></sense></entry>
     <entry>
       <form>
         <orth>rigatoni</orth>
@@ -530568,25 +530291,7 @@
     <entry><form><orth>strategically</orth><pron>/ˈsʈræː.ʈe.d͡ʒɪ.kli/</pron><pron>/stɹəˈtiː.d͡ʒɪ.kli/</pron><pron>/stɹəˈti.d͡ʒɪ.kli/</pron></form><gramGrp><pos>adv</pos></gramGrp><usg type="frequency">345</usg><sense><cit type="trans" xml:lang="it"><quote>strategicamente</quote></cit><sense><def>as part of a clever plan</def></sense></sense></entry>
     <entry><form><orth>strategist</orth><pron>/ˈstɹætəd͡ʒɪst/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">338</usg><sense><cit type="trans" xml:lang="it"><quote>stratega</quote></cit><sense><def>person who plans strategies</def></sense></sense></entry>
     <entry><form><orth>strategy</orth><pron>[ˈstɹæɾ.ə.d͡ʒi]</pron><pron>/ˈstɹæt.ɪ.d͡ʒi/</pron><pron>[ˈstɹæɾ.ɪ.d͡ʒi]</pron><pron>/ˈstɹæt.ə.d͡ʒi/</pron><pron>[ˈstɹɛɾ.ɪ.d͡ʒi]</pron><pron>/ˈstɹɛt.ɪ.d͡ʒi/</pron><pron>/ˈstɹæt.ɪ.d͡ʒɪ/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">A2</usg><usg type="frequency">487</usg><sense><cit type="trans" xml:lang="it"><quote>strategia</quote></cit><cit type="example"><lbl>strategia</lbl><quote>Hope is not a strategy.</quote><cit type="trans" xml:lang="it"><quote>La speranza non è una strategia.</quote></cit><bibl corresp="#tatoeba">2298 388772</bibl></cit><cit type="example"><lbl>strategia</lbl><quote>May I suggest another strategy?</quote><cit type="trans" xml:lang="it"><quote>Posso suggerire un'altra strategia?</quote></cit><bibl corresp="#tatoeba">3680888 3681279</bibl></cit></sense></entry>
-    <entry>
-      <form>
-        <orth>strath</orth>
-        <pron>/stræh/</pron>
-        <pron>/stɹæθ/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <usg type="frequency">193</usg>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>strath</quote>
-        </cit>
-        <sense>
-          <def>wide, flat river valley</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>strath</orth><pron>/stræh/</pron><pron>/stɹæθ/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">193</usg><sense><cit type="trans" xml:lang="it"><quote>ampia valle fluviale</quote><quote>ampia vallata</quote></cit><sense><def>wide, flat river valley in Scotland</def></sense></sense></entry>
     <entry><form><orth>stratification</orth></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">277</usg><sense><cit type="trans" xml:lang="it"><quote>stratificazione</quote></cit><sense><def>division into layers or social classes</def></sense></sense></entry>
     <entry>
       <form>
@@ -541361,23 +541066,7 @@
         </sense>
       </sense>
     </entry>
-    <entry>
-      <form>
-        <orth>talk out of turn</orth>
-      </form>
-      <gramGrp>
-        <pos>v</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>parlare fuori tempo</quote>
-          <quote>parlare prima del proprio turno</quote>
-        </cit>
-        <sense>
-          <def>speak when not allowed to</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>talk out of turn</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>parlare a sproposito</quote><quote>parlare troppo</quote></cit><sense><def>to say something you should not say</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>parlare senza permesso</quote></cit><sense><def>to speak when it is not your turn</def></sense></sense></entry>
     <entry>
       <form>
         <orth>talk shop</orth>
@@ -543423,24 +543112,7 @@
       </sense>
     </entry>
     <entry><form><orth>tearful</orth><pron>/ˈtɪɹfəl/</pron><pron>/ˈtɪɹfʊl/</pron><pron>/ˈtɪə(ɹ)fəl/</pron><pron>/ˈtɪə(ɹ)fʊl/</pron></form><gramGrp><pos>adj</pos></gramGrp><usg type="frequency">299</usg><sense><cit type="trans" xml:lang="it"><quote>in lacrime</quote><quote>piangente</quote><quote>lacrimoso</quote></cit><sense><def>crying or about to cry</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>commovente</quote><quote>straziante</quote><quote>strappalacrime</quote></cit><sense><def>making people cry</def></sense></sense></entry>
-    <entry>
-      <form>
-        <orth>tearjerker</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <usg type="frequency">208</usg>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>strappalacrime</quote>
-          <quote>lacrimoso</quote>
-        </cit>
-        <sense>
-          <def>emotionally charged dramatic work</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>tearjerker</orth></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">208</usg><sense><cit type="trans" xml:lang="it"><quote>strappalacrime</quote><quote>film strappalacrime</quote><quote>storia strappalacrime</quote></cit><sense><def>very sad film, book or play that makes people cry</def></sense></sense></entry>
     <entry><form><orth>teary</orth><pron>/ˈtiəɹi/</pron><pron>/ˈtiɹe/</pron><pron>/ˈtiɹi/</pron><pron>/ˈtiɹɪ/</pron><pron>/ˈtɛːɹi/</pron><pron>/ˈtɪəɹi/</pron><pron>/ˈtɪɚi/</pron><pron>/ˈtɪɹi/</pron></form><gramGrp><pos>adj</pos></gramGrp><usg type="frequency">284</usg><sense><cit type="trans" xml:lang="it"><quote>in lacrime</quote><quote>pieno di lacrime</quote></cit><sense><def>crying or about to cry</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>lacrimoso</quote><quote>strappalacrime</quote></cit><sense><def>making people cry</def></sense></sense></entry>
     <entry><form><orth>tease</orth><pron>/tiːz/</pron></form><gramGrp><pos>v</pos></gramGrp><usg type="level">B2</usg><usg type="frequency">382</usg><sense><cit type="trans" xml:lang="it"><quote>prendere in giro</quote><quote>stuzzicare</quote><quote>punzecchiare</quote></cit><sense><def>to laugh at someone, in a friendly or unkind way</def></sense><cit type="example"><lbl>prendere in giro</lbl><quote>His sisters teased him about his new haircut all evening.</quote><cit type="trans" xml:lang="it"><quote>Le sorelle lo presero in giro tutta la sera per il nuovo taglio di capelli.</quote></cit><bibl corresp="#pagewords"/></cit></sense><sense><cit type="trans" xml:lang="it"><quote>provocare</quote><quote>stuzzicare</quote></cit><sense><def>to excite someone without giving what he or she wants</def></sense><cit type="example"><lbl>stuzzicare</lbl><quote>Stop teasing the dog with that bone and give it to him.</quote><cit type="trans" xml:lang="it"><quote>Smettila di stuzzicare il cane con quell'osso e daglielo.</quote></cit><bibl corresp="#pagewords"/></cit></sense><sense><cit type="trans" xml:lang="it"><quote>districare</quote><quote>cardare</quote></cit><sense><def>to separate hair or wool gently</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>cotonare</quote></cit><sense><def>to comb hair so that it looks thicker, in American English</def></sense></sense></entry>
 <entry><form><orth>tease</orth></form><gramGrp><pos>n</pos></gramGrp><usg type="level">B1</usg><usg type="frequency">382</usg><sense><cit type="trans" xml:lang="it"><quote>burlone</quote><quote>canzonatore</quote></cit><sense><def>person who likes making jokes about others</def></sense><cit type="example"><lbl>burlone</lbl><quote>Don't believe everything Grandpa says; he's a terrible tease.</quote><cit type="trans" xml:lang="it"><quote>Non credere a tutto quello che dice il nonno: è un gran burlone.</quote></cit><bibl corresp="#pagewords"/></cit></sense><sense><cit type="trans" xml:lang="it"><quote>provocatore</quote><quote>civetta</quote></cit><sense><def>person who excites others without giving what they want</def></sense><cit type="example"><lbl>provocatore</lbl><quote>She smiled, flirted and then walked away; what a tease!</quote><cit type="trans" xml:lang="it"><quote>Sorrise, flirtò e poi se ne andò: che provocatrice!</quote></cit><bibl corresp="#pagewords"/></cit></sense><sense><cit type="trans" xml:lang="it"><quote>presa in giro</quote><quote>scherzo</quote></cit><sense><def>a joke about someone</def></sense></sense></entry>
@@ -549353,24 +549025,7 @@
         </sense>
       </sense>
     </entry>
-    <entry>
-      <form>
-        <orth>thermologist</orth>
-        <pron>/θə(ɹ)ˈmɒləd͡ʒɪst/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <usg type="frequency">0</usg>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>termogista</quote>
-        </cit>
-        <sense>
-          <def>one who practices thermology</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>thermologist</orth><pron>/θə(ɹ)ˈmɒləd͡ʒɪst/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="frequency">0</usg><sense><cit type="trans" xml:lang="it"><quote>termologo</quote></cit><sense><def>person who practises thermology</def></sense></sense></entry>
     <entry>
       <form>
         <orth>thermomanometer</orth>
@@ -553452,22 +553107,7 @@
         </sense>
       </sense>
     </entry>
-    <entry>
-      <form>
-        <orth>tip one's hat</orth>
-      </form>
-      <gramGrp>
-        <pos>v</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>scappellarsi</quote>
-        </cit>
-        <sense>
-          <def>honour</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>tip one's hat</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>togliersi il cappello</quote><quote>salutare col cappello</quote></cit><sense><def>to touch or lift your hat as a greeting</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>fare tanto di cappello</quote><quote>rendere omaggio</quote></cit><sense><def>to show respect or admiration for someone</def></sense></sense></entry>
     <entry>
       <form>
         <orth>tip-off</orth>
@@ -564943,7 +564583,7 @@
         </sense>
       </sense>
     </entry>
-    <entry><form><orth>uh</orth><pron>/ə/</pron><pron>/ʌː/</pron></form><gramGrp><pos>interjection</pos></gramGrp><usg type="frequency">426</usg><sense><cit type="trans" xml:lang="it"><quote>ehm</quote><quote>boh</quote><quote>mah</quote></cit><sense><def>shows that you are not sure</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>uh</quote></cit><sense><def>sound made while thinking what to say</def></sense></sense></entry>
+    <entry><form><orth>uh</orth><pron>/ə/</pron><pron>/ʌː/</pron></form><gramGrp><pos>interjection</pos></gramGrp><usg type="frequency">426</usg><sense><cit type="trans" xml:lang="it"><quote>ehm</quote><quote>uh</quote></cit><sense><def>sound made while thinking what to say</def></sense></sense></entry>
     <entry>
       <form>
         <orth>uhlan</orth>
@@ -571398,24 +571038,7 @@
     </entry>
     <entry><form><orth>use</orth><pron>/(j)ɪu̯z/</pron><pron>/juz/</pron><pron>/juːz/</pron><pron>/jʉz/</pron><pron>/jʉːz/</pron><pron>[jɪu̯z]</pron><pron>[jʉːz]</pron></form><gramGrp><pos>v</pos></gramGrp><usg type="level">A1</usg><usg type="frequency">581</usg><sense><cit type="trans" xml:lang="it"><quote>usare</quote><quote>utilizzare</quote><quote>adoperare</quote></cit><sense><def>to do something with a tool or thing</def></sense><cit type="example"><lbl>usare</lbl><quote>May I use the telephone for a while?</quote><cit type="trans" xml:lang="it"><quote>Posso usare il telefono per un po'?</quote></cit><bibl corresp="#tatoeba">39958 5072110</bibl></cit></sense><sense><cit type="trans" xml:lang="it"><quote>consumare</quote></cit><sense><def>to finish an amount of something</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>sfruttare</quote><quote>approfittare di</quote></cit><sense><def>to treat a person unfairly</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>essere solito</quote><quote>solere</quote></cit><sense><def>used to: past habit</def></sense></sense></entry>
     <entry><form><orth>use</orth><pron>/(j)ɪu̯s/</pron><pron>/jus/</pron><pron>/juːs/</pron><pron>/jʉs/</pron><pron>/jʉːs/</pron><pron>[jɪu̯s]</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">A2</usg><usg type="frequency">581</usg><sense><cit type="trans" xml:lang="it"><quote>uso</quote><quote>utilizzo</quote><quote>impiego</quote></cit><sense><def>act of using</def></sense><cit type="example"><lbl>uso</lbl><quote>I'll keep this for future use.</quote><cit type="trans" xml:lang="it"><quote>Terrò questo per un uso futuro.</quote></cit><bibl corresp="#tatoeba">54943 5784351</bibl></cit></sense><sense><cit type="trans" xml:lang="it"><quote>utilità</quote><quote>scopo</quote></cit><sense><def>purpose or advantage: what is the use</def></sense></sense></entry>
-    <entry>
-      <form>
-        <orth>use a sledgehammer to crack a nut</orth>
-        <pron>/ˌjuːz‿ə ˈslɛd͡ʒhæmə tə ˌkɹæk‿ə ˈnʌt/</pron>
-        <pron>/ˌjuz‿ə ˈslɛd͡ʒhæmɚ tə ˌkɹæk‿ə ˈnʌt/</pron>
-      </form>
-      <gramGrp>
-        <pos>v</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>sparare agli uccellini col cannone</quote>
-        </cit>
-        <sense>
-          <def>to use disproportionate or significantly excessive force to carry out an action</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>use a sledgehammer to crack a nut</orth><pron>/ˌjuːz‿ə ˈslɛd͡ʒhæmə tə ˌkɹæk‿ə ˈnʌt/</pron><pron>/ˌjuz‿ə ˈslɛd͡ʒhæmɚ tə ˌkɹæk‿ə ˈnʌt/</pron></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>sparare alle mosche col cannone</quote></cit><sense><def>to use far more force than a small job needs</def></sense></sense></entry>
     <entry>
       <form>
         <orth>use case</orth>
@@ -594037,7 +593660,7 @@
 <entry><form><orth>refurbishment</orth></form><gramGrp><pos>n</pos></gramGrp><usg type="level">C1</usg><usg type="frequency">316</usg><sense><cit type="trans" xml:lang="it"><quote>ristrutturazione</quote><quote>rinnovo</quote></cit><sense><def>making a building look new</def></sense><cit type="example"><lbl>ristrutturazione</lbl><quote>The library is closed for refurbishment and will reopen with new furniture.</quote><cit type="trans" xml:lang="it"><quote>La biblioteca è chiusa per ristrutturazione e riaprirà con mobili nuovi.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
 <entry><form><orth>lethargy</orth></form><gramGrp><pos>n</pos></gramGrp><usg type="level">C1</usg><usg type="frequency">269</usg><sense><cit type="trans" xml:lang="it"><quote>letargia</quote><quote>torpore</quote></cit><sense><def>lack of energy</def></sense><cit type="example"><lbl>torpore</lbl><quote>A strange lethargy kept him in bed until noon every day.</quote><cit type="trans" xml:lang="it"><quote>Uno strano torpore lo teneva a letto fino a mezzogiorno ogni giorno.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
 <entry><form><orth>disquieting</orth></form><gramGrp><pos>adj</pos></gramGrp><usg type="level">C1</usg><usg type="frequency">233</usg><sense><cit type="trans" xml:lang="it"><quote>inquietante</quote></cit><sense><def>making one worried</def></sense><cit type="example"><lbl>inquietante</lbl><quote>There was something disquieting about the silence in the crowded room.</quote><cit type="trans" xml:lang="it"><quote>C'era qualcosa di inquietante nel silenzio di quella stanza affollata.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
-<entry><form><orth>conjure</orth></form><gramGrp><pos>v</pos></gramGrp><usg type="level">C1</usg><usg type="frequency">350</usg><sense><cit type="trans" xml:lang="it"><quote>evocare</quote></cit><sense><def>to bring to the mind</def></sense><cit type="example"><lbl>evocare</lbl><quote>That old song conjures memories of summers at my grandmother's house.</quote><cit type="trans" xml:lang="it"><quote>Quella vecchia canzone evoca i ricordi delle estati a casa di mia nonna.</quote></cit><bibl corresp="#pagewords"/></cit></sense><sense><cit type="trans" xml:lang="it"><quote>fare giochi di prestigio</quote></cit><sense><def>to do magic tricks</def></sense><cit type="example"><lbl>fare giochi di prestigio</lbl><quote>My uncle used to conjure at parties, pulling coins from our ears.</quote><cit type="trans" xml:lang="it"><quote>Mio zio faceva giochi di prestigio alle feste, tirandoci fuori monete dalle orecchie.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
+<entry><form><orth>conjure</orth></form><gramGrp><pos>v</pos></gramGrp><usg type="level">C1</usg><usg type="frequency">350</usg><sense><cit type="trans" xml:lang="it"><quote>evocare</quote></cit><sense><def>to bring to the mind</def></sense><cit type="example"><lbl>evocare</lbl><quote>That old song conjures memories of summers at my grandmother's house.</quote><cit type="trans" xml:lang="it"><quote>Quella vecchia canzone evoca i ricordi delle estati a casa di mia nonna.</quote></cit><bibl corresp="#pagewords"/></cit></sense><sense><cit type="trans" xml:lang="it"><quote>far apparire</quote><quote>evocare</quote></cit><sense><def>to make something appear, as if by magic</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>fare giochi di prestigio</quote></cit><sense><def>to do magic tricks</def></sense><cit type="example"><lbl>fare giochi di prestigio</lbl><quote>My uncle used to conjure at parties, pulling coins from our ears.</quote><cit type="trans" xml:lang="it"><quote>Mio zio faceva giochi di prestigio alle feste, tirandoci fuori monete dalle orecchie.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
 <entry><form><orth>revere</orth></form><gramGrp><pos>v</pos></gramGrp><usg type="level">C1</usg><usg type="frequency">315</usg><sense><cit type="trans" xml:lang="it"><quote>venerare</quote><quote>riverire</quote></cit><sense><def>to respect deeply</def></sense><cit type="example"><lbl>venerare</lbl><quote>The villagers revered the old healer and bowed when she passed.</quote><cit type="trans" xml:lang="it"><quote>Gli abitanti del villaggio veneravano la vecchia guaritrice e si inchinavano al suo passaggio.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
 <entry><form><orth>harbour</orth></form><gramGrp><pos>v</pos></gramGrp><usg type="level">C1</usg><usg type="frequency">404</usg><sense><cit type="trans" xml:lang="it"><quote>covare</quote><quote>nutrire</quote></cit><sense><def>to keep a feeling secretly</def></sense><cit type="example"><lbl>nutrire</lbl><quote>I still harbour doubts about whether he told us everything.</quote><cit type="trans" xml:lang="it"><quote>Nutro ancora dei dubbi sul fatto che ci abbia detto tutto.</quote></cit><bibl corresp="#pagewords"/></cit></sense><sense><cit type="trans" xml:lang="it"><quote>dare rifugio a</quote></cit><sense><def>to hide a criminal</def></sense><cit type="example"><lbl>dare rifugio a</lbl><quote>Anyone who harboured the wanted men risked prison.</quote><cit type="trans" xml:lang="it"><quote>Chiunque desse rifugio ai ricercati rischiava la prigione.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
 <entry><form><orth>battered</orth></form><gramGrp><pos>adj</pos></gramGrp><usg type="level">C1</usg><usg type="frequency">341</usg><sense><cit type="trans" xml:lang="it"><quote>malconcio</quote><quote>ammaccato</quote></cit><sense><def>damaged by use</def></sense><cit type="example"><lbl>malconcio</lbl><quote>He carried a battered suitcase held together with string.</quote><cit type="trans" xml:lang="it"><quote>Portava una valigia malconcia, tenuta insieme con lo spago.</quote></cit><bibl corresp="#pagewords"/></cit></sense><sense><cit type="trans" xml:lang="it"><quote>maltrattato</quote><quote>picchiato</quote></cit><sense><def>of a victim of violence</def></sense><cit type="example"><lbl>maltrattato</lbl><quote>The charity runs a shelter for battered women and their children.</quote><cit type="trans" xml:lang="it"><quote>L'associazione gestisce un rifugio per donne maltrattate e i loro figli.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
@@ -595345,22 +594968,7 @@
         </sense>
       </sense>
     </entry>
-    <entry>
-      <form>
-        <orth>belly-flop</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>spanciata</quote>
-        </cit>
-        <sense>
-          <def>style of diving</def>
-        </sense>
-      </sense>
-    </entry>
+    <entry><form><orth>belly-flop</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>spanciata</quote><quote>panciata</quote></cit><sense><def>bad dive in which you land flat on your stomach</def></sense></sense></entry>
     <entry>
       <form>
         <orth>bicolor</orth>
@@ -615768,7 +615376,7 @@
 <entry><form><orth>antipollution</orth></form><gramGrp><pos>adj</pos></gramGrp><usg type="frequency">0</usg><sense><cit type="trans" xml:lang="it"><quote>antinquinamento</quote></cit><sense><def>intended to reduce pollution</def></sense><cit type="example"><lbl>antinquinamento</lbl><quote>New antipollution laws forced the factory to clean its smoke.</quote><cit type="trans" xml:lang="it"><quote>Le nuove leggi antinquinamento costrinsero la fabbrica a depurare i fumi.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
 <entry><form><orth>glamourous</orth></form><gramGrp><pos>adj</pos></gramGrp><usg type="level">B2</usg><usg type="frequency">203</usg><sense><cit type="trans" xml:lang="it"><quote>affascinante</quote><quote>elegante</quote><quote>glamour</quote></cit><sense><def>attractive and exciting (less common spelling of glamorous)</def></sense><cit type="example"><lbl>affascinante</lbl><quote>In her long silver dress, she looked as glamourous as a film star.</quote><cit type="trans" xml:lang="it"><quote>Con il lungo abito argentato, era affascinante come una stella del cinema.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
 <entry><form><orth>ashamed</orth></form><gramGrp><pos>adj</pos></gramGrp><usg type="level">B1</usg><usg type="frequency">406</usg><sense><cit type="trans" xml:lang="it"><quote>imbarazzato</quote><quote>pieno di vergogna</quote><quote>che si vergogna</quote></cit><sense><def>feeling shame</def></sense><cit type="example"><lbl>pieno di vergogna</lbl><quote>She was ashamed of lying to her best friend.</quote><cit type="trans" xml:lang="it"><quote>Era piena di vergogna per aver mentito alla sua migliore amica.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
-<entry><form><orth>dizzy</orth><pron>/ˈdɪzi/</pron></form><gramGrp><pos>adj</pos></gramGrp><usg type="level">A2</usg><usg type="frequency">351</usg><sense><cit type="trans" xml:lang="it"><quote>stordito</quote><quote>che ha le vertigini</quote><quote>che ha il capogiro</quote></cit><sense><def>feeling that everything is turning</def></sense><cit type="example"><lbl>stordito</lbl><quote>I felt dizzy after the ride and had to sit down.</quote><cit type="trans" xml:lang="it"><quote>Dopo il giro in giostra mi sentivo stordito e dovetti sedermi.</quote></cit><bibl corresp="#pagewords"/></cit></sense><sense><cit type="trans" xml:lang="it"><quote>vertiginoso</quote></cit><sense><def>so high or fast that your head turns</def></sense><cit type="example"><lbl>vertiginoso</lbl><quote>The path climbed to dizzy heights above the sea.</quote><cit type="trans" xml:lang="it"><quote>Il sentiero saliva fino ad altezze vertiginose sopra il mare.</quote></cit><bibl corresp="#pagewords"/></cit></sense><sense><cit type="trans" xml:lang="it"><quote>svampito</quote><quote>sventato</quote></cit><sense><def>informal: silly and forgetful</def></sense></sense></entry>
+<entry><form><orth>dizzy</orth><pron>/ˈdɪzi/</pron></form><gramGrp><pos>adj</pos></gramGrp><usg type="level">A2</usg><usg type="frequency">351</usg><sense><cit type="trans" xml:lang="it"><quote>che ha le vertigini</quote><quote>che ha il capogiro</quote><quote>stordito</quote></cit><sense><def>feeling that everything is turning</def></sense><cit type="example"><lbl>stordito</lbl><quote>I felt dizzy after the ride and had to sit down.</quote><cit type="trans" xml:lang="it"><quote>Dopo il giro in giostra mi sentivo stordito e dovetti sedermi.</quote></cit><bibl corresp="#pagewords"/></cit></sense><sense><cit type="trans" xml:lang="it"><quote>vertiginoso</quote></cit><sense><def>so high or fast that your head turns</def></sense><cit type="example"><lbl>vertiginoso</lbl><quote>The path climbed to dizzy heights above the sea.</quote><cit type="trans" xml:lang="it"><quote>Il sentiero saliva fino ad altezze vertiginose sopra il mare.</quote></cit><bibl corresp="#pagewords"/></cit></sense><sense><cit type="trans" xml:lang="it"><quote>svampito</quote><quote>sventato</quote></cit><sense><def>informal: silly and forgetful</def></sense></sense></entry>
 <entry><form><orth>handicapped</orth><pron>/ˈhændikæpt/</pron></form><gramGrp><pos>adj</pos></gramGrp><usg type="level">A2</usg><usg type="frequency">342</usg><sense><cit type="trans" xml:lang="it"><quote>disabile</quote><quote>handicappato</quote></cit><sense><def>having a disability (dated and now offensive)</def></sense><cit type="example"><lbl>disabile</lbl><quote>In those days, few schools had lifts for handicapped pupils.</quote><cit type="trans" xml:lang="it"><quote>A quei tempi poche scuole avevano l'ascensore per gli alunni disabili.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
 <entry><form><orth>drawer</orth><pron>/dɹɔɹ/</pron><pron>/dɹɔː(ɹ)/</pron><pron>/ˈdɹɑ.ɚ/</pron><pron>/ˈdɹɔ.ɚ/</pron><pron>/ˈdɹɔːɹə(ɹ)/</pron><pron>/ˈdɹɔː.əɹ/</pron><pron>/ˈdɹɔː.ə(ɹ)/</pron></form><gramGrp><pos>n</pos></gramGrp><usg type="level">A2</usg><usg type="frequency">378</usg><sense><cit type="trans" xml:lang="it"><quote>cassetto</quote></cit><sense><def>part of a desk or cupboard that slides out</def></sense><cit type="example"><lbl>cassetto</lbl><quote>The pens and paper are in the top drawer of the desk.</quote><cit type="trans" xml:lang="it"><quote>Le penne e la carta sono nel primo cassetto della scrivania.</quote></cit><bibl corresp="#pagewords"/></cit></sense><sense><cit type="trans" xml:lang="it"><quote>disegnatore</quote></cit><sense><def>rare: person who draws</def></sense></sense></entry>
 <entry><form><orth>a priori</orth><pron>/ˌeɪ pɹaɪˈɔːɹaɪ/</pron><pron>/ˌæ pɹiˈoɹi/</pron><pron>/ˌɑ pɹiˈoɹi/</pron><pron>/ˌeɪ pɹiˈoɹi/</pron><pron>/ˌeɪ pɹaɪˈoɹaɪ/</pron><pron>/ˌɑː pɹiˈɔːɹi/</pron></form><gramGrp><pos>adv</pos></gramGrp><usg type="frequency">278</usg><sense><cit type="trans" xml:lang="it"><quote>a priori</quote></cit><sense><def>derived by logic</def></sense><cit type="example"><lbl>a priori</lbl><quote>We cannot know a priori how the patient will react; we must wait.</quote><cit type="trans" xml:lang="it"><quote>Non possiamo sapere a priori come reagirà il paziente: dobbiamo aspettare.</quote></cit><bibl corresp="#pagewords"/></cit></sense></entry>
