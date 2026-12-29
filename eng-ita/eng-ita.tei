@@ -147383,33 +147383,6 @@
         <pron>/əˈbaʊt tɚn/</pron>
       </form>
       <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>dietro front</quote>
-          <quote>dietrofront</quote>
-        </cit>
-        <sense>
-          <def>turn of 180 degrees</def>
-        </sense>
-      </sense>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>dietro front</quote>
-          <quote>voltagabbana</quote>
-        </cit>
-        <sense>
-          <def>total reversal of opinion or attitude</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>about-turn</orth>
-        <pron>/əˈbaʊt tɚn/</pron>
-      </form>
-      <gramGrp>
         <pos>v</pos>
       </gramGrp>
       <sense>
@@ -173739,25 +173712,6 @@
     </entry>
     <entry>
       <form>
-        <orth>anglerfish</orth>
-        <pron>/ˈæŋɡləˌfɪʃ/</pron>
-        <pron>/ˈæŋɡlɚˌfɪʃ/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>diavolo nero</quote>
-          <quote>melanoceto</quote>
-        </cit>
-        <sense>
-          <def>fish of the bony fish order Lophiiformes</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>anglicise</orth>
         <pron>/ˈæŋɡlɪsaɪz/</pron>
       </form>
@@ -187566,22 +187520,6 @@
         </cit>
         <sense>
           <def>burrowing mammal covered with bony, jointed protective plates</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>armband</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>bracciolo</quote>
-        </cit>
-        <sense>
-          <def>one of a pair of inflatable plastic bands to help the wearer float in water and learn to swim</def>
         </sense>
       </sense>
     </entry>
@@ -203256,23 +203194,6 @@
     </entry>
     <entry>
       <form>
-        <orth>backcountry</orth>
-        <pron>/ˈbækˌkʌntɹi/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>entroterra rurale</quote>
-        </cit>
-        <sense>
-          <def>remote region</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>backdrop</orth>
         <pron>/ˈbæk.dɹɑp/</pron>
         <pron>/ˈbæk.dɹɒp/</pron>
@@ -203652,25 +203573,6 @@
         </cit>
         <sense>
           <def>back piece of a chair</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>backroom</orth>
-        <pron>/ˈbækˌɹum/</pron>
-        <pron>/ˈbækˌɹʊm/</pron>
-        <pron>/ˈbækˌɹuːm/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>retrobottega</quote>
-        </cit>
-        <sense>
-          <def>a room near the rear of a premises</def>
         </sense>
       </sense>
     </entry>
@@ -206372,26 +206274,6 @@
 <entry><form><orth>band</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>unirsi</quote><quote>associarsi</quote></cit></sense></entry>
     <entry>
       <form>
-        <orth>band-aid</orth>
-        <pron>/ˈbændeɪd/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>cerotto</quote>
-        </cit>
-        <sense>
-          <def>adhesive bandage</def>
-        </sense>
-        <sense>
-          <def>temporary or makeshift solution</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>band-tailed antshrike</orth>
       </form>
       <gramGrp>
@@ -207720,22 +207602,6 @@
         </cit>
         <sense>
           <def>(figuratively) to show aggression</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>bare-bones</orth>
-      </form>
-      <gramGrp>
-        <pos>adj</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>essere all'osso</quote>
-        </cit>
-        <sense>
-          <def>minimalist</def>
         </sense>
       </sense>
     </entry>
@@ -212465,31 +212331,6 @@
         </cit>
         <sense>
           <def>story for children before they sleep</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>bedwetter</orth>
-        <pron>/ˈbɛdwɛtɚ/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>pisciasotto</quote>
-        </cit>
-        <sense>
-          <def>coward (pejorative)</def>
-        </sense>
-      </sense>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>piscione</quote>
-        </cit>
-        <sense>
-          <def>person who (habitually) urinates in their bed (during sleep)</def>
         </sense>
       </sense>
     </entry>
@@ -232782,23 +232623,6 @@
     <entry><form><orth>bowl</orth><pron>/boʊl/</pron><pron>/bɐʉl/</pron><pron>/bɑːʋ(ɘ)l/</pron><pron>/bɒl/</pron><pron>/bəʊl/</pron><pron>/bəʋl/</pron><pron>[bo̞ːɫ]</pron><pron>[bɐwl]</pron><pron>[bɑː.ʋəl]</pron><pron>[bɑˑw(ɘ)l]</pron><pron>[bɒʊ̯ɫ]</pron><pron>[b̥ou̯]</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>ciotola</quote><quote>scodella</quote></cit><sense><def>round deep dish for food</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>bacinella</quote><quote>catino</quote></cit><sense><def>round container for washing</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>boccia</quote></cit><sense><def>heavy ball used in a game</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>fornello</quote></cit><sense><def>the part of a pipe that holds tobacco</def></sense></sense></entry>
     <entry>
       <form>
-        <orth>bowleg</orth>
-        <pron>/ˈbəʊlɛɡ/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>gambestorte</quote>
-        </cit>
-        <sense>
-          <def>leg that curves outward from the knee</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>bowler hat</orth>
       </form>
       <gramGrp>
@@ -233855,24 +233679,6 @@
         </cit>
         <sense>
           <def>an intracranial growth of abnormal and uncontrolled cell division</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>brain-dead</orth>
-        <pron>/ˈbɹeɪnˌdɛd/</pron>
-      </form>
-      <gramGrp>
-        <pos>adj</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>cerebroleso</quote>
-          <quote>testa vuota</quote>
-        </cit>
-        <sense>
-          <def>colloquially: having no useful thoughts</def>
         </sense>
       </sense>
     </entry>
@@ -247292,22 +247098,6 @@
         </cit>
         <sense>
           <def>device made to extinguish a candle</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>candleholder</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>bugia</quote>
-        </cit>
-        <sense>
-          <def>device for holding one or more lit candles</def>
         </sense>
       </sense>
     </entry>
@@ -264784,26 +264574,6 @@
     </entry>
     <entry>
       <form>
-        <orth>chit-chat</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>chiacchiera</quote>
-          <quote>ciarla</quote>
-          <quote>pettegolezzo</quote>
-          <quote>diceria</quote>
-          <quote>maldicenza</quote>
-        </cit>
-        <sense>
-          <def>gossip</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>chitin</orth>
         <pron>/ˈkaɪtɪn/</pron>
         <pron>/ˈkʌɪtɪn/</pron>
@@ -273462,24 +273232,6 @@
     </entry>
     <entry>
       <form>
-        <orth>clingfilm</orth>
-        <pron>/ˈklɪŋfɪlm/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>pellicola a contatto</quote>
-          <quote>pellicola trasparente</quote>
-        </cit>
-        <sense>
-          <def>plastic film</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>clingstone</orth>
       </form>
       <gramGrp>
@@ -281723,23 +281475,6 @@
       </sense>
     </entry>
     <entry><form><orth>commander</orth><pron>/kəˈmandə/</pron><pron>/kəˈmandəɾ/</pron><pron>/kəˈmaːndə/</pron><pron>/kəˈmændɚ/</pron><pron>/kəˈmɑːndə/</pron><pron>/kəˈmɐːndə/</pron><pron>/kəˈmæːndə/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>comandante</quote></cit><sense><def>person in charge of soldiers or a group</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>capitano di fregata</quote></cit><sense><def>rank of officer in the navy</def></sense></sense></entry>
-    <entry>
-      <form>
-        <orth>commander-in-chief</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>comandante in capo</quote>
-          <quote>comandate supremo</quote>
-        </cit>
-        <sense>
-          <def>supreme commander of the armed forces of an entire country</def>
-        </sense>
-      </sense>
-    </entry>
     <entry>
       <form>
         <orth>commanding officer</orth>
@@ -298867,23 +298602,6 @@
     </entry>
     <entry>
       <form>
-        <orth>cowpie</orth>
-        <pron>/ˈkaʊˌpaɪ/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>bovina</quote>
-        </cit>
-        <sense>
-          <def>cow excrement</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>cowrie</orth>
         <pron>/ˈkaʊ.ɹi/</pron>
       </form>
@@ -313390,23 +313108,6 @@
         </cit>
         <sense>
           <def>ordinary or mundane</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>daybed</orth>
-        <pron>/ˈdeɪˌbɛd/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>divanetto</quote>
-        </cit>
-        <sense>
-          <def>couch</def>
         </sense>
       </sense>
     </entry>
@@ -337776,22 +337477,6 @@
     </entry>
     <entry>
       <form>
-        <orth>dockworker</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>stivatore</quote>
-        </cit>
-        <sense>
-          <def>worker at a dock</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>docosane</orth>
       </form>
       <gramGrp>
@@ -351561,23 +351246,6 @@
     </entry>
     <entry><form><orth>edition</orth><pron>/ɪˈdɪʃ(ə)n/</pron><pron>/ˈe.ɖɪ.ʃən/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>edizione</quote></cit></sense></entry>
     <entry><form><orth>editor</orth><pron>/ˈɛd.ɪ.tə/</pron><pron>/ˈɛd.ɪ.təɹ/</pron><pron>[ˈɛɾ.ɪ.ɾɚ]&lt;q:lax&gt;</pron><pron>[ˈɛɾ.ɪ.tɚ]&lt;q:formal&gt;</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>direttore</quote></cit><sense><def>person in charge of a newspaper or magazine</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>redattore</quote><quote>caporedattore</quote></cit><sense><def>person who prepares articles for a newspaper</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>editor</quote><quote>redattore editoriale</quote></cit><sense><def>person who prepares books for a publisher</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>curatore</quote></cit><sense><def>person who collects and prepares other writers' texts</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>montatore</quote></cit><sense><def>person who puts a film together</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>editor</quote></cit><sense><def>computer program for changing files</def></sense></sense></entry>
-    <entry>
-      <form>
-        <orth>editor-in-chief</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>caporedattore</quote>
-          <quote>caporedattrice</quote>
-        </cit>
-        <sense>
-          <def>highest-ranking editor</def>
-        </sense>
-      </sense>
-    </entry>
     <entry><form><orth>editorial</orth><pron>/ˌed.əˈtoː.ɹi.əl/</pron><pron>/ˌɛdɪˈtɔːɹɪəl/</pron><pron>/ˌɛdɪˈtɔɹiəl/</pron><pron>/ˌed.ɪˈtoː.ɹi.əl/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>editoriale</quote><quote>articolo di fondo</quote></cit></sense></entry>
     <entry><form><orth>editorial</orth><pron>/ˌed.əˈtoː.ɹi.əl/</pron><pron>/ˌɛdɪˈtɔːɹɪəl/</pron><pron>/ˌɛdɪˈtɔɹiəl/</pron><pron>/ˌed.ɪˈtoː.ɹi.əl/</pron></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>redazionale</quote><quote>editoriale</quote></cit></sense></entry>
     <entry>
@@ -360764,22 +360432,6 @@
         </cit>
         <sense>
           <def>spike of a musical instrument</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>endpoint</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>estremo</quote>
-        </cit>
-        <sense>
-          <def>either of two points at the end of a line</def>
         </sense>
       </sense>
     </entry>
@@ -376823,25 +376475,6 @@
     </entry>
     <entry>
       <form>
-        <orth>facelift</orth>
-        <pron>/ˈfeɪsˌlɪft/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>ritidectomia</quote>
-          <quote>ritidoplastica</quote>
-          <quote>lifting facciale</quote>
-        </cit>
-        <sense>
-          <def>plastic surgery to the face</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>facepalm</orth>
         <pron>/ˈfeɪsˌpɑ(l)m/</pron>
         <pron>/ˈfeɪsˌpɑː(l)m/</pron>
@@ -391522,23 +391155,6 @@
         </cit>
         <sense>
           <def>act of flooding</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>floodplain</orth>
-        <pron>/ˈflʌdˌpleɪn/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>golena</quote>
-        </cit>
-        <sense>
-          <def>a plain formed by the deposition of flooding</def>
         </sense>
       </sense>
     </entry>
@@ -425756,32 +425372,6 @@
         </sense>
       </sense>
     </entry>
-    <entry>
-      <form>
-        <orth>grapevine</orth>
-        <pron>/ˈɡɹeɪp.vaɪn/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>tam-tam</quote>
-        </cit>
-        <sense>
-          <def>informal means of circulating gossip</def>
-        </sense>
-      </sense>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>vite</quote>
-          <quote>vitigno</quote>
-        </cit>
-        <sense>
-          <def>the plant on which grapes grow</def>
-        </sense>
-      </sense>
-    </entry>
     <entry><form><orth>graph</orth><pron>/ɡɹaf/</pron><pron>/ɡɹæf/</pron><pron>/ɡɹɑːf/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>grafico</quote><quote>diagramma</quote></cit></sense></entry>
     <entry>
       <form>
@@ -434042,22 +433632,6 @@
     </entry>
     <entry>
       <form>
-        <orth>hairball</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>borra</quote>
-        </cit>
-        <sense>
-          <def>wad of fur</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>hairbrush</orth>
       </form>
       <gramGrp>
@@ -436056,22 +435630,6 @@
     </entry>
     <entry>
       <form>
-        <orth>hand-in-glove</orth>
-      </form>
-      <gramGrp>
-        <pos>adj</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>culo e camicia</quote>
-        </cit>
-        <sense>
-          <def>closely cooperative</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>hand-to-hand</orth>
       </form>
       <gramGrp>
@@ -436553,23 +436111,6 @@
         </cit>
         <sense>
           <def>surrender!</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>handsaw</orth>
-        <pron>/ˈhænd.sɔ/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>saracco</quote>
-        </cit>
-        <sense>
-          <def>saw small enough to be used by one hand</def>
         </sense>
       </sense>
     </entry>
@@ -502018,23 +501559,6 @@
     </entry>
     <entry>
       <form>
-        <orth>knife-edge</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>filo del rasoio</quote>
-          <quote>sul filo del rasoio</quote>
-        </cit>
-        <sense>
-          <def>a precarious balance</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>knight</orth>
         <pron>/ˈnaɪ̯t/</pron>
         <pron>/ˈnɐɪ̯t/</pron>
@@ -510379,22 +509903,6 @@
         </cit>
         <sense>
           <def>place where luggage may be left</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>left-wing</orth>
-      </form>
-      <gramGrp>
-        <pos>adj</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>sinistra</quote>
-        </cit>
-        <sense>
-          <def>favoring political, social, and economic equality</def>
         </sense>
       </sense>
     </entry>
@@ -539630,25 +539138,6 @@
         </sense>
       </sense>
     </entry>
-    <entry>
-      <form>
-        <orth>meantime</orth>
-        <pron>/ˈmiːntaɪm/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>attesa</quote>
-          <quote>contempo</quote>
-          <quote>frattempo</quote>
-        </cit>
-        <sense>
-          <def>time in between</def>
-        </sense>
-      </sense>
-    </entry>
     <entry><form><orth>meanwhile</orth><pron>/ˈmiːnwaɪl/</pron><pron>/ˈmiːnʍaɪl/</pron></form><gramGrp><pos>adv</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>intanto</quote><quote>nel frattempo</quote></cit></sense></entry>
     <entry>
       <form>
@@ -564639,22 +564128,6 @@
     </entry>
     <entry>
       <form>
-        <orth>muzzleloader</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>ad avancarica</quote>
-        </cit>
-        <sense>
-          <def>type of firearm</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>muzzleloading</orth>
       </form>
       <gramGrp>
@@ -587746,54 +587219,6 @@
     </entry>
     <entry>
       <form>
-        <orth>off-the-record</orth>
-      </form>
-      <gramGrp>
-        <pos>adj</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>segreto</quote>
-        </cit>
-        <sense>
-          <def>secret</def>
-        </sense>
-      </sense>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>ufficioso</quote>
-        </cit>
-        <sense>
-          <def>unofficial</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>off-the-record</orth>
-      </form>
-      <gramGrp>
-        <pos>adv</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>segretamente</quote>
-        </cit>
-        <sense>
-          <def>secretly</def>
-        </sense>
-      </sense>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>ufficiosamente</quote>
-        </cit>
-        <sense>
-          <def>unofficially</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>off-the-shelf</orth>
       </form>
       <gramGrp>
@@ -604478,22 +603903,6 @@
       </sense>
     </entry>
     <entry><form><orth>page</orth><pron>/peɪd͡ʒ/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>pagina</quote></cit><sense><def>side of a sheet in a book</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>paggio</quote></cit><sense><def>boy who served a king or a noble</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>fattorino</quote></cit><sense><def>boy who carries messages in a hotel</def></sense></sense></entry>
-    <entry>
-      <form>
-        <orth>page-turner</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>voltapagine</quote>
-        </cit>
-        <sense>
-          <def>person who turns another musician's pages</def>
-        </sense>
-      </sense>
-    </entry>
     <entry>
       <form>
         <orth>pageant</orth>
@@ -627505,23 +626914,6 @@
     <entry><form><orth>phrase</orth><pron>/ˈfɹeɪ̯z/</pron><pron>/ˈfɹæɪ̯z/</pron><pron>/ˈfɹɛjz/</pron><pron>/ˈfɾez/</pron><pron>[ˈfɹʷeɪ̯z]</pron><pron>[ˈfɹʷɛjz]</pron><pron>[ˈfɾeːz]</pron><pron>[ˈfɹʷæ̝ɪ̯z]</pron></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>formulare</quote><quote>esprimere</quote></cit></sense></entry>
     <entry>
       <form>
-        <orth>phrasebook</orth>
-        <pron>/ˈfɹeɪzbʊk/</pron>
-      </form>
-      <gramGrp>
-        <pos>adj</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>frasario</quote>
-        </cit>
-        <sense>
-          <def>book of everyday expressions and vocabulary</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>phraseological</orth>
         <pron>/ˌfɹeɪziəˈlɒd͡ʒɪkəl/</pron>
       </form>
@@ -632226,24 +631618,6 @@
         </cit>
         <sense>
           <def>game played by tossing a coin and calling heads or tails</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>pitch-black</orth>
-      </form>
-      <gramGrp>
-        <pos>adj</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>cupo</quote>
-          <quote>buio pesto</quote>
-          <quote>nero come la pece</quote>
-        </cit>
-        <sense>
-          <def>of the blackest black</def>
         </sense>
       </sense>
     </entry>
@@ -637582,34 +636956,6 @@
         </cit>
         <sense>
           <def>watch</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>pocketbook</orth>
-        <pron>/ˈpɑ.kɪtˌbʊk/</pron>
-        <pron>/ˈpɒ.kɪt.bʊk/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>portafoglio</quote>
-        </cit>
-        <sense>
-          <def>one's personal budget</def>
-        </sense>
-      </sense>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>tascabile</quote>
-          <quote>libro tascabile</quote>
-          <quote>pocket-book</quote>
-        </cit>
-        <sense>
-          <def>small book</def>
         </sense>
       </sense>
     </entry>
@@ -697471,22 +696817,6 @@
     </entry>
     <entry>
       <form>
-        <orth>sabre-rattling</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>tintinnar(e) di sciabole</quote>
-        </cit>
-        <sense>
-          <def>display of military power as an implied threat</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>saccade</orth>
         <pron>/səˈkɑːd/</pron>
       </form>
@@ -709389,22 +708719,6 @@
       </sense>
     </entry>
     <entry><form><orth>second person</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>seconda persona</quote></cit></sense></entry>
-    <entry>
-      <form>
-        <orth>second-class</orth>
-      </form>
-      <gramGrp>
-        <pos>adj</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>di serie B</quote>
-        </cit>
-        <sense>
-          <def>inferior in quality or standing</def>
-        </sense>
-      </sense>
-    </entry>
     <entry>
       <form>
         <orth>second-guess</orth>
@@ -722157,22 +721471,6 @@
     <entry><form><orth>ship</orth><pron>/ʃəp/</pron><pron>/ʃɪp/</pron></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>spedire</quote><quote>inviare</quote></cit><sense><def>to send goods</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>imbarcare</quote></cit><sense><def>to take in water, or to put on a ship</def></sense></sense></entry>
     <entry>
       <form>
-        <orth>shipbuilding</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>ingegneria navale</quote>
-        </cit>
-        <sense>
-          <def>construction of ships</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>shipment</orth>
         <pron>/ˈʃɪpmənt/</pron>
       </form>
@@ -729362,24 +728660,6 @@
         <cit type="trans" xml:lang="it">
           <quote>seicentesimo</quote>
         </cit>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>six-pack</orth>
-        <pron>/ˈsɪksˌpæk/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>tartaruga</quote>
-          <quote>addominali a tartaruga</quote>
-        </cit>
-        <sense>
-          <def>highly developed set of abdominal muscles</def>
-        </sense>
       </sense>
     </entry>
     <entry><form><orth>sixteen</orth><pron>/ˈsɪks.tiːn/</pron><pron>/ˌsɪksˈtiːn/</pron></form><gramGrp><pos>numeral</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>sedici</quote></cit></sense></entry>
@@ -739165,33 +738445,6 @@
         </cit>
         <sense>
           <def>of an egg</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>soft-pedal</orth>
-        <pron>/ˈsɑf(t)-/</pron>
-        <pron>/ˌsɒf(t)ˈpɛdl̩/</pron>
-        <pron>/ˈsɔf(t) ˌpɛdəl/</pron>
-      </form>
-      <gramGrp>
-        <pos>v</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>abbindolare</quote>
-        </cit>
-        <sense>
-          <def>to attempt to persuade someone about (something) through understatement</def>
-        </sense>
-      </sense>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>sottacere</quote>
-        </cit>
-        <sense>
-          <def>to reduce the force or impact of (something)</def>
         </sense>
       </sense>
     </entry>
@@ -757327,24 +756580,6 @@
     </entry>
     <entry>
       <form>
-        <orth>stir-fry</orth>
-        <pron>/ˈstɝfɹaɪ/</pron>
-      </form>
-      <gramGrp>
-        <pos>v</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>saltare</quote>
-          <quote>rosolare</quote>
-        </cit>
-        <sense>
-          <def>fry something quickly in hot oil</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>stirrup</orth>
         <pron>/ˈstɝ.əp/</pron>
         <pron>/ˈstɪ.ɹəp/</pron>
@@ -774794,39 +774029,6 @@
     </entry>
     <entry>
       <form>
-        <orth>tagline</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>battuta</quote>
-        </cit>
-        <sense>
-          <def>punch line</def>
-        </sense>
-      </sense>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>motto</quote>
-          <quote>citazione</quote>
-        </cit>
-        <sense>
-          <def>appended quotation</def>
-        </sense>
-      </sense>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>slogan</quote>
-        </cit>
-        <sense>
-          <def>slogan</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>tahini</orth>
         <pron>/tɑːˈhiː.ni/</pron>
       </form>
@@ -779707,23 +778909,6 @@
         </cit>
         <sense>
           <def>strainer for loose tea leaves</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>teabag</orth>
-        <pron>/ˈtiː(ˌ)bæɡ/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>sacchetto (di tè)</quote>
-        </cit>
-        <sense>
-          <def>sachet of tea</def>
         </sense>
       </sense>
     </entry>
@@ -847321,25 +846506,6 @@
     </entry>
     <entry>
       <form>
-        <orth>windowpane</orth>
-        <pron>/ˈwɪndoʊˌpeɪn/</pron>
-        <pron>/ˈwɪndəʊˌpeɪn/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>cristallo</quote>
-          <quote>vetrata</quote>
-        </cit>
-        <sense>
-          <def>piece of glass filling a window</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>windowsill</orth>
         <pron>/ˈwɪndoʊˌsɪl/</pron>
         <pron>/ˈwɪndəˌsɪl/</pron>
@@ -851832,24 +850998,6 @@
       </sense>
     </entry>
     <entry><form><orth>wrist</orth><pron>/ɹɪst/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>polso</quote></cit></sense></entry>
-    <entry>
-      <form>
-        <orth>wristband</orth>
-        <pron>/ˈɹɪzbənd/</pron>
-        <pron>/ˈɹɪs(t)ˌbænd/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>cinturino</quote>
-        </cit>
-        <sense>
-          <def>a band that supports a wristwatch</def>
-        </sense>
-      </sense>
-    </entry>
     <entry>
       <form>
         <orth>wristlet</orth>
@@ -862912,26 +862060,6 @@
     </entry>
     <entry>
       <form>
-        <orth>chitchat</orth>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>chiacchiera</quote>
-          <quote>ciarla</quote>
-          <quote>pettegolezzo</quote>
-          <quote>diceria</quote>
-          <quote>maldicenza</quote>
-        </cit>
-        <sense>
-          <def>gossip</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>chlorophyl</orth>
         <pron>/ˈklɒɹ.ə.fɪl/</pron>
         <pron>/ˈklɔː.ɹə.fɪl/</pron>
@@ -866229,25 +865357,6 @@
         </cit>
         <sense>
           <def>makeup around the eyes</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
-        <orth>face-lift</orth>
-        <pron>/ˈfeɪsˌlɪft/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>ritidectomia</quote>
-          <quote>ritidoplastica</quote>
-          <quote>lifting facciale</quote>
-        </cit>
-        <sense>
-          <def>plastic surgery to the face</def>
         </sense>
       </sense>
     </entry>
@@ -875470,24 +874579,6 @@
     </entry>
     <entry>
       <form>
-        <orth>sixpack</orth>
-        <pron>/ˈsɪksˌpæk/</pron>
-      </form>
-      <gramGrp>
-        <pos>n</pos>
-      </gramGrp>
-      <sense>
-        <cit type="trans" xml:lang="it">
-          <quote>tartaruga</quote>
-          <quote>addominali a tartaruga</quote>
-        </cit>
-        <sense>
-          <def>highly developed set of abdominal muscles</def>
-        </sense>
-      </sense>
-    </entry>
-    <entry>
-      <form>
         <orth>sky-blue</orth>
       </form>
       <gramGrp>
@@ -884077,6 +883168,4035 @@
 <entry><form><orth>stake out</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>tenere sotto sorveglianza</quote><quote>appostarsi davanti a</quote></cit><sense><def>to watch a place secretly for a long time, as the police do</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>delimitare</quote><quote>rivendicare</quote></cit><sense><def>to mark or claim an area, a position or an opinion as your own</def></sense></sense></entry>
 <entry><form><orth>foul up</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>mandare a monte</quote><quote>combinare un pasticcio</quote></cit><sense><def>to spoil something by making mistakes (informal)</def></sense></sense></entry>
 <entry><form><orth>match up</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>combaciare</quote><quote>corrispondere</quote></cit><sense><def>to be the same or fit together</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>abbinare</quote><quote>accoppiare</quote></cit><sense><def>to put together things or people that go well with each other</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>essere all'altezza di</quote></cit><sense><def>(match up to) to be as good as something or someone</def></sense></sense></entry>
+<entry><form><orth>all out</orth></form><gramGrp><pos>adv</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>a tutta forza</quote><quote>senza risparmiarsi</quote><quote>mettendocela tutta</quote></cit><sense><def>using all your strength or effort, as in "go all out"</def></sense></sense></entry>
+<entry><form><orth>black and white</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>in bianco e nero</quote></cit><sense><def>showing no colours, only black, white and grey</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>nero su bianco</quote></cit><sense><def>(in black and white) clearly written or printed, so that nobody can doubt it</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>netto</quote><quote>senza sfumature</quote></cit><sense><def>seen too simply, as if things were only completely right or completely wrong</def></sense></sense></entry>
+<entry><form><orth>brain dead</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>cerebralmente morto</quote><quote>in morte cerebrale</quote></cit><sense><def>having a brain that has stopped working for ever, while machines keep the body alive</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>decerebrato</quote><quote>rimbambito</quote></cit><sense><def>very stupid, or too tired to think (informal, often offensive)</def></sense></sense></entry>
+<entry><form><orth>de luxe</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>di lusso</quote><quote>extralusso</quote></cit><sense><def>of a better and more expensive kind than usual</def></sense></sense></entry>
+<entry><form><orth>die hard</orth></form><gramGrp><pos>phraseologicalUnit</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>essere duro a morire</quote><quote>stentare a scomparire</quote></cit><sense><def>to take a very long time to change or disappear, as in "old habits die hard"</def></sense></sense></entry>
+<entry><form><orth>dyed in the wool</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>inveterato</quote><quote>convinto</quote><quote>fino al midollo</quote></cit><sense><def>having very strong opinions or habits that will never change</def></sense></sense></entry>
+<entry><form><orth>free hand</orth></form><gramGrp><pos>phraseologicalUnit</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>carta bianca</quote><quote>piena libertà d'azione</quote></cit><sense><def>permission to do something in the way you choose, as in "give someone a free hand"</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>mano libera</quote></cit><sense><def>the hand that is not holding or doing anything</def></sense></sense></entry>
+<entry><form><orth>hand in glove</orth></form><gramGrp><pos>phraseologicalUnit</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>in combutta</quote><quote>culo e camicia</quote></cit><sense><def>working very closely with someone, often in secret or for a dishonest purpose</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>in stretta collaborazione</quote></cit><sense><def>in close partnership with another person or group</def></sense></sense></entry>
+<entry><form><orth>hand to hand</orth></form><gramGrp><pos>adv</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>di mano in mano</quote></cit><sense><def>from one person to the next, as in "pass from hand to hand"</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>corpo a corpo</quote></cit><sense><def>fighting very close to the enemy, with fists or knives</def></sense></sense></entry>
+<entry><form><orth>in sight</orth></form><gramGrp><pos>phraseologicalUnit</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>in vista</quote><quote>visibile</quote></cit><sense><def>near enough to be seen</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>vicino</quote><quote>all'orizzonte</quote></cit><sense><def>likely to happen or be reached soon, as in "the end is in sight"</def></sense></sense></entry>
+<entry><form><orth>in so far</orth></form><gramGrp><pos>adv</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>nella misura in cui</quote><quote>per quanto</quote></cit><sense><def>to the degree that, used in the phrase "in so far as"</def></sense></sense></entry>
+<entry><form><orth>left over</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>avanzato</quote><quote>rimasto</quote></cit><sense><def>still there after the rest has been used, eaten or taken</def></sense></sense></entry>
+<entry><form><orth>leg it</orth></form><gramGrp><pos>phraseologicalUnit</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>darsela a gambe</quote><quote>filarsela</quote></cit><sense><def>to run away fast, especially to avoid being caught (British, informal)</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>andare a piedi</quote><quote>farsela a piedi</quote></cit><sense><def>to walk instead of using a vehicle (informal)</def></sense></sense></entry>
+<entry><form><orth>off the record</orth></form><gramGrp><pos>adv</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>ufficiosamente</quote><quote>in via confidenziale</quote></cit><sense><def>said privately, and not to be published or repeated as an official statement</def></sense></sense></entry>
+<entry><form><orth>part time</orth></form><gramGrp><pos>adv</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>part-time</quote><quote>a tempo parziale</quote></cit><sense><def>for only part of the usual working day or week</def></sense></sense></entry>
+<entry><form><orth>second class</orth></form><gramGrp><pos>adv</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>in seconda classe</quote></cit><sense><def>using the cheaper seats on a train or ship, as in "travel second class"</def></sense></sense></entry>
+<entry><form><orth>second hand</orth></form><gramGrp><pos>adv</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>di seconda mano</quote><quote>usato</quote></cit><sense><def>not new, after someone else has owned it</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>per sentito dire</quote><quote>indirettamente</quote></cit><sense><def>from other people and not from your own experience, also "at second hand"</def></sense></sense></entry>
+<entry><form><orth>second hand</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>lancetta dei secondi</quote></cit><sense><def>the thin hand on a clock or watch that shows the seconds</def></sense></sense></entry>
+<entry><form><orth>straight away</orth></form><gramGrp><pos>adv</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>subito</quote><quote>immediatamente</quote></cit><sense><def>at once, without waiting</def></sense></sense></entry>
+<entry><form><orth>under way</orth></form><gramGrp><pos>adv</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>in corso</quote><quote>già avviato</quote></cit><sense><def>already started and now happening</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>in viaggio</quote><quote>in movimento</quote></cit><sense><def>having started to move or travel, said of a ship, a vehicle or a group of people</def></sense></sense></entry>
+<entry><form><orth>up front</orth></form><gramGrp><pos>adv</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>in anticipo</quote><quote>anticipatamente</quote></cit><sense><def>paid before you receive the goods or before the work is done</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>davanti</quote><quote>nei posti davanti</quote></cit><sense><def>at or near the front, for example in a car or a theatre</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>chiaramente fin dall'inizio</quote></cit><sense><def>openly and from the start</def></sense></sense></entry>
+<entry><form><orth>up to date</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>aggiornato</quote><quote>al corrente</quote></cit><sense><def>having or including the newest information</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>moderno</quote><quote>all'avanguardia</quote></cit><sense><def>modern, using the latest ideas or styles</def></sense></sense></entry>
+<entry><form><orth>well disposed</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>bendisposto</quote><quote>benevolo</quote></cit><sense><def>friendly towards someone, or ready to accept an idea</def></sense></sense></entry>
+<entry><form><orth>work to rule</orth></form><gramGrp><pos>phraseologicalUnit</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>fare lo sciopero bianco</quote></cit><sense><def>to protest at work by doing only what the rules demand, so that everything slows down (mainly British)</def></sense></sense></entry>
+<entry><form><orth>about turn</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>dietrofront</quote></cit><sense><def>a turn of 180 degrees, as soldiers do</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>voltafaccia</quote><quote>inversione di rotta</quote></cit><sense><def>a complete change of opinion or plan</def></sense></sense></entry>
+<entry><form><orth>about turn</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>fare dietrofront</quote></cit><sense><def>to turn 180 degrees</def></sense></sense></entry>
+<entry><form><orth>angler fish</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>rana pescatrice</quote></cit><sense><def>a sea fish that attracts smaller fish with a part of its head</def></sense></sense></entry>
+<entry><form><orth>arm band</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>fascia al braccio</quote><quote>bracciale</quote></cit><sense><def>a band of cloth worn around the arm, for example to show a role or grief</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>bracciolo</quote></cit><sense><def>a plastic ring full of air that helps a child to float</def></sense></sense></entry>
+<entry><form><orth>back country</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>entroterra</quote><quote>zona remota</quote></cit><sense><def>a wild area far from towns</def></sense></sense></entry>
+<entry><form><orth>back room</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>stanza sul retro</quote><quote>retrobottega</quote></cit><sense><def>a room at the back of a house, shop or bar</def></sense></sense></entry>
+<entry><form><orth>band aid</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>cerotto</quote></cit><sense><def>a small piece of sticky material used to cover a cut</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>rimedio provvisorio</quote><quote>soluzione tampone</quote></cit><sense><def>a quick solution that does not really solve the problem</def></sense></sense></entry>
+<entry><form><orth>bare bones</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>essenziale</quote><quote>punti essenziali</quote></cit><sense><def>the most basic parts of something, without details</def></sense></sense></entry>
+<entry><form><orth>bed wetter</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>chi bagna il letto</quote></cit><sense><def>a person, usually a child, who urinates in bed while sleeping</def></sense></sense></entry>
+<entry><form><orth>bow leg</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>gamba ad arco</quote><quote>gamba storta</quote></cit><sense><def>a leg that curves out at the knee</def></sense></sense></entry>
+<entry><form><orth>candle holder</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>portacandele</quote><quote>candeliere</quote></cit><sense><def>an object that holds one or more candles</def></sense></sense></entry>
+<entry><form><orth>card index</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>schedario</quote></cit><sense><def>a box of cards with information in alphabetical order</def></sense></sense></entry>
+<entry><form><orth>chit chat</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>chiacchiere</quote><quote>quattro chiacchiere</quote></cit><sense><def>friendly talk about things that are not important</def></sense></sense></entry>
+<entry><form><orth>cling film</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>pellicola trasparente</quote><quote>pellicola per alimenti</quote></cit><sense><def>thin clear plastic used to cover food (British)</def></sense></sense></entry>
+<entry><form><orth>commander in chief</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>comandante in capo</quote><quote>comandante supremo</quote></cit><sense><def>the person in charge of all the armed forces of a country</def></sense></sense></entry>
+<entry><form><orth>cordon bleu</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>da grande chef</quote><quote>di alta cucina</quote></cit><sense><def>of the highest quality in cooking</def></sense></sense></entry>
+<entry><form><orth>cow pie</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>sterco di mucca</quote><quote>merda di vacca</quote></cit><sense><def>a flat mass of solid waste from a cow (American, informal)</def></sense></sense></entry>
+<entry><form><orth>day bed</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>divano letto</quote><quote>dormeuse</quote></cit><sense><def>a long seat used for resting or sleeping during the day</def></sense></sense></entry>
+<entry><form><orth>deep freeze</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>congelatore</quote><quote>freezer</quote></cit><sense><def>a very cold container for storing food for a long time</def></sense></sense></entry>
+<entry><form><orth>deep freeze</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>surgelare</quote><quote>congelare</quote></cit><sense><def>to freeze food at a very low temperature</def></sense></sense></entry>
+<entry><form><orth>dock worker</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>portuale</quote><quote>scaricatore di porto</quote></cit><sense><def>a person who loads and unloads ships</def></sense></sense></entry>
+<entry><form><orth>editor in chief</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>direttore</quote><quote>caporedattore</quote></cit><sense><def>the person in charge of a newspaper, a magazine or a publishing project</def></sense></sense></entry>
+<entry><form><orth>end point</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>punto d'arrivo</quote><quote>punto finale</quote></cit><sense><def>the last stage of a process or journey</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>estremo</quote></cit><sense><def>either of the two points at the end of a line</def></sense></sense></entry>
+<entry><form><orth>face lift</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>lifting</quote><quote>lifting facciale</quote></cit><sense><def>a medical operation that makes the face look younger</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>rinnovo</quote><quote>restyling</quote></cit><sense><def>work done to make a building or place look better</def></sense></sense></entry>
+<entry><form><orth>flood plain</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>pianura alluvionale</quote><quote>piana alluvionale</quote></cit><sense><def>flat land next to a river that is often covered by water</def></sense></sense></entry>
+<entry><form><orth>front line</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>in prima linea</quote><quote>di prima linea</quote></cit><sense><def>working directly with the public or facing the main difficulties</def></sense></sense></entry>
+<entry><form><orth>front line</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>prima linea</quote><quote>fronte</quote></cit><sense><def>the place where two armies face each other and fight</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>prima linea</quote></cit><sense><def>the position where the most important or difficult work is done</def></sense></sense></entry>
+<entry><form><orth>grape vine</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>vite</quote></cit><sense><def>the plant on which grapes grow</def></sense></sense></entry>
+<entry><form><orth>hair ball</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>palla di pelo</quote></cit><sense><def>a ball of hair that forms in the stomach of a cat</def></sense></sense></entry>
+<entry><form><orth>half track</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>semicingolato</quote></cit><sense><def>a military vehicle with wheels at the front and tracks at the back</def></sense></sense></entry>
+<entry><form><orth>hand saw</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>sega a mano</quote><quote>saracco</quote></cit><sense><def>a small saw used with one hand</def></sense></sense></entry>
+<entry><form><orth>hard core</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>irriducibile</quote><quote>sfegatato</quote></cit><sense><def>very strong in a belief or activity and not likely to change</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>hard</quote><quote>pornografico</quote></cit><sense><def>showing sex in a very open way</def></sense></sense></entry>
+<entry><form><orth>hard core</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>zoccolo duro</quote><quote>nucleo irriducibile</quote></cit><sense><def>the small group of most active or loyal members</def></sense></sense></entry>
+<entry><form><orth>hard line</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>linea dura</quote></cit><sense><def>a strict position that someone refuses to change, as in "take a hard line"</def></sense></sense></entry>
+<entry><form><orth>jet black</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>nero corvino</quote><quote>nerissimo</quote></cit><sense><def>completely black and often shiny, said especially of hair</def></sense></sense></entry>
+<entry><form><orth>jet-black</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>nero corvino</quote><quote>nerissimo</quote></cit><sense><def>completely black and often shiny, said especially of hair</def></sense></sense></entry>
+<entry><form><orth>knife edge</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>filo della lama</quote><quote>filo del coltello</quote></cit><sense><def>the sharp edge of a knife</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>filo del rasoio</quote></cit><sense><def>(on a knife edge) a situation that could easily end well or badly</def></sense></sense></entry>
+<entry><form><orth>left hand</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>di sinistra</quote><quote>sinistro</quote></cit><sense><def>on the left side</def></sense></sense></entry>
+<entry><form><orth>left hand</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>mano sinistra</quote><quote>sinistra</quote></cit><sense><def>the hand on the left side of the body</def></sense></sense></entry>
+<entry><form><orth>left wing</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>di sinistra</quote></cit><sense><def>supporting socialist or progressive political ideas</def></sense></sense></entry>
+<entry><form><orth>left wing</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>sinistra</quote><quote>ala sinistra</quote></cit><sense><def>the part of a political group with more socialist ideas</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>ala sinistra</quote></cit><sense><def>the left side of a building, an army or a sports field</def></sense></sense></entry>
+<entry><form><orth>main line</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>linea principale</quote></cit><sense><def>an important railway line between two cities</def></sense></sense></entry>
+<entry><form><orth>mean time</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>frattempo</quote><quote>contempo</quote></cit><sense><def>(in the mean time) the time between two events</def></sense></sense></entry>
+<entry><form><orth>middle class</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>borghese</quote><quote>del ceto medio</quote></cit><sense><def>belonging to the middle class</def></sense></sense></entry>
+<entry><form><orth>middle class</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>ceto medio</quote><quote>borghesia</quote></cit><sense><def>the social group between the rich and the working class</def></sense></sense></entry>
+<entry><form><orth>muzzle loader</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>arma ad avancarica</quote><quote>fucile ad avancarica</quote></cit><sense><def>an old gun that is loaded through the front of the barrel</def></sense></sense></entry>
+<entry><form><orth>off the record</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>ufficioso</quote><quote>confidenziale</quote></cit><sense><def>said privately, and not to be published or repeated</def></sense></sense></entry>
+<entry><form><orth>page turner</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>libro avvincente</quote><quote>libro che cattura</quote></cit><sense><def>a book so exciting that you cannot stop reading it</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>voltapagine</quote></cit><sense><def>a person who turns the pages for a musician</def></sense></sense></entry>
+<entry><form><orth>part time</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>part-time</quote><quote>a tempo parziale</quote></cit><sense><def>for only part of the usual working day or week</def></sense></sense></entry>
+<entry><form><orth>phrase book</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>frasario</quote></cit><sense><def>a book of useful phrases in a foreign language, for travellers</def></sense></sense></entry>
+<entry><form><orth>phrasebook</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>frasario</quote></cit><sense><def>a book of useful phrases in a foreign language, for travellers</def></sense></sense></entry>
+<entry><form><orth>pitch black</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>buio pesto</quote><quote>nero come la pece</quote></cit><sense><def>completely dark or black</def></sense></sense></entry>
+<entry><form><orth>pocket book</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>portafoglio</quote><quote>borsetta</quote></cit><sense><def>a small case for money and papers, or a woman's bag (American)</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>libro tascabile</quote><quote>tascabile</quote></cit><sense><def>a small cheap book</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>taccuino</quote></cit><sense><def>a small book for writing notes (British)</def></sense></sense></entry>
+<entry><form><orth>sabre rattling</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>tintinnio di sciabole</quote><quote>minacce di guerra</quote></cit><sense><def>threats to use military force</def></sense></sense></entry>
+<entry><form><orth>second class</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>di seconda classe</quote></cit><sense><def>of the cheaper seats on a train or ship, or of cheaper post</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>di serie B</quote><quote>di second'ordine</quote></cit><sense><def>treated as less important or of lower quality</def></sense></sense></entry>
+<entry><form><orth>second hand</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>di seconda mano</quote><quote>usato</quote></cit><sense><def>not new, owned by someone else before</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>di seconda mano</quote><quote>indiretto</quote></cit><sense><def>heard from others, not known directly</def></sense></sense></entry>
+<entry><form><orth>ship building</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>costruzione navale</quote><quote>cantieristica navale</quote></cit><sense><def>the work or industry of making ships</def></sense></sense></entry>
+<entry><form><orth>silver plate</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>argenteria</quote><quote>oggetti d'argento</quote></cit><sense><def>dishes and other objects made of silver or covered with it</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>placcatura d'argento</quote></cit><sense><def>a thin layer of silver on another metal</def></sense></sense></entry>
+<entry><form><orth>six pack</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>confezione da sei</quote></cit><sense><def>six bottles or cans sold together, especially of beer</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>tartaruga</quote><quote>addominali scolpiti</quote></cit><sense><def>strong stomach muscles that you can see clearly (informal)</def></sense></sense></entry>
+<entry><form><orth>soft pedal</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>minimizzare</quote><quote>smorzare</quote></cit><sense><def>to make something seem less important or less strong</def></sense></sense></entry>
+<entry><form><orth>stir fry</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>piatto saltato in padella</quote></cit><sense><def>a dish of small pieces of food cooked quickly in hot oil</def></sense></sense></entry>
+<entry><form><orth>stir fry</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>saltare in padella</quote></cit><sense><def>to cook small pieces of food quickly in hot oil</def></sense></sense></entry>
+<entry><form><orth>tag line</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>slogan</quote></cit><sense><def>a short phrase used in advertising</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>battuta finale</quote></cit><sense><def>the last line of a joke or story</def></sense></sense></entry>
+<entry><form><orth>tea bag</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>bustina di tè</quote></cit><sense><def>a small paper bag with tea leaves inside</def></sense></sense></entry>
+<entry><form><orth>town house</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>casa di città</quote><quote>palazzina</quote></cit><sense><def>a house in a city, especially one owned by a rich family that also has a house in the country</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>casa a schiera</quote></cit><sense><def>a tall narrow house joined to others in a row</def></sense></sense></entry>
+<entry><form><orth>up front</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>schietto</quote><quote>franco</quote></cit><sense><def>honest and open about what you think or want (informal)</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>anticipato</quote></cit><sense><def>paid before anything else happens</def></sense></sense></entry>
+<entry><form><orth>window pane</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>vetro della finestra</quote><quote>vetro</quote></cit><sense><def>a single piece of glass in a window</def></sense></sense></entry>
+<entry><form><orth>wrist band</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>braccialetto</quote><quote>polsino</quote></cit><sense><def>a band worn around the wrist, for example to absorb sweat or to enter an event</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>cinturino</quote></cit><sense><def>the band of a watch</def></sense></sense></entry>
+<entry><form><orth>brain-dead</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>cerebralmente morto</quote><quote>in morte cerebrale</quote></cit><sense><def>having a brain that has stopped working for ever, while machines keep the body alive</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>decerebrato</quote><quote>rimbambito</quote></cit><sense><def>very stupid, or too tired to think (informal, often offensive)</def></sense></sense></entry>
+<entry><form><orth>hand-in-glove</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>in combutta</quote><quote>culo e camicia</quote></cit><sense><def>working very closely with someone, often in secret or for a dishonest purpose</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>in stretta collaborazione</quote></cit><sense><def>in close partnership with another person or group</def></sense></sense></entry>
+<entry><form><orth>bare-bones</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>ridotto all'osso</quote><quote>essenziale</quote></cit><sense><def>with only the most basic parts and nothing extra</def></sense></sense></entry>
+<entry><form><orth>grapevine</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>passaparola</quote><quote>voci di corridoio</quote></cit><sense><def>the way news passes informally from person to person</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>vite</quote><quote>vitigno</quote></cit><sense><def>the plant on which grapes grow</def></sense></sense></entry>
+<entry><form><orth>off-the-record</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>ufficioso</quote><quote>confidenziale</quote></cit><sense><def>said privately, and not to be published or repeated</def></sense></sense></entry>
+<entry><form><orth>off-the-record</orth></form><gramGrp><pos>adv</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>ufficiosamente</quote><quote>in via confidenziale</quote></cit><sense><def>said privately, and not to be published or repeated as an official statement</def></sense></sense></entry>
+<entry><form><orth>second-class</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>di seconda classe</quote></cit><sense><def>of the cheaper seats on a train or ship, or of cheaper post</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>di serie B</quote><quote>di second'ordine</quote></cit><sense><def>treated as less important or of lower quality</def></sense></sense></entry>
+<entry><form><orth>about-turn</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>dietrofront</quote></cit><sense><def>a turn of 180 degrees, as soldiers do</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>voltafaccia</quote><quote>inversione di rotta</quote></cit><sense><def>a complete change of opinion or plan</def></sense></sense></entry>
+<entry><form><orth>anglerfish</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>rana pescatrice</quote></cit><sense><def>a sea fish that attracts smaller fish with a part of its head</def></sense></sense></entry>
+<entry><form><orth>armband</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>fascia al braccio</quote><quote>bracciale</quote></cit><sense><def>a band of cloth worn around the arm, for example to show a role or grief</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>bracciolo</quote></cit><sense><def>a plastic ring full of air that helps a child to float</def></sense></sense></entry>
+<entry><form><orth>backcountry</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>entroterra</quote><quote>zona remota</quote></cit><sense><def>a wild area far from towns</def></sense></sense></entry>
+<entry><form><orth>backroom</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>stanza sul retro</quote><quote>retrobottega</quote></cit><sense><def>a room at the back of a house, shop or bar</def></sense></sense></entry>
+<entry><form><orth>band-aid</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>cerotto</quote></cit><sense><def>a small piece of sticky material used to cover a cut</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>rimedio provvisorio</quote><quote>soluzione tampone</quote></cit><sense><def>a quick solution that does not really solve the problem</def></sense></sense></entry>
+<entry><form><orth>bedwetter</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>chi bagna il letto</quote></cit><sense><def>a person, usually a child, who urinates in bed while sleeping</def></sense></sense></entry>
+<entry><form><orth>bowleg</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>gamba ad arco</quote><quote>gamba storta</quote></cit><sense><def>a leg that curves out at the knee</def></sense></sense></entry>
+<entry><form><orth>candleholder</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>portacandele</quote><quote>candeliere</quote></cit><sense><def>an object that holds one or more candles</def></sense></sense></entry>
+<entry><form><orth>chit-chat</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>chiacchiere</quote><quote>quattro chiacchiere</quote></cit><sense><def>friendly talk about things that are not important</def></sense></sense></entry>
+<entry><form><orth>clingfilm</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>pellicola trasparente</quote><quote>pellicola per alimenti</quote></cit><sense><def>thin clear plastic used to cover food (British)</def></sense></sense></entry>
+<entry><form><orth>commander-in-chief</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>comandante in capo</quote><quote>comandante supremo</quote></cit><sense><def>the person in charge of all the armed forces of a country</def></sense></sense></entry>
+<entry><form><orth>cowpie</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>sterco di mucca</quote><quote>merda di vacca</quote></cit><sense><def>a flat mass of solid waste from a cow (American, informal)</def></sense></sense></entry>
+<entry><form><orth>daybed</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>divano letto</quote><quote>dormeuse</quote></cit><sense><def>a long seat used for resting or sleeping during the day</def></sense></sense></entry>
+<entry><form><orth>dockworker</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>portuale</quote><quote>scaricatore di porto</quote></cit><sense><def>a person who loads and unloads ships</def></sense></sense></entry>
+<entry><form><orth>editor-in-chief</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>direttore</quote><quote>caporedattore</quote></cit><sense><def>the person in charge of a newspaper, a magazine or a publishing project</def></sense></sense></entry>
+<entry><form><orth>endpoint</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>punto d'arrivo</quote><quote>punto finale</quote></cit><sense><def>the last stage of a process or journey</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>estremo</quote></cit><sense><def>either of the two points at the end of a line</def></sense></sense></entry>
+<entry><form><orth>face-lift</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>lifting</quote><quote>lifting facciale</quote></cit><sense><def>a medical operation that makes the face look younger</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>rinnovo</quote><quote>restyling</quote></cit><sense><def>work done to make a building or place look better</def></sense></sense></entry>
+<entry><form><orth>floodplain</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>pianura alluvionale</quote><quote>piana alluvionale</quote></cit><sense><def>flat land next to a river that is often covered by water</def></sense></sense></entry>
+<entry><form><orth>hairball</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>palla di pelo</quote></cit><sense><def>a ball of hair that forms in the stomach of a cat</def></sense></sense></entry>
+<entry><form><orth>handsaw</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>sega a mano</quote><quote>saracco</quote></cit><sense><def>a small saw used with one hand</def></sense></sense></entry>
+<entry><form><orth>knife-edge</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>filo della lama</quote><quote>filo del coltello</quote></cit><sense><def>the sharp edge of a knife</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>filo del rasoio</quote></cit><sense><def>(on a knife edge) a situation that could easily end well or badly</def></sense></sense></entry>
+<entry><form><orth>left-wing</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>di sinistra</quote></cit><sense><def>supporting socialist or progressive political ideas</def></sense></sense></entry>
+<entry><form><orth>meantime</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>frattempo</quote><quote>contempo</quote></cit><sense><def>(in the meantime) the time between two events</def></sense></sense></entry>
+<entry><form><orth>muzzleloader</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>arma ad avancarica</quote><quote>fucile ad avancarica</quote></cit><sense><def>an old gun that is loaded through the front of the barrel</def></sense></sense></entry>
+<entry><form><orth>page-turner</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>libro avvincente</quote><quote>libro che cattura</quote></cit><sense><def>a book so exciting that you cannot stop reading it</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>voltapagine</quote></cit><sense><def>a person who turns the pages for a musician</def></sense></sense></entry>
+<entry><form><orth>pitch-black</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>buio pesto</quote><quote>nero come la pece</quote></cit><sense><def>completely dark or black</def></sense></sense></entry>
+<entry><form><orth>pocketbook</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>portafoglio</quote><quote>borsetta</quote></cit><sense><def>a small case for money and papers, or a woman's bag (American)</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>libro tascabile</quote><quote>tascabile</quote></cit><sense><def>a small cheap book</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>taccuino</quote></cit><sense><def>a small book for writing notes (British)</def></sense></sense></entry>
+<entry><form><orth>sabre-rattling</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>tintinnio di sciabole</quote><quote>minacce di guerra</quote></cit><sense><def>threats to use military force</def></sense></sense></entry>
+<entry><form><orth>shipbuilding</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>costruzione navale</quote><quote>cantieristica navale</quote></cit><sense><def>the work or industry of making ships</def></sense></sense></entry>
+<entry><form><orth>six-pack</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>confezione da sei</quote></cit><sense><def>six bottles or cans sold together, especially of beer</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>tartaruga</quote><quote>addominali scolpiti</quote></cit><sense><def>strong stomach muscles that you can see clearly (informal)</def></sense></sense></entry>
+<entry><form><orth>soft-pedal</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>minimizzare</quote><quote>smorzare</quote></cit><sense><def>to make something seem less important or less strong</def></sense></sense></entry>
+<entry><form><orth>stir-fry</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>saltare in padella</quote></cit><sense><def>to cook small pieces of food quickly in hot oil</def></sense></sense></entry>
+<entry><form><orth>tagline</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>slogan</quote></cit><sense><def>a short phrase used in advertising</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>battuta finale</quote></cit><sense><def>the last line of a joke or story</def></sense></sense></entry>
+<entry><form><orth>teabag</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>bustina di tè</quote></cit><sense><def>a small paper bag with tea leaves inside</def></sense></sense></entry>
+<entry><form><orth>windowpane</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>vetro della finestra</quote><quote>vetro</quote></cit><sense><def>a single piece of glass in a window</def></sense></sense></entry>
+<entry><form><orth>wristband</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>braccialetto</quote><quote>polsino</quote></cit><sense><def>a band worn around the wrist, for example to absorb sweat or to enter an event</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>cinturino</quote></cit><sense><def>the band of a watch</def></sense></sense></entry>
+<entry><form><orth>chitchat</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>chiacchiere</quote><quote>quattro chiacchiere</quote></cit><sense><def>friendly talk about things that are not important</def></sense></sense></entry>
+<entry><form><orth>facelift</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>lifting</quote><quote>lifting facciale</quote></cit><sense><def>a medical operation that makes the face look younger</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>rinnovo</quote><quote>restyling</quote></cit><sense><def>work done to make a building or place look better</def></sense></sense></entry>
+<entry><form><orth>sixpack</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>confezione da sei</quote></cit><sense><def>six bottles or cans sold together, especially of beer</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>tartaruga</quote><quote>addominali scolpiti</quote></cit><sense><def>strong stomach muscles that you can see clearly (informal)</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>air bag</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>airbag</quote>
+          <quote>cuscino salvavita</quote>
+          <quote>cuscino d'aria</quote>
+        </cit>
+        <sense>
+          <def>protective system in automobiles</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>air crew</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>equipaggio</quote></cit></sense></entry>
+    <entry>
+      <form>
+        <orth>air flow</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>corrente</quote>
+          <quote>corrente d'aria</quote>
+          <quote>flusso d'aria</quote>
+        </cit>
+        <sense>
+          <def>any flow of air</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>air lock</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>camera d'equilibrio</quote>
+          <quote>camera stagna</quote>
+        </cit>
+        <sense>
+          <def>sealed, airtight chamber</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>air mail</orth>
+        <pron>/ˈɛəɹ(ˌ)meɪl/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>posta aerea</quote>
+        </cit>
+        <sense>
+          <def>the system of conveying mail using aircraft</def>
+        </sense>
+        <sense>
+          <def>the items of mail carried using aircraft</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>air shaft</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>condotto dell'aria</quote>
+          <quote>pozzo di ventilazione</quote>
+          <quote>presa d'aria</quote>
+        </cit>
+        <sense>
+          <def>an opening facilitating air circulation</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>air space</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>spazio aereo</quote>
+        </cit>
+        <sense>
+          <def>specified portion of the atmosphere</def>
+        </sense>
+        <sense>
+          <def>part of sky used by aircraft</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>ant lion</orth>
+        <pron>/ˈæːnt.laɪ.ən/</pron>
+        <pron>/ˈænt.laɪ.ən/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>formicaleone</quote>
+        </cit>
+        <sense>
+          <def>nocturnal insects</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>audio book</orth>
+        <pron>/ˈoː.di.əʉ.bʊk/</pron>
+        <pron>/ˈoː.di.ɐʉ.bʊk/</pron>
+        <pron>/ˈɔ.de.o.bʉk/</pron>
+        <pron>/ˈoː.dɪj.əw.bɵk/</pron>
+        <pron>/ˈɔː.di.əʊ.bʊk/</pron>
+        <pron>/ˈɔ.di.oʊ.bʊk/</pron>
+        <pron>/ˈɒ.di.oʊ.bʊk/</pron>
+        <pron>/ˈɑ.di.oʊ.bʊk/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>audiolibro</quote>
+        </cit>
+        <sense>
+          <def>audiobook</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>auto maker</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>casa automobilistica</quote></cit><sense><def>American: a company that makes cars</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>band saw</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>sega a nastro</quote>
+        </cit>
+        <sense>
+          <def>a saw whose blade is a continuous band</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>bank note</orth>
+        <pron>/ˈbæŋkˌnɔʊ̯t/</pron>
+        <pron>/ˈbeɪ̯ŋkˌnɔʊ̯t/</pron>
+        <pron>/ˈbeɪ̯ŋkˌnoʊ̯t/</pron>
+        <pron>/ˈbæŋknəʊ̯t/</pron>
+        <pron>/ˈbæŋkˌnoʊ̯t/</pron>
+        <pron>/ˈbæŋkˌnɵ̞ʊ̯t/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>banconota</quote>
+          <quote>biglietto</quote>
+          <quote>cartamoneta</quote>
+          <quote>denaro</quote>
+        </cit>
+        <sense>
+          <def>paper or polymer currency</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>bar code</orth>
+        <pron>/ˈbɑɹ.koʊd/</pron>
+        <pron>/ˈbɑː.kəʊd/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>codice a barre</quote>
+        </cit>
+        <sense>
+          <def>set of machine-readable parallel bars</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>bas relief</orth>
+        <pron>/ˈbɑs.ɹɪˌliːf/</pron>
+        <pron>/ˌbæs.ɹɪˈlif/</pron>
+        <pron>/ˌbɑ.ɹɪˈlif/</pron>
+        <pron>/ˈbɑ.ɹɪˌlif/</pron>
+        <pron>/ˈbæs.ɹɪˌlif/</pron>
+        <pron>/ˈbɑː.ɹɪˌliːf/</pron>
+        <pron>/ˈbæs.ɹɪˌliːf/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>bassorilievo</quote>
+        </cit>
+        <sense>
+          <def>a low or mostly-flat sculpture</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>base runner</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>corridore</quote>
+          <quote>corritrice</quote>
+        </cit>
+        <sense>
+          <def>player</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>battle cruiser</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>incrociatore da battaglia</quote>
+        </cit>
+        <sense>
+          <def>type of warship</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>bed bug</orth>
+        <pron>/ˈbɛdˌbʌɡ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>cimice</quote>
+          <quote>cimice dei letti</quote>
+          <quote>cimice da letto</quote>
+        </cit>
+        <sense>
+          <def>small nocturnal insect pest of humans</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>bench warmer</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>scaldapanchina</quote>
+        </cit>
+        <sense>
+          <def>substitute player</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>butterfly fish</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>pesce farfalla</quote>
+        </cit>
+        <sense>
+          <def>tropical marine fish</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>wash room</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>bagno</quote><quote>toilette</quote></cit><sense><def>a room with toilets in a public building (mainly American)</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>bed jacket</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>liseuse</quote>
+          <quote>giacchetta</quote>
+          <quote>giacchettino</quote>
+          <quote>mantellina</quote>
+        </cit>
+        <sense>
+          <def>a short jacket worn when sitting up in bed</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>bed sheet</orth>
+        <pron>/ˈbɛdʃiːt/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>lenzuolo</quote>
+        </cit>
+        <sense>
+          <def>a sheet, a piece of cloth cut and finished as bedlinen</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>bee eater</orth>
+        <pron>/ˈbiː iːtəɹ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>gruccione</quote>
+          <quote>vespiere</quote>
+        </cit>
+        <sense>
+          <def>bird in the family Meropidae</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>best seller</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>bestseller</quote><quote>successo editoriale</quote></cit><sense><def>book that sells very many copies</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>bilge water</orth>
+        <pron>/ˈbɪld͡ʒwɔtɚ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>acqua di sentina</quote>
+        </cit>
+        <sense>
+          <def>nautical: water which collects in the bilges of a ship</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>bill sticker</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>attacchino</quote>
+        </cit>
+        <sense>
+          <def>someone who sticks up advertisements</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>black currant</orth>
+        <pron>/ˈblækˌkɜɹənt/</pron>
+        <pron>/ˈblækˌkʌɹənt/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>ribes nero</quote>
+        </cit>
+        <sense>
+          <def>berry</def>
+        </sense>
+        <sense>
+          <def>shrub</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>blind side</orth>
+        <pron>/ˈblaɪndˌsaɪd/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>angolo morto</quote>
+        </cit>
+        <sense>
+          <def>motor vehicle/train/tram driver's field of blindness</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>blind side</orth>
+        <pron>/ˈblaɪndˌsaɪd/</pron>
+      </form>
+      <gramGrp>
+        <pos>v</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>cogliere alla sprovvista</quote>
+          <quote>cogliere di sorpresa</quote>
+        </cit>
+        <sense>
+          <def>catch off guard</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>blood line</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>stirpe</quote><quote>lignaggio</quote></cit><sense><def>all the members of a family over many generations</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>linea di sangue</quote><quote>pedigree</quote></cit><sense><def>the family history of an animal such as a horse</def></sense></sense></entry>
+    <entry><form><orth>blood stream</orth><pron>/ˈblʌd.stɹɪim/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>flusso sanguigno</quote><quote>circolazione sanguigna</quote><quote>sangue</quote></cit></sense></entry>
+<entry><form><orth>blue grass</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>bluegrass</quote></cit><sense><def>a kind of American country music played on banjo, fiddle and guitar</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>erba fienarola</quote><quote>fienarola</quote></cit><sense><def>a kind of grass common in Kentucky</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>boat hook</orth>
+        <pron>/ˈboʊtˌhʊk/</pron>
+        <pron>/ˈbəʊtˌhʊk/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>gaffa</quote>
+          <quote>mezzomarinaro</quote>
+          <quote>alighiero</quote>
+        </cit>
+        <sense>
+          <def>hook attached to a pole to push out or pull in things</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>body guard</orth>
+        <pron>/ˈbɒdiɡɑːd/</pron>
+        <pron>/ˈbɑːdiɡɑːɹd/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>guardia del corpo</quote>
+        </cit>
+        <sense>
+          <def>person responsible for protecting someone</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>body weight</orth>
+      </form>
+      <gramGrp>
+        <pos>adj</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>a corpo libero</quote>
+        </cit>
+        <sense>
+          <def>employing only a person's own weight</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>body weight</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>peso corporeo</quote>
+        </cit>
+        <sense>
+          <def>weight of an organism</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>bold face</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>grassetto</quote>
+        </cit>
+        <sense>
+          <def>a font with thicker strokes</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>book binding</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>legatoria</quote>
+          <quote>rilegatura</quote>
+        </cit>
+        <sense>
+          <def>art, craft or process of binding books</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>book seller</orth>
+        <pron>/ˈbʊksɛlɚ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>libraio</quote>
+          <quote>libraia</quote>
+        </cit>
+        <sense>
+          <def>person</def>
+        </sense>
+        <sense>
+          <def>business</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>boot maker</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>stivalaio</quote>
+        </cit>
+        <sense>
+          <def>a maker of boots, a cobbler</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>bow tie</orth>
+        <pron>/boʊˈtaɪ/</pron>
+        <pron>/bəʊˈtaɪ/</pron>
+        <pron>/ˈboʊˌtaɪ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>cravatta a farfalla</quote>
+          <quote>cravattino</quote>
+        </cit>
+        <sense>
+          <def>necktie shaped like a bow</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>bread board</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>tagliere</quote>
+        </cit>
+        <sense>
+          <def>cutting board</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>breast feeding</orth>
+        <pron>/ˈbɹɛstˌfidɪŋ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>allattamento</quote>
+        </cit>
+        <sense>
+          <def>activity</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>butcher shop</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>macelleria</quote>
+          <quote>beccheria</quote>
+          <quote>carnezzeria</quote>
+        </cit>
+        <sense>
+          <def>store that sells meat</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>button hole</orth>
+        <pron>/ˈbʌtənˌhoʊl/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>occhiello</quote>
+          <quote>asola</quote>
+        </cit>
+        <sense>
+          <def>hole for a button</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>button hole</orth>
+        <pron>/ˈbʌtənˌhoʊl/</pron>
+      </form>
+      <gramGrp>
+        <pos>v</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>attaccare un bottone</quote>
+        </cit>
+        <sense>
+          <def>to detain a person in conversation</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry><form><orth>cannon ball</orth><pron>/ˈkænənˌbɔːl/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>palla di cannone</quote></cit></sense></entry>
+    <entry>
+      <form>
+        <orth>car maker</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>casa automobilistica</quote>
+        </cit>
+        <sense>
+          <def>company</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry><form><orth>car pool</orth><pron>/ˈkɑːpuːl/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>carpooling</quote><quote>auto condivisa</quote></cit></sense></entry>
+<entry><form><orth>car pool</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>fare carpooling</quote><quote>viaggiare in auto insieme</quote></cit></sense></entry>
+    <entry>
+      <form>
+        <orth>car sickness</orth>
+        <pron>/ˈkɑː(ɹ)ˌsɪk.nəs/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>mal d'auto</quote>
+        </cit>
+        <sense>
+          <def>motion sickness due to riding in a vehicle</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>card sharp</orth>
+        <pron>/ˈkɑːdʃɑːp/</pron>
+        <pron>/ˈkɑɹdʃɑɹp/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>baro</quote>
+        </cit>
+        <sense>
+          <def>professional cheater at card games</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>cat shark</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>gattuccio</quote>
+          <quote>squalo gattopardo</quote>
+        </cit>
+        <sense>
+          <def>Any of the sharks in the family Scyliorhinidae</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>catch phrase</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>tormentone</quote><quote>frase celebre</quote></cit><sense><def>a phrase that is always linked with a famous person or character</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>motto</quote><quote>slogan</quote></cit><sense><def>a short phrase that becomes popular</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>cave man</orth>
+        <pron>/ˈkeɪvˌmæn/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>cavernicolo</quote>
+          <quote>troglodita</quote>
+        </cit>
+        <sense>
+          <def>early humans or related species</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>cell phone</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>cellulare</quote><quote>telefonino</quote></cit><sense><def>(mainly American) a telephone that you carry with you</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>chain saw</orth>
+        <pron>/ˈt͡ʃeɪnˌsɑ/</pron>
+        <pron>/ˈt͡ʃeɪnˌsɔː/</pron>
+        <pron>/ˈt͡ʃeɪnˌsɔ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>motosega</quote>
+        </cit>
+        <sense>
+          <def>saw with a power-driven chain</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>chair lift</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>seggiovia</quote>
+        </cit>
+        <sense>
+          <def>moving series of open seats</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>checker board</orth>
+        <pron>/ˈt͡ʃɛkɚˌbɔɹd/</pron>
+        <pron>/ˈt͡ʃɛkəˌbɔːd/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>scacchiera</quote>
+        </cit>
+        <sense>
+          <def>game board</def>
+        </sense>
+        <sense>
+          <def>pattern of squares of alternating colors</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>chess board</orth>
+        <pron>/ˈt͡ʃɛs.boɹd/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>scacchiera</quote>
+        </cit>
+        <sense>
+          <def>square board used in the game of chess</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>child care</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>assistenza all'infanzia</quote><quote>cura dei bambini</quote></cit><sense><def>the care of children, especially while their parents are at work</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>chin rest</orth>
+        <pron>/ˈt͡ʃɪnˌɹɛst/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>mentoniera</quote>
+        </cit>
+        <sense>
+          <def>instrument accessory</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>chin strap</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>soggolo</quote>
+          <quote>sottogola</quote>
+        </cit>
+        <sense>
+          <def>strip used to fasten a hat or helmet under the chin</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>coffee maker</orth>
+        <pron>/ˈkɑ.fiˌmeɪk.ɚ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>macchina da caffè</quote>
+          <quote>macchina del caffè</quote>
+        </cit>
+        <sense>
+          <def>kitchen apparatus used to brew and filter coffee</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>con man</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>truffatore</quote>
+          <quote>imbroglione</quote>
+          <quote>ciarlatano</quote>
+          <quote>abbindolatore</quote>
+          <quote>gabbatore</quote>
+          <quote>millantatore</quote>
+          <quote>mistificatore</quote>
+        </cit>
+        <sense>
+          <def>confidence trickster</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>corn cob</orth>
+        <pron>/ˈkɔɹn.kɑb/</pron>
+        <pron>/ˈkɔɹn.kɒb/</pron>
+        <pron>/ˈkɔːn.kɒb/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>pannocchia</quote>
+          <quote>tutolo</quote>
+        </cit>
+        <sense>
+          <def>core of an ear of corn</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>corn flake</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>fiocco di mais</quote>
+        </cit>
+        <sense>
+          <def>cornflake</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>crane fly</orth>
+        <pron>/ˈkɹeɪnˌflaɪ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>tipula</quote>
+        </cit>
+        <sense>
+          <def>fly of the suborder Tipulomorpha</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>dance hall</orth>
+        <pron>/ˈdɑːnsˌhɔːl/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>balera</quote>
+          <quote>sala da ballo</quote>
+        </cit>
+        <sense>
+          <def>public hall for dancing</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>day care</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>asilo nido</quote><quote>asilo</quote></cit><sense><def>a place where small children are looked after while parents work (mainly American)</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>assistenza diurna</quote></cit><sense><def>care during the day for children or old people</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>dead nettle</orth>
+        <pron>/ˈdɛdnɛtəl/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>falsa ortica</quote>
+        </cit>
+        <sense>
+          <def>plant of the genus Lamium</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>death's head</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>teschio</quote>
+        </cit>
+        <sense>
+          <def>a human skull, as symbol of death</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry><form><orth>dish washer</orth><pron>/ˈdɪʃˌwɒʃə/</pron><pron>/ˈdɪʃˌwɑʃɚ/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>lavastoviglie</quote></cit><sense><def>machine that washes dishes</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>lavapiatti</quote><quote>sguattero</quote></cit><sense><def>person who washes dishes in a restaurant</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>dog catcher</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>accalappiacani</quote>
+        </cit>
+        <sense>
+          <def>catcher of stray dogs</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>dormer window</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>abbaino</quote>
+        </cit>
+        <sense>
+          <def>upright window in a roof</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>douche bag</orth>
+        <pron>/ˈduːʃˌbæɡ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>stronzo</quote>
+          <quote>sciocco</quote>
+        </cit>
+        <sense>
+          <def>slang: jerk, idiot</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry><form><orth>down town</orth></form><gramGrp><pos>adv</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>in centro</quote></cit></sense></entry>
+<entry><form><orth>down town</orth><pron>[ˈdaːnˌtʰaːn]</pron><pron>/ˈdæʊ̯nˌtæʊ̯n/</pron><pron>[ˈdæʊ̯nˌtʰæʊ̯n]</pron><pron>/ˈdaʊ̯nˌtaʊ̯n/</pron><pron>[ˈdaʊ̯nˌtʰaʊ̯n]</pron><pron>/ˈdaːnˌtaːn/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>centro</quote></cit></sense></entry>
+<entry><form><orth>down town</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>del centro</quote></cit></sense></entry>
+    <entry>
+      <form>
+        <orth>dry dock</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>bacino di carenaggio</quote>
+        </cit>
+        <sense>
+          <def>dock that can be drained of water</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>dry point</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>puntasecca</quote>
+        </cit>
+        <sense>
+          <def>a technique of intaglio printmaking</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>dry wall</orth>
+        <pron>/ˈdraɪˌwɔl/</pron>
+        <pron>/ˈdraɪˌwɔːl/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>cartongesso</quote>
+        </cit>
+        <sense>
+          <def>building material</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>dumb cane</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>dieffenbachia</quote>
+        </cit>
+        <sense>
+          <def>a tropical plant of the genus Dieffenbachia</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>dust cloud</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>polverone</quote>
+        </cit>
+        <sense>
+          <def>cloud of dust</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>easy going</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>accomodante</quote><quote>rilassato</quote></cit><sense><def>relaxed and tolerant</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>egg cup</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>portauovo</quote>
+        </cit>
+        <sense>
+          <def>a small dish used to support a boiled egg while it is eaten</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>end game</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>fase finale</quote><quote>atto finale</quote></cit><sense><def>the last part of a long process, such as a war or negotiation</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>finale</quote></cit><sense><def>the last part of a chess game</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>obiettivo finale</quote></cit><sense><def>informal: the result someone wants in the end</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>ex tempore</orth>
+        <pron>/ɛk-/</pron>
+        <pron>/ɪkˈstɛm.pə.ɹi/</pron>
+      </form>
+      <gramGrp>
+        <pos>adj</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>improvvisato</quote>
+        </cit>
+        <sense>
+          <def>carried out with no preparation; impromptu</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>eye blink</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>battito di ciglia</quote>
+        </cit>
+        <sense>
+          <def>act of blinking one's eyelids one time</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>field work</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>ricerca sul campo</quote><quote>lavoro sul campo</quote></cit><sense><def>study done in the real world and not in an office or laboratory</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>fortificazione campale</quote></cit><sense><def>a temporary defence built by soldiers</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>file name</orth>
+        <pron>/ˈfaɪ.əl.neɪm/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>nome di file</quote>
+        </cit>
+        <sense>
+          <def>name assigned to a file</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>film maker</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>regista</quote><quote>cineasta</quote></cit></sense></entry>
+<entry><form><orth>film making</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>cinema</quote><quote>regia cinematografica</quote></cit><sense><def>the art or job of making films</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>fir cone</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>pigna d'abete</quote>
+        </cit>
+        <sense>
+          <def>conical fruit of a fir tree</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry><form><orth>fire fighter</orth><pron>/ˈfaɪ.ɚˌfaɪ.tɚ/</pron><pron>/ˈfaɪə(ɹ)ˌfaɪ.tə(ɹ)/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>vigile del fuoco</quote><quote>pompiere</quote></cit></sense></entry>
+    <entry>
+      <form>
+        <orth>fire ship</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>brulotto</quote>
+        </cit>
+        <sense>
+          <def>wooden ship set alight</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>fish knife</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>coltello da pesce</quote>
+        </cit>
+        <sense>
+          <def>table knife for eating fish</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>fish meal</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>farina di pesce</quote>
+        </cit>
+        <sense>
+          <def>ground dried fish</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>flat earther</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>terrapiattista</quote>
+        </cit>
+        <sense>
+          <def>person who believes the Earth is flat</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>flower bed</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>aiuola</quote>
+        </cit>
+        <sense>
+          <def>place where flowers are grown</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>folk tale</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>racconto popolare</quote><quote>fiaba popolare</quote></cit></sense></entry>
+    <entry>
+      <form>
+        <orth>foot race</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>corsa a piedi</quote>
+        </cit>
+        <sense>
+          <def>race run on foot</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>fortune telling</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>divinazione</quote>
+        </cit>
+        <sense>
+          <def>fortunetelling, predicting one's future</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>free fall</orth>
+        <pron>/ˈfɹiːˌfɔːl/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>caduta libera</quote>
+        </cit>
+        <sense>
+          <def>falling through atmosphere without additional drag devices</def>
+        </sense>
+        <sense>
+          <def>state of worsening out of control</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>free lance</orth>
+        <pron>/ˈfɹiˌlæns/</pron>
+        <pron>/ˈfɹiːlɑːns/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>freelance</quote>
+          <quote>libero professionista</quote>
+        </cit>
+        <sense>
+          <def>someone who sells their services to clients without a long-term employment contract</def>
+        </sense>
+      </sense>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>mercenario</quote>
+        </cit>
+        <sense>
+          <def>medieval mercenary</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>frigate bird</orth>
+        <pron>/ˈfɹɪ.ɡətˌbɝd/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>fregata</quote>
+        </cit>
+        <sense>
+          <def>bird of the family Fregatidae</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>gas holder</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>gasometro</quote>
+        </cit>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>gear box</orth>
+        <pron>/ˈɡɛːˌbɒks/</pron>
+        <pron>/ˈɡɪj.əˌbɔks/</pron>
+        <pron>/ˈɡiɾˌbɔks/</pron>
+        <pron>/ˈɡɪəˌbɔks/</pron>
+        <pron>[ˈɡiːɾ.bɔks]</pron>
+        <pron>/ˈɡiəˌbɒks/</pron>
+        <pron>/ˈɡɪəɹˌbɒks/</pron>
+        <pron>/ˈɡɪəˌbɒks/</pron>
+        <pron>/ˈɡɪːˌbɔks/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>scatola del cambio</quote>
+          <quote>cambio</quote>
+        </cit>
+        <sense>
+          <def>train of gears</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>ginger snap</orth>
+        <pron>/ˈd͡ʒɪnd͡ʒəsnap/</pron>
+        <pron>/ˈd͡ʒɪnd͡ʒɚɹsnæp/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>biscotto allo zenzero</quote>
+        </cit>
+        <sense>
+          <def>type of biscuit seasoned with ginger</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry><form><orth>good will</orth><pron>/ˌɡɵdˈwɪl/</pron><pron>/ˌɡʉdˈwɪl/</pron><pron>/ˌɡʊdˈwəl/</pron><pron>/ˌɡʊdˈwɪl/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>benevolenza</quote><quote>buona volontà</quote><quote>cordialità</quote></cit><sense><def>friendly and helpful feeling</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>avviamento</quote></cit><sense><def>value of the good name of a business</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>goose step</orth>
+        <pron>/ˈɡuː.stɛp/</pron>
+        <pron>/ˈɡuːs.stɛp/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>passo dell'oca</quote>
+        </cit>
+        <sense>
+          <def>a style of marching</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>great grandchild</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>bisnipote</quote>
+        </cit>
+        <sense>
+          <def>The child (son or daughter) of one's grandchild</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>great grandfather</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>bisnonno</quote>
+          <quote>bisavolo</quote>
+          <quote>bisavo</quote>
+          <quote>proavo</quote>
+          <quote>proavolo</quote>
+        </cit>
+        <sense>
+          <def>father of one's grandparent</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>great grandmother</orth>
+        <pron>/ɡɹeɪt.ˈɡɹænd.ˌmʌ.ðɚ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>bisnonna</quote>
+          <quote>bisavola</quote>
+          <quote>bisava</quote>
+          <quote>proava</quote>
+          <quote>proavola</quote>
+        </cit>
+        <sense>
+          <def>mother of one's grandparent</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>great grandparent</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>bisnonno</quote>
+        </cit>
+        <sense>
+          <def>parent of a grandparent</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>ground bait</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>pastura</quote>
+        </cit>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>ground water</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>acqua freatica</quote>
+          <quote>falda acquifera</quote>
+        </cit>
+        <sense>
+          <def>Water existing beneath the earth's surface in underground streams and aquifers</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>hack saw</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>seghetto per metalli</quote>
+          <quote>sega ad arco</quote>
+          <quote>sega ad arco per metallo</quote>
+          <quote>seghetto ad arco</quote>
+        </cit>
+        <sense>
+          <def>saw</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry><form><orth>hair dryer</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>asciugacapelli</quote><quote>fon</quote></cit></sense></entry>
+    <entry>
+      <form>
+        <orth>hair style</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>acconciatura</quote>
+          <quote>pettinatura</quote>
+          <quote>taglio</quote>
+          <quote>taglio di capelli</quote>
+        </cit>
+        <sense>
+          <def>style of one's hair</def>
+        </sense>
+      </sense>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>capigliatura</quote>
+        </cit>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>half life</orth>
+        <pron>/ˈhæfˌlaɪf/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>emivita</quote>
+          <quote>semivita</quote>
+        </cit>
+        <sense>
+          <def>chemistry: time required for concentration to fall to half</def>
+        </sense>
+        <sense>
+          <def>time in physics</def>
+        </sense>
+      </sense>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>tempo di dimezzamento</quote>
+        </cit>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>hand brake</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>freno a mano</quote>
+        </cit>
+        <sense>
+          <def>hand-operated brake in a car</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry><form><orth>head ache</orth><pron>/ˈhɛdeɪk/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>mal di testa</quote><quote>emicrania</quote></cit><sense><def>pain in the head</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>grattacapo</quote><quote>seccatura</quote></cit><sense><def>problem that worries you</def></sense></sense></entry>
+<entry><form><orth>head teacher</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>preside</quote><quote>dirigente scolastico</quote></cit><sense><def>the person in charge of a school (British)</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>head word</orth>
+        <pron>/ˈhɛdwɜːd/</pron>
+        <pron>/ˈhɛdwɝd/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>voce</quote>
+          <quote>lemma</quote>
+        </cit>
+        <sense>
+          <def>word used as the title of a section</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>hemp seed</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>canapuccia</quote>
+        </cit>
+        <sense>
+          <def>seed of the hemp plant</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>high beam</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>abbaglianti</quote>
+        </cit>
+        <sense>
+          <def>automobile's headlights adjusted to brighten a longer distance</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>high tech</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>ad alta tecnologia</quote><quote>high-tech</quote><quote>ipertecnologico</quote></cit></sense></entry>
+    <entry>
+      <form>
+        <orth>hit man</orth>
+        <pron>/ˈhɪtmæːn/</pron>
+        <pron>/ˈhɪtmən/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>sicario</quote>
+          <quote>killer</quote>
+        </cit>
+        <sense>
+          <def>contract killer</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>hop hornbeam</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>carpinella</quote>
+          <quote>carpino</quote>
+        </cit>
+        <sense>
+          <def>Any species of the genus Ostrya</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>horse fly</orth>
+        <pron>/ˈhoɹsˌflaɪ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>tafano</quote>
+        </cit>
+        <sense>
+          <def>fly of the family Tabanidae</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>horse radish</orth>
+        <pron>/ˈhɔɹsɹædɪʃ/</pron>
+        <pron>/ˈhɔːsɹædɪʃ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>barbaforte</quote>
+          <quote>cren</quote>
+          <quote>rafano</quote>
+        </cit>
+        <sense>
+          <def>plant</def>
+        </sense>
+      </sense>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>barbaforte</quote>
+          <quote>cren</quote>
+          <quote>rafano</quote>
+          <quote>rusticano</quote>
+        </cit>
+        <sense>
+          <def>condiment</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>hot line</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>linea diretta</quote><quote>numero verde</quote></cit><sense><def>a special telephone line for quick help or information</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>linea rossa</quote><quote>telefono rosso</quote></cit><sense><def>a direct telephone line between heads of government</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>hot plate</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>piastra</quote>
+        </cit>
+        <sense>
+          <def>the element of a stove</def>
+        </sense>
+      </sense>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>piastra riscaldante</quote>
+        </cit>
+        <sense>
+          <def>low-powered heating device</def>
+        </sense>
+      </sense>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>piastra</quote>
+          <quote>fornello</quote>
+        </cit>
+        <sense>
+          <def>semi-portable stove</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>house fly</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>mosca domestica</quote>
+        </cit>
+        <sense>
+          <def>fly</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>house husband</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>casalingo</quote>
+          <quote>uomo di casa</quote>
+        </cit>
+        <sense>
+          <def>husband who remains in the homestead</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>hurdy gurdy</orth>
+        <pron>/ˌhɜː.diˈɡɜː.di/</pron>
+        <pron>/ˈhɝː.diˌɡɝː.di/</pron>
+        <pron>/ˈhɜː.diˌɡɜː.di/</pron>
+        <pron>/ˌhɝː.diˈɡɝː.di/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>ghironda</quote>
+        </cit>
+        <sense>
+          <def>stringed instrument</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>ice pick</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>punteruolo da ghiaccio</quote>
+        </cit>
+        <sense>
+          <def>a pointed tool used for breaking ice</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>island hop</orth>
+      </form>
+      <gramGrp>
+        <pos>v</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>girare per le isole</quote>
+          <quote>girare tra isole</quote>
+          <quote>viaggiare da isola ad isola</quote>
+          <quote>viaggiare di isola in isola</quote>
+        </cit>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>jimson weed</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>stramonio</quote>
+        </cit>
+        <sense>
+          <def>Datura stramonium</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>jump suit</orth>
+        <pron>/ˈd͡ʒʌmpˌsut/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>tuta</quote>
+        </cit>
+        <sense>
+          <def>similar garment</def>
+        </sense>
+      </sense>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>tuta da paracadutista</quote>
+        </cit>
+        <sense>
+          <def>one-pice clothing for parachutists</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>key ring</orth>
+        <pron>/ˈkiːɹɪŋ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>portachiavi</quote>
+        </cit>
+        <sense>
+          <def>ring for holding keys</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry><form><orth>key stroke</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>battuta</quote><quote>pressione di un tasto</quote></cit></sense></entry>
+    <entry>
+      <form>
+        <orth>key word</orth>
+        <pron>/ˈki.wɝd/</pron>
+        <pron>/ˈkiː.wɜːd/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>parola chiave</quote>
+        </cit>
+        <sense>
+          <def>word used as a key to a code</def>
+        </sense>
+        <sense>
+          <def>programming: a reserved word used to identify a specific command, function etc.</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>kilowatt hour</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>chilowattora</quote>
+        </cit>
+        <sense>
+          <def>unit of energy</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>kiwi fruit</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>kiwi</quote>
+          <quote>actinidia</quote>
+        </cit>
+        <sense>
+          <def>fruit</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>lamp shade</orth>
+        <pron>/ˈlæmp.ʃeɪd/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>paralume</quote>
+          <quote>abat-jour</quote>
+        </cit>
+        <sense>
+          <def>cover over a lamp</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>land line</orth>
+        <pron>/ˈlændˌlaɪn/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>telefonia fissa</quote>
+        </cit>
+        <sense>
+          <def>fixed telephone communications cable</def>
+        </sense>
+      </sense>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>telefono fisso</quote>
+        </cit>
+        <sense>
+          <def>telephone connected by such a fixed wire</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>lawn mower</orth>
+        <pron>/ˈlɑn.moʊ.ɚ/</pron>
+        <pron>/ˈlɔːn.məʊ.ə/</pron>
+        <pron>/ˈlɔn.moʊ.ɚ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>tosaerba</quote>
+          <quote>tagliaerba</quote>
+          <quote>rasaerba</quote>
+          <quote>falciatrice</quote>
+        </cit>
+        <sense>
+          <def>a device to cut grass</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>left hander</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>mancino</quote>
+          <quote>mancina</quote>
+        </cit>
+        <sense>
+          <def>a person who is left-handed</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>lemon grass</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>citronella</quote>
+        </cit>
+        <sense>
+          <def>species of grass of the genus Cymbopogon</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>letter box</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>buca delle lettere</quote>
+        </cit>
+        <sense>
+          <def>collection point for mail</def>
+        </sense>
+      </sense>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>cassetta per le lettere</quote>
+          <quote>buca delle lettere</quote>
+        </cit>
+        <sense>
+          <def>delivery point for mail</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>life line</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>ancora di salvezza</quote></cit><sense><def>something that you depend on completely in order to survive or cope</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>sagola di salvataggio</quote><quote>cima di salvataggio</quote></cit><sense><def>a rope used to save people in the water</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>linea della vita</quote></cit><sense><def>the line on your palm said to show how long you will live</def></sense></sense></entry>
+    <entry><form><orth>life style</orth><pron>/ˈlaɪfˌstaɪl/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>stile di vita</quote><quote>tenore di vita</quote></cit></sense></entry>
+    <entry>
+      <form>
+        <orth>light speed</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>velocità della luce</quote>
+        </cit>
+        <sense>
+          <def>the speed of light</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>long distance</orth></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>a lunga distanza</quote><quote>di lunga percorrenza</quote></cit><sense><def>travelling or happening between places far apart</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>interurbano</quote></cit><sense><def>of a phone call to another town</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>di fondo</quote></cit><sense><def>of a race or a runner</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>long haul</orth>
+      </form>
+      <gramGrp>
+        <pos>adj</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>a lunga distanza</quote>
+          <quote>a lungo raggio</quote>
+        </cit>
+        <sense>
+          <def>travelling a long distance</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>machine gunner</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>mitragliere</quote>
+        </cit>
+        <sense>
+          <def>someone who uses a machine gun</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>market place</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>mercato</quote>
+        </cit>
+        <sense>
+          <def>open area in a town housing a public market</def>
+        </sense>
+        <sense>
+          <def>the world of commerce and trade</def>
+        </sense>
+        <sense>
+          <def>figurative:place or sphere for the exchange of anything</def>
+        </sense>
+        <sense>
+          <def>space, actual or metaphorical, in which a market operates</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>meadow rue</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>pigamo</quote>
+          <quote>talittro</quote>
+        </cit>
+        <sense>
+          <def>plant</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>meat grinder</orth>
+        <pron>/ˈmiːtɡɹaɪndə(ɹ)/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>tritacarne</quote>
+        </cit>
+        <sense>
+          <def>device for cutting meat</def>
+        </sense>
+        <sense>
+          <def>physically dangerous or wearing activity</def>
+        </sense>
+        <sense>
+          <def>process that is likely to be injurious in a non-physical way</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>meat loaf</orth>
+        <pron>/ˈmit.loʊf/</pron>
+        <pron>/ˈmiːt.ləʊf/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>polpettone</quote>
+        </cit>
+        <sense>
+          <def>mixture of ground meat</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>megawatt hour</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>megawattora</quote>
+        </cit>
+        <sense>
+          <def>unit of energy</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>milk shake</orth>
+        <pron>/ˈmɪlk.ʃek/</pron>
+        <pron>/ˈmɪlk.ʃeːk/</pron>
+        <pron>[ˈmɪɫk.ʃɛjk]</pron>
+        <pron>[ˈmɪɫk.ʃæɪk]</pron>
+        <pron>/ˈmɪlk.ʃeɪk/</pron>
+        <pron>/ˈmɪlk.ʃɛjk/</pron>
+        <pron>/ˈməlk.ʃæɪk/</pron>
+        <pron>[ˈməɫk.ʃæɪk]</pron>
+        <pron>[ˈmɪɫk.ʃeɪk]</pron>
+        <pron>/ˈmɪlk.ʃæɪk/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>milkshake</quote>
+          <quote>frappè</quote>
+          <quote>frullato</quote>
+        </cit>
+        <sense>
+          <def>milk and ice cream beverage</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry><form><orth>mine field</orth><pron>/ˈmaɪnˌfild/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>campo minato</quote></cit></sense></entry>
+    <entry>
+      <form>
+        <orth>mole rat</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>ratto talpa</quote>
+          <quote>spalace</quote>
+        </cit>
+        <sense>
+          <def>rodent</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>mother board</orth>
+        <pron>/ˈmʌðɚˌbɔɹd/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>scheda madre</quote>
+        </cit>
+        <sense>
+          <def>primary circuit board of a computer</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>mother fucker</orth>
+        <pron>/mʌðəˌfʌkə/</pron>
+        <pron>/mʌðɚˌfʌkɚ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>figlio di puttana</quote>
+          <quote>pezzo di merda</quote>
+        </cit>
+        <sense>
+          <def>generic term of abuse</def>
+        </sense>
+      </sense>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>fottimamma</quote>
+        </cit>
+        <sense>
+          <def>literally: One who engages in sex with a mother, not necessarily one's own.</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>mud brick</orth>
+        <pron>/ˈmʌd.bɹɪk/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>mattone di fango</quote>
+        </cit>
+        <sense>
+          <def>brick of mud</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>mud flat</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>barena</quote>
+        </cit>
+        <sense>
+          <def>flat expanse of mud, esp. tidal flat</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>news reader</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>conduttore del telegiornale</quote><quote>giornalista del telegiornale</quote></cit><sense><def>British: a person who reads the news on television or radio</def></sense></sense></entry>
+    <entry><form><orth>night club</orth><pron>/ˈnʌɪtklʌb/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>locale notturno</quote><quote>night</quote><quote>discoteca</quote></cit></sense></entry>
+    <entry><form><orth>night life</orth><pron>/ˈnaɪtˌlaɪf/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>vita notturna</quote></cit></sense></entry>
+    <entry>
+      <form>
+        <orth>nose dive</orth>
+        <pron>/ˈnəʊzdaɪv/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>picchiata</quote>
+        </cit>
+        <sense>
+          <def>aviation: drop in altitude with nose angled downwards</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>nose dive</orth>
+        <pron>/ˈnəʊzdaɪv/</pron>
+      </form>
+      <gramGrp>
+        <pos>v</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>crollare</quote>
+        </cit>
+        <sense>
+          <def>to perform a rapid fall in price or value</def>
+        </sense>
+      </sense>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>scendere in picchiata</quote>
+        </cit>
+        <sense>
+          <def>to dive down in a steep angle</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>notice board</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>bacheca</quote></cit></sense></entry>
+    <entry><form><orth>old fashioned</orth><pron>/oʊldˈfæʃənd/</pron><pron>/əʊldˈfæʃənd/</pron></form><gramGrp><pos>adj</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>antiquato</quote><quote>fuori moda</quote><quote>superato</quote></cit><sense><def>no longer modern</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>all'antica</quote><quote>vecchio stile</quote></cit><sense><def>liking or following the ways of the past</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>oyster catcher</orth>
+        <pron>/ˈɔɪstəˌkæt͡ʃə/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>ostrichiere</quote>
+          <quote>beccaccia di mare</quote>
+        </cit>
+        <sense>
+          <def>bird</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>pea shooter</orth>
+        <pron>[-ɾəɹ]</pron>
+        <pron>/ˈpiˌʃutəɹ/</pron>
+        <pron>/ˈpiːˌʃuːtə(ɹ)/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>cerbottana</quote>
+        </cit>
+        <sense>
+          <def>toy weapon</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>place name</orth>
+        <pron>/ˈpleɪsneɪm/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>toponimo</quote>
+        </cit>
+        <sense>
+          <def>the name of a place</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>play list</orth>
+        <pron>/ˈpleɪˌlɪst/</pron>
+        <pron>/ˈpɫæɪ̯ˌɫɪst/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>playlist</quote>
+        </cit>
+        <sense>
+          <def>computing</def>
+        </sense>
+        <sense>
+          <def>record</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>pole vaulting</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>salto con l'asta</quote>
+        </cit>
+        <sense>
+          <def>sport of performing pole vaults</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>policy maker</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>decisore politico</quote>
+          <quote>responsabile delle politiche</quote>
+        </cit>
+        <sense>
+          <def>one involved in the formulation of policies</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry><form><orth>post card</orth><pron>/ˈpoʊstˌkɑɹd/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>cartolina</quote></cit></sense></entry>
+    <entry>
+      <form>
+        <orth>post doc</orth>
+        <pron>/ˈpoʊstˌdɒk/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>ricercatore post-dottorato</quote>
+        </cit>
+        <sense>
+          <def>a postdoctoral researcher</def>
+        </sense>
+      </sense>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>ricercatore postdottorato</quote>
+        </cit>
+        <sense>
+          <def>a postdoctoral academic research position</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>push button</orth>
+        <pron>/ˈpʊʃˌbʌtn̩/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>pulsante</quote>
+        </cit>
+        <sense>
+          <def>electrical switch</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>quasi contract</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>quasi contratto</quote>
+        </cit>
+        <sense>
+          <def>implied-in-law contract</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>race horse</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>cavallo da corsa</quote>
+        </cit>
+        <sense>
+          <def>horse that competes in races</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>railway man</orth>
+        <pron>/ˈɹeɪlweɪmən/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>ferroviere</quote>
+        </cit>
+        <sense>
+          <def>man who works on a railway</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry><form><orth>rain forest</orth><pron>/ˈɹeɪn.fɔɹ.ɪst/</pron><pron>/ˈɹeɪn.fɒɹ.ɪst/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>foresta pluviale</quote></cit></sense></entry>
+    <entry>
+      <form>
+        <orth>rain stick</orth>
+        <pron>/ˈreɪnstɪk/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>bastone della pioggia</quote>
+        </cit>
+        <sense>
+          <def>rainstick</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>range finder</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>telemetro</quote>
+        </cit>
+        <sense>
+          <def>instrument</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>red hot</orth>
+      </form>
+      <gramGrp>
+        <pos>adj</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>rovente</quote>
+        </cit>
+        <sense>
+          <def>heated to the point that it glows with a visible red color</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>red shift</orth>
+        <pron>/ˈɹɛdˌʃɪft/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>spostamento verso il rosso</quote>
+        </cit>
+        <sense>
+          <def>increase in wavelength of light in transit</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>red shift</orth>
+        <pron>/ˈɹɛdˌʃɪft/</pron>
+      </form>
+      <gramGrp>
+        <pos>v</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>spostare verso il rosso</quote>
+        </cit>
+        <sense>
+          <def>to increase wavelength of light in transit</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>road runner</orth>
+        <pron>/ˈɹəʊdˌɹʌnə/</pron>
+        <pron>/ˈɹoʊdˌɹʌnɚ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>corridore della strada</quote>
+        </cit>
+        <sense>
+          <def>fast-running bird in the genus Geococcyx</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>road show</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>spettacolo itinerante</quote></cit><sense><def>a show or event that travels from place to place</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>roadshow</quote><quote>giro di presentazioni</quote></cit><sense><def>a series of meetings in different cities to present a company or product</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>rock star</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>rockstar</quote>
+        </cit>
+        <sense>
+          <def>member of a rock band</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>roller coaster</orth>
+        <pron>/ˈɹəʊləˌkəʊstə/</pron>
+        <pron>/ˈɹoʊlɚˌkoʊstɚ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>montagne russe</quote>
+          <quote>otto volante</quote>
+          <quote>ottovolante</quote>
+        </cit>
+        <sense>
+          <def>amusement ride</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>rose hip</orth>
+        <pron>/ˈɹəʊzˌhɪp/</pron>
+        <pron>/ˈɹoʊzˌhɪp/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>cinorrodo</quote>
+        </cit>
+        <sense>
+          <def>the false fruit of a wild rose plant</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>rose water</orth>
+        <pron>/ˈɹəʊzˌwɔːtə(ɹ)/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>acqua di rose</quote>
+        </cit>
+        <sense>
+          <def>a liquid produced by steeping rose petals in water</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>row house</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>casa a schiera</quote>
+        </cit>
+        <sense>
+          <def>rowhouse</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>school teacher</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>insegnante</quote><quote>maestro</quote></cit><sense><def>teacher in a school</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>scorpion fish</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>scorfano</quote>
+          <quote>scorpenide</quote>
+        </cit>
+        <sense>
+          <def>fish</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>scum bag</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>bastardo</quote><quote>feccia</quote><quote>verme</quote></cit><sense><def>a very unpleasant or dishonest person (offensive slang)</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>sea bream</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>orata</quote>
+          <quote>cantaro</quote>
+          <quote>dentice</quote>
+        </cit>
+        <sense>
+          <def>any of several species of marine fish</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>sea dog</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>lupo di mare</quote>
+        </cit>
+        <sense>
+          <def>sailor accustomed to the sea</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>sea gull</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>gabbiano</quote></cit><sense><def>a common white and grey sea bird</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>sentry box</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>garitta</quote>
+        </cit>
+        <sense>
+          <def>booth for a sentry</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>service man</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>militare</quote><quote>soldato</quote></cit><sense><def>a man in the army, navy or air force</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>tecnico</quote><quote>riparatore</quote></cit><sense><def>American: a man who repairs machines</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>sheep dog</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>cane da pastore</quote>
+        </cit>
+        <sense>
+          <def>dog used for herding sheep</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>shin bone</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>tibia</quote>
+        </cit>
+        <sense>
+          <def>inner bone of the hind limb below the knee</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>shoe lace</orth>
+        <pron>/ˈʃuːˌleɪs/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>laccio</quote>
+          <quote>stringa</quote>
+        </cit>
+        <sense>
+          <def>for fastening a shoe</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>short list</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>rosa dei candidati</quote><quote>rosa dei finalisti</quote></cit></sense></entry>
+<entry><form><orth>short list</orth></form><gramGrp><pos>v</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>selezionare</quote><quote>mettere tra i finalisti</quote></cit></sense></entry>
+    <entry>
+      <form>
+        <orth>short wave</orth>
+        <pron>/ˈʃɔːtweɪv/</pron>
+        <pron>/ˈʃoɹtˌweɪv/</pron>
+      </form>
+      <gramGrp>
+        <pos>adj</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>onda corta</quote>
+        </cit>
+        <sense>
+          <def>of radio equipment: capable of receiving or transmitting radio signals at wavelengths in the above range</def>
+        </sense>
+      </sense>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>onde corte</quote>
+        </cit>
+        <sense>
+          <def>of a radio wave: having a wavelength of between 10 and 100 metres, corresponding to a frequency between 3 and 30 megahertz</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>short wave</orth>
+        <pron>/ˈʃɔːtweɪv/</pron>
+        <pron>/ˈʃoɹtˌweɪv/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>onda corta</quote>
+        </cit>
+        <sense>
+          <def>electromagnetic wave with a relatively short wavelength; one with a wavelength generally between 10 and 100 metres, corresponding to a frequency between 3 and 30 megahertz</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>shot putter</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>pesista</quote>
+        </cit>
+        <sense>
+          <def>athlete</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>show biz</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>mondo dello spettacolo</quote><quote>spettacolo</quote></cit></sense></entry>
+    <entry>
+      <form>
+        <orth>show business</orth>
+        <pron>/ˈʃoʊˌbɪznɪs/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>industria dell'intrattenimento</quote>
+          <quote>industria dello spettacolo</quote>
+        </cit>
+        <sense>
+          <def>entertainment industry</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>show time</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>ora dello spettacolo</quote><quote>inizio dello spettacolo</quote></cit><sense><def>the time when a show begins</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>si va in scena</quote><quote>si comincia</quote></cit><sense><def>informal: said when something exciting is about to start</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>sick bed</orth>
+        <pron>/ˈsɪkbɛd/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>capezzale</quote>
+        </cit>
+        <sense>
+          <def>a bed used by a person who is sick</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>skin care</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>cura della pelle</quote></cit><sense><def>the use of creams and other products to keep skin healthy</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>smart phone</orth>
+        <pron>/ˈsmɑːtfəʊn/</pron>
+        <pron>/ˈsmɑɹtfoʊn/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>smartphone</quote>
+          <quote>cellulare intelligente</quote>
+          <quote>telefonino intelligente</quote>
+          <quote>telefono intelligente</quote>
+          <quote>furbofonino</quote>
+          <quote>furbofono</quote>
+          <quote>supercellulare</quote>
+          <quote>superfonino</quote>
+        </cit>
+        <sense>
+          <def>electronic handheld device</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>smoke screen</orth>
+        <pron>/ˈsmoʊkˌskɹin/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>cortina fumogena</quote>
+        </cit>
+        <sense>
+          <def>smoke used as a disguise, mask or cover</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>soft soap</orth>
+      </form>
+      <gramGrp>
+        <pos>v</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>intortare</quote>
+          <quote>adulare</quote>
+          <quote>abbindolare</quote>
+        </cit>
+        <sense>
+          <def>to try to persuade by flattering</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>soul mate</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>anima gemella</quote>
+        </cit>
+        <sense>
+          <def>Someone with whom one has a special connection</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>soup spoon</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>cucchiaio da minestra</quote>
+        </cit>
+        <sense>
+          <def>spoon for eating soup</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>space walk</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>passeggiata spaziale</quote>
+        </cit>
+        <sense>
+          <def>activity by an astronaut outside of a spacecraft</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>spider web</orth>
+        <pron>/ˈspaɪ̯dəwɛb/</pron>
+        <pron>/ˈspaɪ̯dɚwɛb/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>ragnatela</quote>
+        </cit>
+        <sense>
+          <def>net-like construct of a spider</def>
+        </sense>
+        <sense>
+          <def>something that resembles a spider's web</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>split second</orth>
+        <pron>/ˌsplɪtˈsɛkənd/</pron>
+        <pron>/ˌsplɪtˈsɛk(ə)nd/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>frazione di secondo</quote>
+        </cit>
+        <sense>
+          <def>fraction of a second; very short time period</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry><form><orth>stomach ache</orth><pron>/ˈstʌməkˌeɪk/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>mal di stomaco</quote><quote>mal di pancia</quote></cit></sense></entry>
+<entry><form><orth>stop watch</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>cronometro</quote></cit></sense></entry>
+    <entry>
+      <form>
+        <orth>stunt man</orth>
+        <pron>/ˈstʌnt.mæn/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>cascatore</quote>
+          <quote>stuntman</quote>
+          <quote>controfigura</quote>
+        </cit>
+        <sense>
+          <def>one who performs stunts</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>sugar loaf</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>cono di zucchero</quote>
+          <quote>pan di zucchero</quote>
+        </cit>
+        <sense>
+          <def>conical block of sugar</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>tae kwon do</orth>
+        <pron>/-ˈkwɑn-/</pron>
+        <pron>/-ˈkwɒn-/</pron>
+        <pron>/ˌteɪ-/</pron>
+        <pron>/ˌtaɪkwɑnˈdoʊ/</pron>
+        <pron>/ˌtaɪkwɒnˈdəʊ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>taekwondo</quote>
+        </cit>
+        <sense>
+          <def>a martial art</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>tail coat</orth>
+        <pron>/ˈteɪlkoʊt/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>frac</quote>
+          <quote>marsina</quote>
+        </cit>
+        <sense>
+          <def>formal evening jacket</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>tail fin</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>pinna caudale</quote>
+        </cit>
+        <sense>
+          <def>fin at the tail of fish</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry><form><orth>taste bud</orth><pron>/ˈteɪstbʌd/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>papilla gustativa</quote></cit></sense></entry>
+<entry><form><orth>tee shirt</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>maglietta</quote><quote>T-shirt</quote></cit><sense><def>light cotton top with short sleeves</def></sense></sense></entry>
+<entry><form><orth>terra cotta</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>terracotta</quote></cit><sense><def>baked red-brown clay used for pots, tiles and statues</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>color terracotta</quote></cit><sense><def>a red-brown colour</def></sense></sense></entry>
+<entry><form><orth>time out</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>time out</quote><quote>sospensione</quote></cit><sense><def>a short break during a sports match</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>pausa</quote></cit><sense><def>a short rest from an activity</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>castigo</quote></cit><sense><def>American: a quiet time alone given to a child as punishment</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>timeout</quote><quote>tempo scaduto</quote></cit><sense><def>in computing, a stop after waiting too long</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>time sheet</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>cartellino</quote>
+        </cit>
+        <sense>
+          <def>a document that allows for the recording of hours worked on various tasks</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>tongue twister</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>scioglilingua</quote>
+        </cit>
+        <sense>
+          <def>phrase which is difficult to say</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>tool kit</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>cassetta degli attrezzi</quote><quote>kit di attrezzi</quote></cit><sense><def>a set of tools kept together</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>bagaglio di strumenti</quote><quote>insieme di strumenti</quote></cit><sense><def>a set of skills, methods or programs useful for a task</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>trap door</orth>
+        <pron>/ˈtræpdoɹ/</pron>
+        <pron>/ˈtræpdɔː/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>botola</quote>
+        </cit>
+        <sense>
+          <def>door set into floor or ceiling</def>
+        </sense>
+        <sense>
+          <def>similar door on a stage</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>tree creeper</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>rampichino</quote>
+        </cit>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>tropic bird</orth>
+        <pron>/ˈtɹɒ.pɪkˌbɜɹd/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>fetonte</quote>
+        </cit>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>trouble maker</orth>
+        <pron>/ˈtɹʌbəlˌmeɪkə(ɹ)/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>attaccabrighe</quote>
+          <quote>casinista</quote>
+          <quote>combinaguai</quote>
+          <quote>piantagrane</quote>
+          <quote>rompipalle</quote>
+          <quote>rompiscatole</quote>
+        </cit>
+        <sense>
+          <def>one who causes trouble, especially deliberately</def>
+        </sense>
+      </sense>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>pignolo</quote>
+        </cit>
+        <sense>
+          <def>complainer</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>vice chancellor</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>vicecancelliere</quote>
+          <quote>vicerettore</quote>
+        </cit>
+        <sense>
+          <def>official</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>voice mail</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>messaggeria vocale</quote>
+          <quote>voicemail</quote>
+        </cit>
+        <sense>
+          <def>system</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry><form><orth>volley ball</orth><pron>/ˈvɒlibɔ(ː)l/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>pallavolo</quote></cit><sense><def>the game</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>pallone da pallavolo</quote></cit><sense><def>the ball</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>water bed</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>materasso ad acqua</quote>
+        </cit>
+        <sense>
+          <def>bed with a mattress filled with water</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>water mill</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>mulino ad acqua</quote>
+        </cit>
+        <sense>
+          <def>mill powered by water</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>water skin</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>otre</quote>
+        </cit>
+        <sense>
+          <def>container</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>water sport</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>sport acquatico</quote>
+        </cit>
+        <sense>
+          <def>sport</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry><form><orth>web site</orth><pron>/ˈwɛb(ˌ)saɪt/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>sito web</quote><quote>sito</quote></cit></sense></entry>
+    <entry>
+      <form>
+        <orth>weed killer</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>erbicida</quote>
+        </cit>
+        <sense>
+          <def>chemical that destroys unwanted plants</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>wet suit</orth>
+        <pron>/ˈwɛtˌs(j)ut/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>muta</quote>
+          <quote>tuta da subacqueo</quote>
+        </cit>
+        <sense>
+          <def>close fitting, insulating garment</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>what not</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>e così via</quote><quote>e altre cose simili</quote></cit><sense><def>other things of the same kind, used at the end of a list (informal)</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>ninnolo</quote><quote>cianfrusaglia</quote></cit><sense><def>a small object of no special kind or value</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>scaffaletto</quote><quote>étagère</quote></cit><sense><def>a light stand with shelves for small ornaments (dated)</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>wheeler dealer</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>faccendiere</quote>
+          <quote>intrallazzatore</quote>
+          <quote>macchinatore</quote>
+        </cit>
+        <sense>
+          <def>political or commercial schemer</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>whistle blower</orth>
+        <pron>/ˈwɪsəlˌblɐʉ.ə/</pron>
+        <pron>/ˈwɪsəlˌbləwə/</pron>
+        <pron>/ˈwɪsəlˌbloʊ.ɚ/</pron>
+        <pron>/ˈwɪsəlˌbləʉ.ə/</pron>
+        <pron>/ˈwɪsəlˌbləʊ.ə/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>informatore</quote>
+        </cit>
+        <sense>
+          <def>one who reports a problem or violation to the authorities</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>wide screen</orth>
+        <pron>/ˈwaɪdˌskɹin/</pron>
+      </form>
+      <gramGrp>
+        <pos>adj</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>panoramico</quote>
+        </cit>
+        <sense>
+          <def>filmed in a greater aspect ratio</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>wild card</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>incognita</quote></cit><sense><def>a person or thing whose effect nobody can predict</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>jolly</quote><quote>matta</quote></cit><sense><def>a playing card that can have any value</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>carattere jolly</quote></cit><sense><def>in computing, a symbol that stands for any character</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>wild card</quote></cit><sense><def>in sport, permission to compete without qualifying</def></sense></sense></entry>
+<entry><form><orth>wild flower</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>fiore selvatico</quote><quote>fiore di campo</quote></cit><sense><def>a flower that grows without being planted</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>will power</orth>
+        <pron>/ˈwɪlˌpaʊə(ɹ)/</pron>
+        <pron>/ˈwɪlˌpaʊɚ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>forza d'animo</quote>
+          <quote>forza di volontà</quote>
+        </cit>
+        <sense>
+          <def>strength of will</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>wind sock</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>calza a vento</quote>
+          <quote>calzino a vento</quote>
+          <quote>cono a vento</quote>
+          <quote>manica a vento</quote>
+        </cit>
+        <sense>
+          <def>tube designed to indicate wind direction and relative wind speed</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>wine maker</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>produttore di vino</quote><quote>vinificatore</quote></cit><sense><def>a person who makes wine</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>wine making</orth>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>vinificazione</quote>
+        </cit>
+        <sense>
+          <def>process of making wine</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>wolf fish</orth>
+        <pron>/ˈwʊlfˌfɪʃ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>pesce lupo</quote>
+        </cit>
+        <sense>
+          <def>fish</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>wolf pack</orth>
+        <pron>/ˈwʊlfpæk/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>branco di lupi</quote>
+        </cit>
+        <sense>
+          <def>group of wild wolves</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>won ton</orth>
+        <pron>/ˈwɑntɑn/</pron>
+        <pron>/ˈwɒntɒn/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>wonton</quote>
+        </cit>
+        <sense>
+          <def>Chinese dumpling</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>wood carving</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>intaglio del legno</quote></cit><sense><def>art of cutting shapes in wood</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>scultura in legno</quote></cit><sense><def>object made in this way</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>wood louse</orth>
+        <pron>/ˈwʊdˌlaʊs/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>onisco</quote>
+          <quote>armadillo volgare</quote>
+          <quote>porcellino di terra</quote>
+        </cit>
+        <sense>
+          <def>small land crustacean of suborder Oniscidea</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry><form><orth>work bench</orth><pron>/ˈwɝk.bɛnt͡ʃ/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>banco da lavoro</quote></cit></sense></entry>
+<entry><form><orth>work day</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>giorno lavorativo</quote><quote>giorno feriale</quote></cit><sense><def>a day on which people normally work</def></sense></sense><sense><cit type="trans" xml:lang="it"><quote>giornata lavorativa</quote><quote>giornata di lavoro</quote></cit><sense><def>the hours of a day that you spend working</def></sense></sense></entry>
+    <entry>
+      <form>
+        <orth>work flow</orth>
+        <pron>/ˈwɝkfloʊ/</pron>
+        <pron>/ˈwɜːkfləʊ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>flusso di lavoro</quote>
+          <quote>procedura</quote>
+        </cit>
+        <sense>
+          <def>A process or procedure by which tasks are completed</def>
+        </sense>
+      </sense>
+    </entry>
+    <entry>
+      <form>
+        <orth>work force</orth>
+        <pron>/ˈwɝk.foɹs/</pron>
+        <pron>[ˈwɚk.fo̞ɹs]</pron>
+        <pron>/ˈwɜːk.fɔːs/</pron>
+        <pron>/ˈwɜːk.foəs/</pron>
+        <pron>/ˈwɝk.fo(ː)ɹs/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>forza lavoro</quote>
+          <quote>manodopera</quote>
+        </cit>
+        <sense>
+          <def>workers employed by an organization</def>
+        </sense>
+      </sense>
+    </entry>
+<entry><form><orth>work load</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>carico di lavoro</quote><quote>mole di lavoro</quote></cit><sense><def>the amount of work a person has to do</def></sense></sense></entry>
+<entry><form><orth>work table</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>tavolo da lavoro</quote><quote>banco da lavoro</quote></cit></sense></entry>
+    <entry><form><orth>world view</orth></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>visione del mondo</quote><quote>concezione del mondo</quote></cit></sense></entry>
+    <entry><form><orth>wrist watch</orth><pron>/ˈɹɪstˌwɔt͡ʃ/</pron><pron>/ˈɹɪstˌwɑt͡ʃ/</pron><pron>/ˈɹɪstˌwɒt͡ʃ/</pron></form><gramGrp><pos>n</pos></gramGrp><sense><cit type="trans" xml:lang="it"><quote>orologio da polso</quote></cit></sense></entry>
+    <entry>
+      <form>
+        <orth>zoo keeper</orth>
+        <pron>/ˈzuːkipɚ/</pron>
+      </form>
+      <gramGrp>
+        <pos>n</pos>
+      </gramGrp>
+      <sense>
+        <cit type="trans" xml:lang="it">
+          <quote>custode dello zoo</quote>
+          <quote>guardiano dello zoo</quote>
+        </cit>
+        <sense>
+          <def>person employed at a zoo to attend to the animals</def>
+        </sense>
+      </sense>
+    </entry>
 </body>
   </text>
 </TEI>
