@@ -37,6 +37,8 @@ With a folder in place of `--check` it also makes the archive for the app, and p
 sed 's/+pagewords\.[0-9a-z]*//' eng-ita/eng-ita.tei | shasum -a 256 | cut -c1-8
 ```
 
+To publish it, write its name, size and checksum in `release/list-2.json` and its name in `release/SOURCES-2.md`. When the list changes on `main`, GitHub makes the archive again, checks that it is the same, and uploads it to the release, the list last. `list.json`, in the release, is for older versions of the app: it doesn't change.
+
 ### A new edition of FreeDict
 
 The first commit with `eng-ita/` in it is FreeDict's own, not changed in any way. What is new is the difference between that file and the one of the new edition; what is useful is then copied here by hand. The other files of `eng-ita/` are FreeDict's: the schema, the licence.

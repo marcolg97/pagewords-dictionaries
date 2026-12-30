@@ -1,0 +1,19 @@
+{
+ "format": 2,
+ "dictionaries": [
+  {
+   "languages": "en-it",
+   "hasFewWords": false,
+   "files": [
+    {
+     "publisher": "pageWords",
+     "languages": "en-it",
+     "name": "ee34dd832431-pagewords-en-it.src.tar.xz",
+     "size": 3621284,
+     "checksum": "ee34dd832431b9a1d2fb7e78ad21754b2c8a3fb739f4c54255df048a43231716",
+     "onlyFillsGaps": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+# Publishes English into Italian when `release/list-2.json` changes on main. Nothing else starts it.
+# It makes the archive again from `eng-ita/`, and stops, with nothing uploaded, unless it is the one that the list names.
+name: Publish the dictionary
+on:
+  push:
+    branches: [main]
+    paths: [release/list-2.json]
+permissions:
+  contents: write
+concurrency: publish
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Get the files
+        run: |
+          git init -q .
+          git fetch -q --depth 1 "https://github.com/$GITHUB_REPOSITORY" "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD
+      - name: Make the archive and compare it with the list
+        run: |
+          python3 scripts/make-archive.py made > made.json
+          python3 - <<'PY'
+          import json
+          made = json.load(open("made.json"))
+          files = [f for d in json.load(open("release/list-2.json"))["dictionaries"] if d["languages"] == "en-it" for f in d["files"]]
+          if len(files) != 1 or any(files[0][key] != made[key] for key in ("name", "size", "checksum")):
+              raise SystemExit(f"the list names {files}, the archive is {made}")
+          if made["name"] not in open("release/SOURCES-2.md").read():
+              raise SystemExit("SOURCES-2.md doesn't name the archive")
+          PY
+      # Files are added, never taken away: only the list is replaced, last. `list.json` is for older apps and isn't touched.
+      - name: Upload, the list last
+        run: |
+          name=$(basename made/*.src.tar.xz)
+          if ! gh release view dictionaries --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' | grep -qxF "$name"; then
+            gh release upload dictionaries --repo "$GITHUB_REPOSITORY" "made/$name"
+          fi
+          gh release upload dictionaries --repo "$GITHUB_REPOSITORY" release/SOURCES-2.md --clobber
+          gh release upload dictionaries --repo "$GITHUB_REPOSITORY" release/list-2.json --clobber
